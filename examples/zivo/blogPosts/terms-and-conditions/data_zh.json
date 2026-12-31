@@ -2,7 +2,7 @@
   "title": "条款与条件",
   "slug": "terms-and-conditions",
   "language": "zh",
-  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>条款与条件</h1><p>这份样品条件与服务条款并列。它说明如果打开结账，演示订单会如何被理解：美元价格、样品配送，以及仍然是展示商品的列表。</p><h2>价格与库存</h2><p>促销价，例如弧面手表的样品降价，是目录展示值。库存数字是商品页用的样品库存。</p><p>浏览规则见 <a href=\"/post/terms-of-service\">服务条款</a>，样品退货窗口见 <a href=\"/post/return-policy\">退货政策</a>。</p><figure><img src=\"zivo-carousel-laptop.jpg\" alt=\"条款与条件\"></figure>",
+  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>条款与条件</h1><p class=\"zivo-note\">Zivo Devices 是基于 ZivoCommerce 搭建的虚构数码商城。商品和订单仅供演示，不实际销售或发货。</p><p>这份样品条件与服务条款并列。它说明如果打开结账，演示订单会如何被理解：美元价格、样品配送，以及仍然是展示商品的列表。</p><h2>价格与库存</h2><p>促销价，例如弧面手表的样品降价，是目录展示值。库存数字是商品页用的样品库存。</p><p>浏览规则见 <a href=\"/post/terms-of-service\">服务条款</a>，样品退货窗口见 <a href=\"/post/return-policy\">退货政策</a>。</p><figure><img src=\"zivo-carousel-laptop.jpg\" alt=\"条款与条件\"></figure>",
   "excerpt": "Zivo Devices 演示目录的样品订单条件。",
   "categorySlug": "official",
   "coverImage": "zivo-carousel-laptop.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "订单条款与价格、库存说明 | Zivo Devices",
-  "seoDescription": "商品页上的美元价格、促销折扣和库存数字如何用于模拟结账？了解演示订单的适用条件，以及退货政策的查阅入口。"
+  "seoTitle": "订单条款与价格、库存说明 · 演示商城 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 演示商城。商品页上的美元价格、促销折扣和库存数字如何用于模拟结账？了解演示订单的适用条件，以及退货政策的查阅入口。"
 }

@@ -2,7 +2,7 @@
   "title": "服务条款",
   "slug": "terms-of-service",
   "language": "zh",
-  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>服务条款</h1><p>Zivo Devices 是演示目录。浏览即表示你同意把商品、价格和品牌名当作样品数据。</p><h2>店铺使用</h2><ul><li>可以浏览商品、品牌和日志</li><li>不可把本目录当作真实数码零售商</li><li>如果打开样品结账，也不会构成这些设备的真实买卖</li></ul><p>另见 <a href=\"/post/terms-and-conditions\">条款与条件</a> 和 <a href=\"/post/privacy-policy\">隐私政策</a>。</p><figure><img src=\"zivo-block-imaging.jpg\" alt=\"服务条款\"></figure>",
+  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>服务条款</h1><p class=\"zivo-note\">Zivo Devices 是基于 ZivoCommerce 搭建的虚构数码商城。商品和订单仅供演示，不实际销售或发货。</p><p>Zivo Devices 是演示目录。浏览即表示你同意把商品、价格和品牌名当作样品数据。</p><h2>店铺使用</h2><ul><li>可以浏览商品、品牌和日志</li><li>不可把本目录当作真实数码零售商</li><li>如果打开样品结账，也不会构成这些设备的真实买卖</li></ul><p>另见 <a href=\"/post/terms-and-conditions\">条款与条件</a> 和 <a href=\"/post/privacy-policy\">隐私政策</a>。</p><figure><img src=\"zivo-block-imaging.jpg\" alt=\"服务条款\"></figure>",
   "excerpt": "浏览 Zivo Devices 演示目录的样品条款。",
   "categorySlug": "official",
   "coverImage": "zivo-block-imaging.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "服务条款与演示店使用规则 | Zivo Devices",
-  "seoDescription": "了解浏览虚构品牌、商品和日志时适用的规则，以及为什么完成演示结账也不会产生真实的买卖关系。"
+  "seoTitle": "服务条款与演示店使用规则 · 演示商城 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 演示商城。了解浏览虚构品牌、商品和日志时适用的规则，以及为什么完成演示结账也不会产生真实的买卖关系。"
 }

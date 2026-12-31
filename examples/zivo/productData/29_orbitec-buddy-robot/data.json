@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Buddy Robot Small Companion Robot for a Home Shelf Display",
-    "zh": "陪伴机器人 小型陪伴机器人 适合家中层架摆放",
-    "ja": "バディロボット 家の棚に置ける小型コンパニオンロボット",
-    "ko": "버디 로봇 집 선반에 둘 수 있는 소형 반려 로봇"
+    "en": "Buddy Desk Robot",
+    "zh": "Buddy 桌面陪伴机器人",
+    "ja": "バディ デスクロボット",
+    "ko": "버디 데스크 로봇"
   },
   "slug": "orbitec-buddy-robot",
   "description": {
-    "en": "Buddy Robot is a small cream desktop robot with a smiling face display, short arms, and a warm status light. It is the Orbitec companion for a desk or a child's shelf.",
-    "zh": "陪伴机器人是奶油色小型桌面机器人，笑脸屏幕、短手臂，带暖色状态灯。适合书桌或儿童架。",
-    "ja": "バディロボットは笑顔の画面、短い腕、暖色ステータス灯のクリーム小型デスクロボットです。机や子ども棚向けの Orbitec のコンパニオンです。",
-    "ko": "버디 로봇은 웃는 얼굴 화면, 짧은 팔, 따뜻한 상태등이 있는 크림색 소형 데스크 로봇입니다. 책상이나 아이 선반을 위한 Orbitec 동반 기기입니다."
+    "en": "Bright eyes change shape on a dark face framed by a rounded cream shell.",
+    "zh": "圆润的奶油白外壳围住深色面屏，发光的眼睛用不同弧度变换表情。",
+    "ja": "クリーム色の丸い外装に囲まれた黒い画面で、光る目の形が変わります。",
+    "ko": "둥근 크림색 몸체 안쪽의 검은 화면에서 눈 모양이 바뀌며 표정을 만듭니다."
   },
   "hasVariants": false,
   "variants": [
@@ -28,10 +28,10 @@
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Buddy Robot Small Companion Robot for a Home Shelf Display</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Desktop companion with a face display</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-buddy-robot-01.jpg\" alt=\"Buddy Robot Small Companion Robot for a Home Shelf Display · 1\"></figure><figure><img src=\"orbitec-buddy-robot-02.jpg\" alt=\"Buddy Robot Small Companion Robot for a Home Shelf Display · 2\"></figure><figure><img src=\"orbitec-buddy-robot-03.jpg\" alt=\"Buddy Robot Small Companion Robot for a Home Shelf Display · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The body is rounded and friendly, with a dark face panel and simple glowing eyes. It is a display character more than a utility speaker.</p></section><section><h3>Everyday use</h3><p>Place it on the home shelf with Day Pup or Night Pup when the catalog needs a warmer object.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Cream body, dark face panel</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">In the box</th><td>Robot, charging dock</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">陪伴机器人 小型陪伴机器人 适合家中层架摆放</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">带脸屏的桌面陪伴机器人</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-buddy-robot-01.jpg\" alt=\"陪伴机器人 小型陪伴机器人 适合家中层架摆放 · 1\"></figure><figure><img src=\"orbitec-buddy-robot-02.jpg\" alt=\"陪伴机器人 小型陪伴机器人 适合家中层架摆放 · 2\"></figure><figure><img src=\"orbitec-buddy-robot-03.jpg\" alt=\"陪伴机器人 小型陪伴机器人 适合家中层架摆放 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>机身圆润友好，深色脸屏，眼睛简单发光。它更像展示角色，而不是工具音箱。</p></section><section><h3>使用场景</h3><p>目录需要更暖的物件时，可与日间或夜色机器犬一起放在家居架上。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>奶油色机身，深色脸屏</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">包装</th><td>机器人、充电座</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">バディロボット 家の棚に置ける小型コンパニオンロボット</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">顔画面付きデスクコンパニオン</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-buddy-robot-01.jpg\" alt=\"バディロボット 家の棚に置ける小型コンパニオンロボット · 1\"></figure><figure><img src=\"orbitec-buddy-robot-02.jpg\" alt=\"バディロボット 家の棚に置ける小型コンパニオンロボット · 2\"></figure><figure><img src=\"orbitec-buddy-robot-03.jpg\" alt=\"バディロボット 家の棚に置ける小型コンパニオンロボット · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>本体は丸く親しみやすく、暗い顔パネルと単純な光る目があります。実用スピーカーというより表示用のキャラクターです。</p></section><section><h3>使用シーン</h3><p>カタログに温かい物が必要なときはデイパップやナイトパップとホーム棚に置きます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>クリーム本体、暗い顔パネル</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">同梱</th><td>ロボット、充電ドック</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">버디 로봇 집 선반에 둘 수 있는 소형 반려 로봇</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">얼굴 화면이 있는 데스크 동반 로봇</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-buddy-robot-01.jpg\" alt=\"버디 로봇 집 선반에 둘 수 있는 소형 반려 로봇 · 1\"></figure><figure><img src=\"orbitec-buddy-robot-02.jpg\" alt=\"버디 로봇 집 선반에 둘 수 있는 소형 반려 로봇 · 2\"></figure><figure><img src=\"orbitec-buddy-robot-03.jpg\" alt=\"버디 로봇 집 선반에 둘 수 있는 소형 반려 로봇 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>본체는 둥글고 친근하며 어두운 얼굴 패널과 단순한 빛나는 눈이 있습니다. 실용 스피커라기보다 전시용 캐릭터에 가깝습니다.</p></section><section><h3>사용 장면</h3><p>카탈로그에 더 따뜻한 물건이 필요하면 데이 펍이나 나이트 펍과 함께 홈 선반에 둡니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>크림 바디, 어두운 얼굴 패널</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">구성</th><td>로봇, 충전 독</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Buddy Desk Robot</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Desktop companion with a face display</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-buddy-robot-01.jpg\" alt=\"Buddy Desk Robot · 1\"></figure><figure><img src=\"orbitec-buddy-robot-02.jpg\" alt=\"Buddy Desk Robot · 2\"></figure><figure><img src=\"orbitec-buddy-robot-03.jpg\" alt=\"Buddy Desk Robot · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Bright eyes change shape on a dark face framed by a rounded cream shell.</p></section><section><h3>Everyday use</h3><p>Give Buddy a spot beside the books you reach for most and keep the charging dock nearby.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Cream body, dark face panel</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">In the box</th><td>Robot, charging dock</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/orbitec-day-pup\">Day Pup Robot Dog</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Buddy 桌面陪伴机器人</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">带脸屏的桌面陪伴机器人</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-buddy-robot-01.jpg\" alt=\"Buddy 桌面陪伴机器人 · 1\"></figure><figure><img src=\"orbitec-buddy-robot-02.jpg\" alt=\"Buddy 桌面陪伴机器人 · 2\"></figure><figure><img src=\"orbitec-buddy-robot-03.jpg\" alt=\"Buddy 桌面陪伴机器人 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>圆润的奶油白外壳围住深色面屏，发光的眼睛用不同弧度变换表情。</p></section><section><h3>使用场景</h3><p>在常翻的几本书旁留一个位置，充电座放在手边，抬头时就能看见它的笑眼。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>奶油色机身，深色脸屏</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">包装</th><td>机器人、充电座</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/orbitec-day-pup\">Day Pup 日间机器犬</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">バディ デスクロボット</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">顔画面付きデスクコンパニオン</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-buddy-robot-01.jpg\" alt=\"バディ デスクロボット · 1\"></figure><figure><img src=\"orbitec-buddy-robot-02.jpg\" alt=\"バディ デスクロボット · 2\"></figure><figure><img src=\"orbitec-buddy-robot-03.jpg\" alt=\"バディ デスクロボット · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>クリーム色の丸い外装に囲まれた黒い画面で、光る目の形が変わります。</p></section><section><h3>使用シーン</h3><p>よく読む本の横に置き、近くに充電台を用意すれば、顔を上げるたびに笑顔が見えます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>クリーム本体、暗い顔パネル</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">同梱</th><td>ロボット、充電ドック</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/orbitec-day-pup\">デイパップ ロボット犬</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">버디 데스크 로봇</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">얼굴 화면이 있는 데스크 동반 로봇</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-buddy-robot-01.jpg\" alt=\"버디 데스크 로봇 · 1\"></figure><figure><img src=\"orbitec-buddy-robot-02.jpg\" alt=\"버디 데스크 로봇 · 2\"></figure><figure><img src=\"orbitec-buddy-robot-03.jpg\" alt=\"버디 데스크 로봇 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>둥근 크림색 몸체 안쪽의 검은 화면에서 눈 모양이 바뀌며 표정을 만듭니다.</p></section><section><h3>사용 장면</h3><p>자주 읽는 책 옆에 두고 충전대를 가까이 놓으면 고개를 들 때마다 웃는 눈이 보입니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>크림 바디, 어두운 얼굴 패널</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">구성</th><td>로봇, 충전 독</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/orbitec-day-pup\">데이 펍 로봇 강아지</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "orbitec",
   "categorySlug": "home",
@@ -44,7 +44,7 @@
   "specifications": {
     "en": {
       "Brand": "Orbitec",
-      "Product": "Buddy Robot Small Companion Robot for a Home Shelf Display",
+      "Product": "Buddy Desk Robot",
       "Finish": "Cream body, dark face panel",
       "Key feature": "Desktop companion with a face display",
       "Connectivity": "Wi-Fi",
@@ -52,7 +52,7 @@
     },
     "zh": {
       "品牌": "Orbitec",
-      "品名": "陪伴机器人 小型陪伴机器人 适合家中层架摆放",
+      "品名": "Buddy 桌面陪伴机器人",
       "外观": "奶油色机身，深色脸屏",
       "主要特点": "带脸屏的桌面陪伴机器人",
       "连接": "Wi-Fi",
@@ -60,7 +60,7 @@
     },
     "ja": {
       "ブランド": "Orbitec",
-      "品名": "バディロボット 家の棚に置ける小型コンパニオンロボット",
+      "品名": "バディ デスクロボット",
       "仕上げ": "クリーム本体、暗い顔パネル",
       "主な特徴": "顔画面付きデスクコンパニオン",
       "接続": "Wi-Fi",
@@ -68,7 +68,7 @@
     },
     "ko": {
       "브랜드": "Orbitec",
-      "품명": "버디 로봇 집 선반에 둘 수 있는 소형 반려 로봇",
+      "품명": "버디 데스크 로봇",
       "마감": "크림 바디, 어두운 얼굴 패널",
       "주요 특징": "얼굴 화면이 있는 데스크 동반 로봇",
       "연결": "Wi-Fi",
@@ -83,15 +83,15 @@
     "height": "168"
   },
   "seoTitle": {
-    "en": "Orbitec Buddy · Desktop companion robot | Zivo Devices",
-    "zh": "Orbitec 陪伴机器人 · 桌面笑脸机器人 | Zivo Devices",
-    "ja": "Orbitec バディロボット 笑顔の卓上ロボット | Zivo Devices",
-    "ko": "Orbitec 버디 로봇 미소 짓는 탁상용 로봇 | Zivo Devices"
+    "en": "Orbitec Buddy Desk Robot · Demo Store | ZivoCommerce",
+    "zh": "Orbitec Buddy 桌面陪伴机器人 · 演示商城 | ZivoCommerce",
+    "ja": "Orbitec バディ デスクロボット · デモストア | ZivoCommerce",
+    "ko": "Orbitec 버디 데스크 로봇 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Meet the little cream robot with a smiling screen, short arms and a warm status light. Buddy fits between books or beside a keyboard.",
-    "zh": "奶油色机身、短短的手臂和一张会笑的屏幕，旁边还有暖色状态灯。给 Buddy 在书本之间或键盘旁留个位置。",
-    "ja": "クリーム色の本体に短い腕、笑顔の画面と暖色のランプ。本の間やキーボードの横に置ける小さな仲間です。",
-    "ko": "크림색 몸체와 짧은 팔, 웃는 얼굴을 띄운 화면과 따뜻한 표시등이 특징입니다. 책 사이나 키보드 옆에 자리를 마련해 보세요."
+    "en": "Orbitec Buddy Desk Robot in the ZivoCommerce demo store. Desktop companion with a face display. Browse photos, specifications and box contents.",
+    "zh": "在 ZivoCommerce 演示商城查看 Orbitec Buddy 桌面陪伴机器人。带脸屏的桌面陪伴机器人，可浏览多角度图片、规格和包装清单。",
+    "ja": "ZivoCommerce デモストアでOrbitecのバディ デスクロボットを紹介。顔画面付きデスクコンパニオン。商品写真、仕様、付属品を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Orbitec 버디 데스크 로봇 상품을 살펴보세요. 얼굴 화면이 있는 데스크 동반 로봇. 사진과 사양, 구성품을 확인하세요."
   }
 }

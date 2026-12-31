@@ -1,18 +1,18 @@
 {
   "name": {
-    "en": "Bar SSD Slim Portable Solid-State Drive for Everyday Backup",
-    "zh": "条形固态硬盘 轻薄便携固态硬盘 适合日常备份",
-    "ja": "バーSSD 日常バックアップ向け薄型ポータブルSSD",
-    "ko": "바 SSD 일상 백업용 슬림 휴대용 SSD"
+    "en": "Bar Portable SSD",
+    "zh": "Bar 条形移动固态硬盘",
+    "ja": "バー ポータブルSSD",
+    "ko": "바 휴대용 SSD"
   },
   "slug": "xyron-bar-ssd",
   "description": {
-    "en": "Bar SSD is a slim portable drive with a grooved dark shell. It is the Xyron storage piece for moving a project between the laptop, the mini, and the tablet.",
-    "zh": "条形固态硬盘是带沟槽深色外壳的轻薄移动硬盘。用来在笔记本、迷你主机和平板之间转移项目。",
-    "ja": "バーSSD は溝のある暗いシェルの薄い携帯ドライブです。ノート、ミニ、タブレットの間で作業を移す Xyron の保存機器です。",
-    "ko": "바 SSD는 홈이 있는 어두운 셸의 얇은 휴대용 드라이브입니다. 노트북, 미니, 태블릿 사이로 작업을 옮기는 Xyron 저장장치입니다."
+    "en": "Shallow grooves run across one corner of the slim aluminum shell, just above the USB-C port.",
+    "zh": "纤薄铝壳一角刻有斜纹，短边的 USB-C 接口方便在狭小桌面上接线。",
+    "ja": "薄いアルミケースの角に斜めの溝を刻み、短辺にUSB-C端子を配置しました。",
+    "ko": "얇은 알루미늄 케이스 모서리에 사선 홈을 내고 짧은 면에 USB-C 단자를 넣었습니다."
   },
-  "hasVariants": false,
+  "hasVariants": true,
   "variants": [
     {
       "sku": "XY-SSD",
@@ -21,17 +21,82 @@
       },
       "salePrice": {},
       "stock": 51,
-      "attributes": {},
+      "attributes": {
+        "en": {
+          "Storage": "1 TB"
+        },
+        "zh": {
+          "存储容量": "1 TB"
+        },
+        "ja": {
+          "ストレージ": "1 TB"
+        },
+        "ko": {
+          "저장 용량": "1 TB"
+        }
+      },
+      "images": [
+        "xyron-bar-ssd-01.jpg"
+      ]
+    },
+    {
+      "sku": "XY-SSD-2TB",
+      "price": {
+        "USD": "169"
+      },
+      "salePrice": {
+        "USD": "149"
+      },
+      "stock": 21,
+      "attributes": {
+        "en": {
+          "Storage": "2 TB"
+        },
+        "zh": {
+          "存储容量": "2 TB"
+        },
+        "ja": {
+          "ストレージ": "2 TB"
+        },
+        "ko": {
+          "저장 용량": "2 TB"
+        }
+      },
+      "images": [
+        "xyron-bar-ssd-01.jpg"
+      ]
+    },
+    {
+      "sku": "XY-SSD-4TB",
+      "price": {
+        "USD": "299"
+      },
+      "salePrice": {},
+      "stock": 0,
+      "attributes": {
+        "en": {
+          "Storage": "4 TB"
+        },
+        "zh": {
+          "存储容量": "4 TB"
+        },
+        "ja": {
+          "ストレージ": "4 TB"
+        },
+        "ko": {
+          "저장 용량": "4 TB"
+        }
+      },
       "images": [
         "xyron-bar-ssd-01.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Bar SSD Slim Portable Solid-State Drive for Everyday Backup</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Pocket SSD, sample 1 TB listing</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-bar-ssd-01.jpg\" alt=\"Bar SSD Slim Portable Solid-State Drive for Everyday Backup · 1\"></figure><figure><img src=\"xyron-bar-ssd-02.jpg\" alt=\"Bar SSD Slim Portable Solid-State Drive for Everyday Backup · 2\"></figure><figure><img src=\"xyron-bar-ssd-03.jpg\" alt=\"Bar SSD Slim Portable Solid-State Drive for Everyday Backup · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The bar shape slides into a pocket. The grooves give the shell a grip without a rubber sleeve.</p></section><section><h3>Everyday use</h3><p>Keep it with Folio Laptop as the sample travel storage.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Grooved dark aluminum</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>SSD, USB-C cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">条形固态硬盘 轻薄便携固态硬盘 适合日常备份</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">口袋固态硬盘，样品 1 TB 规格</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-bar-ssd-01.jpg\" alt=\"条形固态硬盘 轻薄便携固态硬盘 适合日常备份 · 1\"></figure><figure><img src=\"xyron-bar-ssd-02.jpg\" alt=\"条形固态硬盘 轻薄便携固态硬盘 适合日常备份 · 2\"></figure><figure><img src=\"xyron-bar-ssd-03.jpg\" alt=\"条形固态硬盘 轻薄便携固态硬盘 适合日常备份 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>条形机身能放进口袋。沟槽提供握持，不必再套胶套。</p></section><section><h3>使用场景</h3><p>可与对开笔记本一起作为样品出行存储。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>沟槽深色铝壳</td></tr><tr><th scope=\"row\">连接</th><td>USB-C</td></tr><tr><th scope=\"row\">包装</th><td>固态硬盘、USB-C 线</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">バーSSD 日常バックアップ向け薄型ポータブルSSD</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ポケット SSD、見本 1 TB 表記</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-bar-ssd-01.jpg\" alt=\"バーSSD 日常バックアップ向け薄型ポータブルSSD · 1\"></figure><figure><img src=\"xyron-bar-ssd-02.jpg\" alt=\"バーSSD 日常バックアップ向け薄型ポータブルSSD · 2\"></figure><figure><img src=\"xyron-bar-ssd-03.jpg\" alt=\"バーSSD 日常バックアップ向け薄型ポータブルSSD · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>バー形状はポケットに入ります。溝がグリップになり、ゴムスリーブは不要です。</p></section><section><h3>使用シーン</h3><p>フォリオノートと一緒に見本の移動用保存として置けます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>溝付きの暗いアルミ</td></tr><tr><th scope=\"row\">接続</th><td>USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>SSD、USB-C ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">바 SSD 일상 백업용 슬림 휴대용 SSD</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">포켓 SSD, 샘플 1 TB 표기</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-bar-ssd-01.jpg\" alt=\"바 SSD 일상 백업용 슬림 휴대용 SSD · 1\"></figure><figure><img src=\"xyron-bar-ssd-02.jpg\" alt=\"바 SSD 일상 백업용 슬림 휴대용 SSD · 2\"></figure><figure><img src=\"xyron-bar-ssd-03.jpg\" alt=\"바 SSD 일상 백업용 슬림 휴대용 SSD · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>바 형태는 주머니에 들어갑니다. 홈이 그립이 되어 고무 슬리브가 필요 없습니다.</p></section><section><h3>사용 장면</h3><p>폴리오 노트북과 함께 샘플 이동용 저장장치로 둘 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>홈이 있는 짙은 알루미늄</td></tr><tr><th scope=\"row\">연결</th><td>USB-C</td></tr><tr><th scope=\"row\">구성</th><td>SSD, USB-C 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Bar Portable SSD</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Pocket SSD, 1 TB / 2 TB / 4 TB</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-bar-ssd-01.jpg\" alt=\"Bar Portable SSD · 1\"></figure><figure><img src=\"xyron-bar-ssd-02.jpg\" alt=\"Bar Portable SSD · 2\"></figure><figure><img src=\"xyron-bar-ssd-03.jpg\" alt=\"Bar Portable SSD · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Shallow grooves run across one corner of the slim aluminum shell, just above the USB-C port.</p></section><section><h3>Everyday use</h3><p>Choose 1 TB for working files, 2 TB for a growing photo collection or 4 TB for larger video projects.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Grooved dark aluminum</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>SSD, USB-C cable</td></tr><tr><th scope=\"row\">Storage</th><td>1 TB / 2 TB / 4 TB</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/pixen-field-camera\">Field Compact Camera</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Bar 条形移动固态硬盘</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">口袋固态硬盘，1 TB / 2 TB / 4 TB</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-bar-ssd-01.jpg\" alt=\"Bar 条形移动固态硬盘 · 1\"></figure><figure><img src=\"xyron-bar-ssd-02.jpg\" alt=\"Bar 条形移动固态硬盘 · 2\"></figure><figure><img src=\"xyron-bar-ssd-03.jpg\" alt=\"Bar 条形移动固态硬盘 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>纤薄铝壳一角刻有斜纹，短边的 USB-C 接口方便在狭小桌面上接线。</p></section><section><h3>使用场景</h3><p>随身工作文件可选 1 TB，照片库逐渐增大时可选 2 TB，存放多组视频素材还有 4 TB。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>沟槽深色铝壳</td></tr><tr><th scope=\"row\">连接</th><td>USB-C</td></tr><tr><th scope=\"row\">包装</th><td>固态硬盘、USB-C 线</td></tr><tr><th scope=\"row\">存储容量</th><td>1 TB / 2 TB / 4 TB</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/pixen-field-camera\">Field 随行便携相机</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">バー ポータブルSSD</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ポケット SSD、1 TB / 2 TB / 4 TB</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-bar-ssd-01.jpg\" alt=\"バー ポータブルSSD · 1\"></figure><figure><img src=\"xyron-bar-ssd-02.jpg\" alt=\"バー ポータブルSSD · 2\"></figure><figure><img src=\"xyron-bar-ssd-03.jpg\" alt=\"バー ポータブルSSD · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>薄いアルミケースの角に斜めの溝を刻み、短辺にUSB-C端子を配置しました。</p></section><section><h3>使用シーン</h3><p>仕事のファイルには1 TB、写真の整理には2 TB、大きな映像素材には4 TBを選べます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>溝付きの暗いアルミ</td></tr><tr><th scope=\"row\">接続</th><td>USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>SSD、USB-C ケーブル</td></tr><tr><th scope=\"row\">ストレージ</th><td>1 TB / 2 TB / 4 TB</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/pixen-field-camera\">フィールド コンパクトカメラ</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">바 휴대용 SSD</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">포켓 SSD, 1 TB / 2 TB / 4 TB</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-bar-ssd-01.jpg\" alt=\"바 휴대용 SSD · 1\"></figure><figure><img src=\"xyron-bar-ssd-02.jpg\" alt=\"바 휴대용 SSD · 2\"></figure><figure><img src=\"xyron-bar-ssd-03.jpg\" alt=\"바 휴대용 SSD · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>얇은 알루미늄 케이스 모서리에 사선 홈을 내고 짧은 면에 USB-C 단자를 넣었습니다.</p></section><section><h3>사용 장면</h3><p>작업 파일은 1 TB, 사진 모음은 2 TB, 대용량 영상 작업은 4 TB를 고려해 보세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>홈이 있는 짙은 알루미늄</td></tr><tr><th scope=\"row\">연결</th><td>USB-C</td></tr><tr><th scope=\"row\">구성</th><td>SSD, USB-C 케이블</td></tr><tr><th scope=\"row\">저장 용량</th><td>1 TB / 2 TB / 4 TB</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/pixen-field-camera\">필드 콤팩트 카메라</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "xyron",
   "categorySlug": "computing",
@@ -44,35 +109,39 @@
   "specifications": {
     "en": {
       "Brand": "Xyron",
-      "Product": "Bar SSD Slim Portable Solid-State Drive for Everyday Backup",
+      "Product": "Bar Portable SSD",
       "Finish": "Grooved dark aluminum",
-      "Key feature": "Pocket SSD, sample 1 TB listing",
+      "Key feature": "Pocket SSD, 1 TB / 2 TB / 4 TB",
       "Connectivity": "USB-C",
-      "In the box": "SSD, USB-C cable"
+      "In the box": "SSD, USB-C cable",
+      "Storage": "1 TB / 2 TB / 4 TB"
     },
     "zh": {
       "品牌": "Xyron",
-      "品名": "条形固态硬盘 轻薄便携固态硬盘 适合日常备份",
+      "品名": "Bar 条形移动固态硬盘",
       "外观": "沟槽深色铝壳",
-      "主要特点": "口袋固态硬盘，样品 1 TB 规格",
+      "主要特点": "口袋固态硬盘，1 TB / 2 TB / 4 TB",
       "连接": "USB-C",
-      "包装": "固态硬盘、USB-C 线"
+      "包装": "固态硬盘、USB-C 线",
+      "存储容量": "1 TB / 2 TB / 4 TB"
     },
     "ja": {
       "ブランド": "Xyron",
-      "品名": "バーSSD 日常バックアップ向け薄型ポータブルSSD",
+      "品名": "バー ポータブルSSD",
       "仕上げ": "溝付きの暗いアルミ",
-      "主な特徴": "ポケット SSD、見本 1 TB 表記",
+      "主な特徴": "ポケット SSD、1 TB / 2 TB / 4 TB",
       "接続": "USB-C",
-      "同梱": "SSD、USB-C ケーブル"
+      "同梱": "SSD、USB-C ケーブル",
+      "ストレージ": "1 TB / 2 TB / 4 TB"
     },
     "ko": {
       "브랜드": "Xyron",
-      "품명": "바 SSD 일상 백업용 슬림 휴대용 SSD",
+      "품명": "바 휴대용 SSD",
       "마감": "홈이 있는 짙은 알루미늄",
-      "주요 특징": "포켓 SSD, 샘플 1 TB 표기",
+      "주요 특징": "포켓 SSD, 1 TB / 2 TB / 4 TB",
       "연결": "USB-C",
-      "구성": "SSD, USB-C 케이블"
+      "구성": "SSD, USB-C 케이블",
+      "저장 용량": "1 TB / 2 TB / 4 TB"
     }
   },
   "currency": "USD",
@@ -83,15 +152,15 @@
     "height": "10"
   },
   "seoTitle": {
-    "en": "Xyron Bar · Slim portable SSD | Zivo Devices",
-    "zh": "Xyron 条形固态硬盘 · 便携 SSD | Zivo Devices",
-    "ja": "Xyron バーSSD 薄型ポータブルストレージ | Zivo Devices",
-    "ko": "Xyron 바 SSD 휴대용 외장 드라이브 | Zivo Devices"
+    "en": "Xyron Bar Portable SSD · Demo Store | ZivoCommerce",
+    "zh": "Xyron Bar 条形移动固态硬盘 · 演示商城 | ZivoCommerce",
+    "ja": "Xyron バー ポータブルSSD · デモストア | ZivoCommerce",
+    "ko": "Xyron 바 휴대용 SSD · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Back up a project before leaving the studio or move files between computers. The slim drive has a distinctive grooved shell.",
-    "zh": "离开工作室前备份当天的项目，回家再把文件转到迷你主机。细长外壳带有一排凹槽，在电脑包里也容易辨认。",
-    "ja": "外出前のバックアップやパソコン間のファイル移動に。細長いケースに刻んだ溝がバッグの中での目印になります。",
-    "ko": "작업실을 나서기 전에 프로젝트를 백업하고 집에서 다른 컴퓨터로 옮겨 보세요. 가늘고 긴 케이스의 홈이 특징입니다."
+    "en": "Explore the Xyron Bar Portable SSD in the ZivoCommerce demo store. Compare storage options and check the price and stock of each version.",
+    "zh": "在 ZivoCommerce 演示商城体验 Xyron Bar 条形移动固态硬盘 商品页。比较不同容量的售价和库存，体验规格切换。",
+    "ja": "ZivoCommerce デモストアでXyronのバー ポータブルSSDを紹介。容量別に価格と在庫を比較できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Xyron 바 휴대용 SSD 상품 페이지를 둘러보세요. 저장 용량별 가격과 재고를 비교하세요."
   }
 }

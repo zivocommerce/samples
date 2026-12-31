@@ -1,18 +1,18 @@
 {
   "name": {
-    "en": "Halo Headphones Over-Ear Wireless Headphones for Home Listening",
-    "zh": "光环耳机 头戴式无线耳机 适合在家完整聆听",
-    "ja": "ハローヘッドホン 自宅でじっくり聴くオーバーイヤーワイヤレスヘッドホン",
-    "ko": "헤일로 헤드폰 집에서 오래 듣기 좋은 오버이어 무선 헤드폰"
+    "en": "Halo Over-Ear Headphones",
+    "zh": "Halo 光环头戴式耳机",
+    "ja": "ハローヘッドホン",
+    "ko": "헤일로 오버이어 헤드폰"
   },
   "slug": "vecaro-halo-headphones",
   "description": {
-    "en": "Halo Headphones are over-ear cups in matte graphite, with a padded band and a thin light line on each cup. They are for a desk session or a quiet commute.",
-    "zh": "光环耳机是哑光石墨色头戴耳机，头梁有衬垫，耳罩上有细光线。适合桌前工作或安静通勤。",
-    "ja": "ハローヘッドホンはマットグラファイトのオーバーイヤーで、パッド付きバンドと各カップの細い光があります。デスク作業や静かな移動向けです。",
-    "ko": "헤일로 헤드폰은 무광 그래파이트 오버이어로, 패드 밴드와 각 컵의 얇은 빛 선이 있습니다. 책상 작업이나 조용한 이동에 맞습니다."
+    "en": "Soft pads surround the ears and a fine line of light traces each cup.",
+    "zh": "柔软耳垫包围双耳，一圈细光勾勒出耳罩的轮廓。",
+    "ja": "耳を包むパッドの外側を、細い光のラインが縁取ります。",
+    "ko": "부드러운 패드가 귀를 감싸고 가느다란 빛이 이어컵의 윤곽을 따라 흐릅니다."
   },
-  "hasVariants": false,
+  "hasVariants": true,
   "variants": [
     {
       "sku": "VC-HALO",
@@ -23,17 +23,60 @@
         "USD": "199"
       },
       "stock": 48,
-      "attributes": {},
+      "attributes": {
+        "en": {
+          "Finish": "Graphite"
+        },
+        "zh": {
+          "外观": "石墨灰"
+        },
+        "ja": {
+          "仕上げ": "グラファイト"
+        },
+        "ko": {
+          "마감": "그래파이트"
+        }
+      },
       "images": [
-        "vecaro-halo-headphones-01.jpg"
+        "vecaro-halo-headphones-01.jpg",
+        "vecaro-halo-headphones-02.jpg",
+        "vecaro-halo-headphones-03.jpg",
+        "vecaro-halo-headphones-06.jpg"
+      ]
+    },
+    {
+      "sku": "VC-HALO-WARM-WHITE",
+      "price": {
+        "USD": "229"
+      },
+      "salePrice": {
+        "USD": "199"
+      },
+      "stock": 48,
+      "attributes": {
+        "en": {
+          "Finish": "Warm White"
+        },
+        "zh": {
+          "外观": "暖白"
+        },
+        "ja": {
+          "仕上げ": "ウォームホワイト"
+        },
+        "ko": {
+          "마감": "웜 화이트"
+        }
+      },
+      "images": [
+        "vecaro-halo-headphones-05.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Halo Headphones Over-Ear Wireless Headphones for Home Listening</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Over-ear cups with a light accent</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-halo-headphones-01.jpg\" alt=\"Halo Headphones Over-Ear Wireless Headphones for Home Listening · 1\"></figure><figure><img src=\"vecaro-halo-headphones-02.jpg\" alt=\"Halo Headphones Over-Ear Wireless Headphones for Home Listening · 2\"></figure><figure><img src=\"vecaro-halo-headphones-03.jpg\" alt=\"Halo Headphones Over-Ear Wireless Headphones for Home Listening · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The cups close around the ear without a heavy clamp. Side buttons and a USB-C port sit on the right cup.</p></section><section><h3>Everyday use</h3><p>Pair them with Stem Microphone when the desk needs both listening and recording.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Matte graphite, fabric ear pads</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth and USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Headphones, cable, carry note</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">光环耳机 头戴式无线耳机 适合在家完整聆听</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">头戴耳罩，带光线点缀</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-halo-headphones-01.jpg\" alt=\"光环耳机 头戴式无线耳机 适合在家完整聆听 · 1\"></figure><figure><img src=\"vecaro-halo-headphones-02.jpg\" alt=\"光环耳机 头戴式无线耳机 适合在家完整聆听 · 2\"></figure><figure><img src=\"vecaro-halo-headphones-03.jpg\" alt=\"光环耳机 头戴式无线耳机 适合在家完整聆听 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>耳罩包住耳朵，夹力不重。右侧耳罩有侧键和 USB-C 口。</p></section><section><h3>使用场景</h3><p>桌面需要听和录时，可与立式麦克风搭配。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>哑光石墨，织物耳垫</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙与 USB-C</td></tr><tr><th scope=\"row\">包装</th><td>耳机、线缆、收纳说明</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">ハローヘッドホン 自宅でじっくり聴くオーバーイヤーワイヤレスヘッドホン</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">光のアクセント付きオーバーイヤー</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-halo-headphones-01.jpg\" alt=\"ハローヘッドホン 自宅でじっくり聴くオーバーイヤーワイヤレスヘッドホン · 1\"></figure><figure><img src=\"vecaro-halo-headphones-02.jpg\" alt=\"ハローヘッドホン 自宅でじっくり聴くオーバーイヤーワイヤレスヘッドホン · 2\"></figure><figure><img src=\"vecaro-halo-headphones-03.jpg\" alt=\"ハローヘッドホン 自宅でじっくり聴くオーバーイヤーワイヤレスヘッドホン · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>カップは耳を包み、締め付けは強くありません。右カップにサイドボタンと USB-C があります。</p></section><section><h3>使用シーン</h3><p>聴くことと録ることが必要な机ではステムマイクと組み合わせます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>マットグラファイト、ファブリックイヤーパッド</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth と USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>ヘッドホン、ケーブル、収納案内</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">헤일로 헤드폰 집에서 오래 듣기 좋은 오버이어 무선 헤드폰</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">빛 포인트가 있는 오버이어 컵</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-halo-headphones-01.jpg\" alt=\"헤일로 헤드폰 집에서 오래 듣기 좋은 오버이어 무선 헤드폰 · 1\"></figure><figure><img src=\"vecaro-halo-headphones-02.jpg\" alt=\"헤일로 헤드폰 집에서 오래 듣기 좋은 오버이어 무선 헤드폰 · 2\"></figure><figure><img src=\"vecaro-halo-headphones-03.jpg\" alt=\"헤일로 헤드폰 집에서 오래 듣기 좋은 오버이어 무선 헤드폰 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>컵이 귀를 감싸고 조임은 세지 않습니다. 오른쪽 컵에 측면 버튼과 USB-C가 있습니다.</p></section><section><h3>사용 장면</h3><p>듣고 녹음해야 하는 책상에서는 스템 마이크와 함께 둘 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>무광 그래파이트, 패브릭 이어패드</td></tr><tr><th scope=\"row\">연결</th><td>블루투스와 USB-C</td></tr><tr><th scope=\"row\">구성</th><td>헤드폰, 케이블, 보관 안내</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Halo Over-Ear Headphones</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Over-ear cups with a light accent</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-halo-headphones-01.jpg\" alt=\"Halo Over-Ear Headphones · 1\"></figure><figure><img src=\"vecaro-halo-headphones-02.jpg\" alt=\"Halo Over-Ear Headphones · 2\"></figure><figure><img src=\"vecaro-halo-headphones-03.jpg\" alt=\"Halo Over-Ear Headphones · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Soft pads surround the ears and a fine line of light traces each cup.</p></section><section><h3>Everyday use</h3><p>Reach for the side controls without looking away from a film or your editing timeline.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Graphite / Warm White</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth and USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Headphones, cable, carry note</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/pixen-stem-mic\">Stem USB-C Microphone</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Halo 光环头戴式耳机</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">头戴耳罩，带光线点缀</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-halo-headphones-01.jpg\" alt=\"Halo 光环头戴式耳机 · 1\"></figure><figure><img src=\"vecaro-halo-headphones-02.jpg\" alt=\"Halo 光环头戴式耳机 · 2\"></figure><figure><img src=\"vecaro-halo-headphones-03.jpg\" alt=\"Halo 光环头戴式耳机 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>柔软耳垫包围双耳，一圈细光勾勒出耳罩的轮廓。</p></section><section><h3>使用场景</h3><p>看电影或剪视频时，手指沿耳罩边缘就能找到侧键，视线可以留在屏幕上。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>石墨灰 / 暖白</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙与 USB-C</td></tr><tr><th scope=\"row\">包装</th><td>耳机、线缆、收纳说明</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/pixen-stem-mic\">Stem 立式 USB-C 麦克风</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">ハローヘッドホン</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">光のアクセント付きオーバーイヤー</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-halo-headphones-01.jpg\" alt=\"ハローヘッドホン · 1\"></figure><figure><img src=\"vecaro-halo-headphones-02.jpg\" alt=\"ハローヘッドホン · 2\"></figure><figure><img src=\"vecaro-halo-headphones-03.jpg\" alt=\"ハローヘッドホン · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>耳を包むパッドの外側を、細い光のラインが縁取ります。</p></section><section><h3>使用シーン</h3><p>映画を観るときも映像を編集するときも、画面から目を離さず側面のボタンに手が届きます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>グラファイト / ウォームホワイト</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth と USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>ヘッドホン、ケーブル、収納案内</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/pixen-stem-mic\">ステム USB-Cマイク</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">헤일로 오버이어 헤드폰</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">빛 포인트가 있는 오버이어 컵</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-halo-headphones-01.jpg\" alt=\"헤일로 오버이어 헤드폰 · 1\"></figure><figure><img src=\"vecaro-halo-headphones-02.jpg\" alt=\"헤일로 오버이어 헤드폰 · 2\"></figure><figure><img src=\"vecaro-halo-headphones-03.jpg\" alt=\"헤일로 오버이어 헤드폰 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>부드러운 패드가 귀를 감싸고 가느다란 빛이 이어컵의 윤곽을 따라 흐릅니다.</p></section><section><h3>사용 장면</h3><p>영화를 보거나 영상을 편집할 때 화면에 시선을 둔 채 옆면 버튼을 찾을 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>그래파이트 / 웜 화이트</td></tr><tr><th scope=\"row\">연결</th><td>블루투스와 USB-C</td></tr><tr><th scope=\"row\">구성</th><td>헤드폰, 케이블, 보관 안내</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/pixen-stem-mic\">스템 USB-C 마이크</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "vecaro",
   "categorySlug": "audio",
@@ -47,32 +90,32 @@
   "specifications": {
     "en": {
       "Brand": "Vecaro",
-      "Product": "Halo Headphones Over-Ear Wireless Headphones for Home Listening",
-      "Finish": "Matte graphite, fabric ear pads",
+      "Product": "Halo Over-Ear Headphones",
+      "Finish": "Graphite / Warm White",
       "Key feature": "Over-ear cups with a light accent",
       "Connectivity": "Bluetooth and USB-C",
       "In the box": "Headphones, cable, carry note"
     },
     "zh": {
       "品牌": "Vecaro",
-      "品名": "光环耳机 头戴式无线耳机 适合在家完整聆听",
-      "外观": "哑光石墨，织物耳垫",
+      "品名": "Halo 光环头戴式耳机",
+      "外观": "石墨灰 / 暖白",
       "主要特点": "头戴耳罩，带光线点缀",
       "连接": "蓝牙与 USB-C",
       "包装": "耳机、线缆、收纳说明"
     },
     "ja": {
       "ブランド": "Vecaro",
-      "品名": "ハローヘッドホン 自宅でじっくり聴くオーバーイヤーワイヤレスヘッドホン",
-      "仕上げ": "マットグラファイト、ファブリックイヤーパッド",
+      "品名": "ハローヘッドホン",
+      "仕上げ": "グラファイト / ウォームホワイト",
       "主な特徴": "光のアクセント付きオーバーイヤー",
       "接続": "Bluetooth と USB-C",
       "同梱": "ヘッドホン、ケーブル、収納案内"
     },
     "ko": {
       "브랜드": "Vecaro",
-      "품명": "헤일로 헤드폰 집에서 오래 듣기 좋은 오버이어 무선 헤드폰",
-      "마감": "무광 그래파이트, 패브릭 이어패드",
+      "품명": "헤일로 오버이어 헤드폰",
+      "마감": "그래파이트 / 웜 화이트",
       "주요 특징": "빛 포인트가 있는 오버이어 컵",
       "연결": "블루투스와 USB-C",
       "구성": "헤드폰, 케이블, 보관 안내"
@@ -86,15 +129,15 @@
     "height": "190"
   },
   "seoTitle": {
-    "en": "Vecaro Halo · Wireless over-ear headphones | Zivo Devices",
-    "zh": "Vecaro 光环耳机 · 无线包耳式耳机 | Zivo Devices",
-    "ja": "Vecaro ハローヘッドホン ワイヤレス・オーバーイヤー型 | Zivo Devices",
-    "ko": "Vecaro 헤일로 무선 오버이어 헤드폰 | Zivo Devices"
+    "en": "Vecaro Halo Over-Ear Headphones · Demo Store | ZivoCommerce",
+    "zh": "Vecaro Halo 光环头戴式耳机 · 演示商城 | ZivoCommerce",
+    "ja": "Vecaro ハローヘッドホン · デモストア | ZivoCommerce",
+    "ko": "Vecaro 헤일로 오버이어 헤드폰 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "A padded headband and full ear cups frame long listening sessions. A fine line of light traces the graphite finish on each cup.",
-    "zh": "想从头听完一张专辑时，戴上包耳式耳罩。头梁内侧加了软垫，石墨色耳罩上的细灯带勾出外轮廓。",
-    "ja": "アルバムを通して聴く夜に。クッション入りのヘッドバンドと耳を包むカップに、細い光のラインを添えました。",
-    "ko": "앨범 한 장을 끝까지 듣는 저녁에 어울리는 푹신한 헤드밴드와 귀를 감싸는 이어컵에 가느다란 조명으로 포인트를 더했습니다."
+    "en": "Explore the Vecaro Halo Over-Ear Headphones in the ZivoCommerce demo store. Switch colors to compare product photos and check availability.",
+    "zh": "在 ZivoCommerce 演示商城体验 Vecaro Halo 光环头戴式耳机 商品页。切换配色，查看对应的商品图片与库存。",
+    "ja": "ZivoCommerce デモストアでVecaroのハローヘッドホンを紹介。色を切り替えて商品写真と在庫を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Vecaro 헤일로 오버이어 헤드폰 상품 페이지를 둘러보세요. 색상별 사진과 재고를 확인하세요."
   }
 }

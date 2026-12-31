@@ -2,7 +2,7 @@
   "title": "Orders & Shipping",
   "slug": "orders-shipping",
   "language": "en",
-  "content": "<p><em>Last updated: December 2026</em></p><h1>Orders &amp; Shipping</h1><p>A sample order in this demo follows the cart, checkout, and order-history pages. Standard delivery is $12, express is $28, and standard shipping is free over $200.</p><ol><li>Add a device such as Folio Laptop or Pebble Buds to the cart</li><li>Review the sample shipping option</li><li>Open order history to see how a completed demo order is listed</li></ol><p>Full rates are on the <a href=\"/post/shipping-policy\">Shipping Policy</a> page.</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"Orders & Shipping\"></figure>",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>Orders &amp; Shipping</h1><p class=\"zivo-note\">Zivo Devices is a fictional store built with ZivoCommerce. Products and orders are for demonstration only. Nothing will be shipped.</p><p>A sample order in this demo follows the cart, checkout, and order-history pages. Standard delivery is $12, express is $28, and standard shipping is free over $200.</p><ol><li>Add a device such as Folio Laptop or Pebble Buds to the cart</li><li>Review the sample shipping option</li><li>Open order history to see how a completed demo order is listed</li></ol><p>Full rates are on the <a href=\"/post/shipping-policy\">Shipping Policy</a> page.</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"Orders & Shipping\"></figure>",
   "excerpt": "A short guide to sample orders and shipping in the demo store.",
   "categorySlug": "official",
   "coverImage": "zivo-block-desk.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "How demo orders move through checkout | Zivo Devices",
-  "seoDescription": "Follow an item from the shopping cart to delivery selection, then see where the order appears in your account history."
+  "seoTitle": "How demo orders move through checkout · Demo Store | ZivoCommerce",
+  "seoDescription": "ZivoCommerce demo store. Follow an item from the shopping cart to delivery selection, then see where the order appears in your account history."
 }

@@ -2,7 +2,7 @@
   "title": "返品ポリシー",
   "slug": "return-policy",
   "language": "ja",
-  "content": "<p><em>最終更新：2026年12月</em></p><h1>返品ポリシー</h1><p>この見本ポリシーは未使用のデモ掲載について 14 日の返品期間を示します。カタログは実店舗ではないため、実際の返品は履行されません。フッターとアカウントの流れに完全なポリシーを置くためのページです。</p><h2>見本条件</h2><ul><li>見本の元箱のままの未使用機器</li><li>見本配達日から 14 日以内の連絡</li><li>開封したイヤーチップや破損したドローンは品質メモとして扱い、実クレームではありません</li></ul><p>返品経路を試す場合は <a href=\"/post/contact-us\">お問い合わせ</a> から書いてください。</p><figure><img src=\"zivo-carousel-drone.jpg\" alt=\"返品ポリシー\"></figure>",
+  "content": "<p><em>最終更新：2026年12月</em></p><h1>返品ポリシー</h1><p class=\"zivo-note\">Zivo Devices は ZivoCommerce で構築した架空のデモストアです。商品と注文は体験用で、販売や発送は行いません。</p><p>この見本ポリシーは未使用のデモ掲載について 14 日の返品期間を示します。カタログは実店舗ではないため、実際の返品は履行されません。フッターとアカウントの流れに完全なポリシーを置くためのページです。</p><h2>見本条件</h2><ul><li>見本の元箱のままの未使用機器</li><li>見本配達日から 14 日以内の連絡</li><li>開封したイヤーチップや破損したドローンは品質メモとして扱い、実クレームではありません</li></ul><p>返品経路を試す場合は <a href=\"/post/contact-us\">お問い合わせ</a> から書いてください。</p><figure><img src=\"zivo-carousel-drone.jpg\" alt=\"返品ポリシー\"></figure>",
   "excerpt": "デモカタログの見本 14 日返品案内。",
   "categorySlug": "official",
   "coverImage": "zivo-carousel-drone.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "デモ返品の条件と14日間の期限 | Zivo Devices",
-  "seoDescription": "到着後14日以内という期限や未使用品の包装条件、連絡方法を説明します。実際の返品は受け付けていません。"
+  "seoTitle": "デモ返品の条件と14日間の期限 · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。到着後14日以内という期限や未使用品の包装条件、連絡方法を説明します。実際の返品は受け付けていません。"
 }

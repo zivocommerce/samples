@@ -2,7 +2,7 @@
   "title": "配送政策",
   "slug": "shipping-policy",
   "language": "zh",
-  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>配送政策</h1><p>Zivo Devices 演示店使用样品配送，方便查看结账。样品标准配送 $12，订单满 $200 免标准运费。样品加急配送 $28。</p><h2>自提</h2><p>样品柜台位于洛杉矶 100 Demo Street。营业时间为周一至周六 10:00–18:00。该地址是虚构的。</p><h2>哪些商品走配送</h2><p>目录里从环形戒指到折叠无人机的实体商品，都使用同一套样品模板。短指南见 <a href=\"/post/orders-shipping\">订单与配送</a>。</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"配送政策\"></figure>",
+  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>配送政策</h1><p class=\"zivo-note\">Zivo Devices 是基于 ZivoCommerce 搭建的虚构数码商城。商品和订单仅供演示，不实际销售或发货。</p><p>Zivo Devices 演示店使用样品配送，方便查看结账。样品标准配送 $12，订单满 $200 免标准运费。样品加急配送 $28。</p><h2>自提</h2><p>样品柜台位于洛杉矶 100 Demo Street。营业时间为周一至周六 10:00–18:00。该地址是虚构的。</p><h2>哪些商品走配送</h2><p>目录里从环形戒指到折叠无人机的实体商品，都使用同一套样品模板。短指南见 <a href=\"/post/orders-shipping\">订单与配送</a>。</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"配送政策\"></figure>",
   "excerpt": "演示目录的样品运费与自提说明。",
   "categorySlug": "official",
   "coverImage": "zivo-block-desk.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "配送运费、包邮门槛与自提时间 | Zivo Devices",
-  "seoDescription": "演示订单标准配送 12 美元，加急 28 美元，满 200 美元免标准运费。另列洛杉矶虚构自提点的开放时间。"
+  "seoTitle": "配送运费、包邮门槛与自提时间 · 演示商城 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 演示商城。演示订单标准配送 12 美元，加急 28 美元，满 200 美元免标准运费。另列洛杉矶虚构自提点的开放时间。"
 }

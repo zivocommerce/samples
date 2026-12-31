@@ -2,8 +2,8 @@
   "title": "小房间里的一张桌子",
   "slug": "desk-for-a-small-room",
   "language": "zh",
-  "content": "<p>Zivo Devices 是演示目录。这篇短记展示日志页如何谈论样品桌面套装。</p><p>小房间不需要很深的工作站。<a href=\"/product/xyron-folio-laptop\">对开笔记本</a>可以合上靠墙，直到一天开始。需要第二块屏时，<a href=\"/product/xyron-carry-display\">随行显示器</a>用自己的支架立起来，下班后再折起。</p><h2>让输入设备保持安静</h2><p><a href=\"/product/pixen-rail-keyboard\">轨道键盘</a>和 <a href=\"/product/pixen-glide-mouse\">滑行鼠标</a>都很矮，桌上还能放笔记本。<a href=\"/product/pixen-clip-webcam\">夹式摄像头</a>和 <a href=\"/product/pixen-stem-mic\">立式麦克风</a>只在通话时再放上来。</p><figure><img src=\"zivo-journal-desk.jpg\" alt=\"小房间里的一张桌子\"></figure><p>样品布局要的是留白：一台电脑、一块附加屏，以及可以离开桌面的工具。</p>",
-  "excerpt": "对开笔记本、随行显示器和 Pixen 键盘如何共用一张短桌，又不挤满房间。",
+  "content": "<p>布置小书桌时，我先摊开一本常用的笔记本。给它留好位置，才知道第二块屏幕还能放在哪儿。</p><figure><img src=\"zivo-journal-desk.jpg\" alt=\"小房间里的一张桌子\"></figure><h2>先摆每天都用的东西</h2><p>把<a href=\"/product/xyron-folio-laptop\">对开笔记本</a>摆在正前方，<a href=\"/product/xyron-carry-display\">随行显示器</a>斜放在惯用手的另一侧，专门放参考资料。打开一份文档，试着一边看资料，一边在纸上记两行字。</p><figure><img src=\"desk-for-a-small-room-detail.jpg\" alt=\"对开笔记本\"></figure><h2>一通电话之后</h2><p><a href=\"/product/pixen-rail-keyboard\">轨道键盘</a>往前推一点，给<a href=\"/product/pixen-glide-mouse\">滑行鼠标</a>留出划动的距离。开会时再装上<a href=\"/product/pixen-clip-webcam\">夹式摄像头</a>，把<a href=\"/product/pixen-stem-mic\">立式麦克风</a>放在打字手的另一边。结束后把这两件一起收进浅盘。</p><p class=\"zivo-note\">今晚收桌前，试试能不能只挪一件东西，就把工作桌变回一张可以吃饭的小桌。</p>",
+  "excerpt": "布置小书桌时，我先摊开一本常用的笔记本。给它留好位置，才知道第二块屏幕还能放在哪儿。",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-desk.jpg",
   "tags": [
@@ -13,6 +13,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-11-04T08:00:00.000Z",
-  "seoTitle": "小书桌的双屏布局，给鼠标和纸笔留位置 | Zivo Devices",
-  "seoDescription": "笔记本旁边加一块便携屏，键盘该往哪儿挪？用 Folio、Carry 和 Pixen 键盘试排一张小房间里的工作桌。"
+  "seoTitle": "小书桌的双屏布局，给鼠标和纸笔留位置 · 演示商城 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 演示商城。笔记本旁边加一块便携屏，键盘该往哪儿挪？用 Folio、Carry 和 Pixen 键盘试排一张小房间里的工作桌。"
 }

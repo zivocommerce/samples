@@ -1,18 +1,18 @@
 {
   "name": {
-    "en": "Module Keyboard Compact Wireless Keyboard for a Small Desk",
-    "zh": "模块键盘 紧凑无线键盘 适合小桌面日常输入",
-    "ja": "モジュールキーボード 小さなデスク向けコンパクトワイヤレスキーボード",
-    "ko": "모듈 키보드 작은 책상용 컴팩트 무선 키보드"
+    "en": "Module Mechanical Keyboard",
+    "zh": "Module 模块机械键盘",
+    "ja": "モジュール メカニカルキーボード",
+    "ko": "모듈 기계식 키보드"
   },
   "slug": "pixen-module-keyboard",
   "description": {
-    "en": "Module Keyboard is a compact mechanical keyboard with a floating key bed and a small control module. It is for a desk that wants a clear, modular layout.",
-    "zh": "模块键盘是紧凑机械键盘，键床悬浮，带小控制模块。适合想要清晰模块化布局的桌面。",
-    "ja": "モジュールキーボードは浮いたキーベッドと小さな操作モジュールのコンパクト機械式です。すっきりした机向けです。",
-    "ko": "모듈 키보드는 떠 있는 키 베드와 작은 조작 모듈이 있는 컴팩트 기계식 키보드입니다. 단정한 책상을 위한 구성입니다."
+    "en": "Raised keys and a separate control module share a compact frame with mint accents.",
+    "zh": "悬浮键帽下露出薄荷绿灯带，紧凑键区旁配有可拆分的控制模块。",
+    "ja": "浮き上がったキーと独立した操作モジュールに、ミント色の光を添えました。",
+    "ko": "높게 올라온 키캡 아래로 민트색 빛이 보이고 옆에는 별도 조작 모듈이 있습니다."
   },
-  "hasVariants": false,
+  "hasVariants": true,
   "variants": [
     {
       "sku": "PX-MOD",
@@ -21,17 +21,58 @@
       },
       "salePrice": {},
       "stock": 56,
-      "attributes": {},
+      "attributes": {
+        "en": {
+          "Finish": "Graphite"
+        },
+        "zh": {
+          "外观": "石墨灰"
+        },
+        "ja": {
+          "仕上げ": "グラファイト"
+        },
+        "ko": {
+          "마감": "그래파이트"
+        }
+      },
       "images": [
-        "pixen-module-keyboard-01.jpg"
+        "pixen-module-keyboard-01.jpg",
+        "pixen-module-keyboard-02.jpg",
+        "pixen-module-keyboard-03.jpg",
+        "pixen-module-keyboard-06.jpg"
+      ]
+    },
+    {
+      "sku": "PX-MOD-LIGHT-GRAY",
+      "price": {
+        "USD": "189"
+      },
+      "salePrice": {},
+      "stock": 56,
+      "attributes": {
+        "en": {
+          "Finish": "Light Gray"
+        },
+        "zh": {
+          "外观": "浅灰"
+        },
+        "ja": {
+          "仕上げ": "ライトグレー"
+        },
+        "ko": {
+          "마감": "라이트 그레이"
+        }
+      },
+      "images": [
+        "pixen-module-keyboard-05.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Module Keyboard Compact Wireless Keyboard for a Small Desk</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Compact bed plus control module</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-module-keyboard-01.jpg\" alt=\"Module Keyboard Compact Wireless Keyboard for a Small Desk · 1\"></figure><figure><img src=\"pixen-module-keyboard-02.jpg\" alt=\"Module Keyboard Compact Wireless Keyboard for a Small Desk · 2\"></figure><figure><img src=\"pixen-module-keyboard-03.jpg\" alt=\"Module Keyboard Compact Wireless Keyboard for a Small Desk · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The extra module sits beside the main bed so volume or a shortcut can live off the letter keys.</p></section><section><h3>Everyday use</h3><p>Pair it with Glide Mouse and Folio Laptop for a complete small-desk set.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark gray keycaps and frame</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C and Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Keyboard, module, cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">模块键盘 紧凑无线键盘 适合小桌面日常输入</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">紧凑键床加控制模块</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-module-keyboard-01.jpg\" alt=\"模块键盘 紧凑无线键盘 适合小桌面日常输入 · 1\"></figure><figure><img src=\"pixen-module-keyboard-02.jpg\" alt=\"模块键盘 紧凑无线键盘 适合小桌面日常输入 · 2\"></figure><figure><img src=\"pixen-module-keyboard-03.jpg\" alt=\"模块键盘 紧凑无线键盘 适合小桌面日常输入 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>附加模块在主键床旁边，音量或快捷键可以离开字母区。</p></section><section><h3>使用场景</h3><p>可与滑行鼠标、对开笔记本组成完整的小桌面套装。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深灰键帽与边框</td></tr><tr><th scope=\"row\">连接</th><td>USB-C 与蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>键盘、模块、线缆</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">モジュールキーボード 小さなデスク向けコンパクトワイヤレスキーボード</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">コンパクトベッドと操作モジュール</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-module-keyboard-01.jpg\" alt=\"モジュールキーボード 小さなデスク向けコンパクトワイヤレスキーボード · 1\"></figure><figure><img src=\"pixen-module-keyboard-02.jpg\" alt=\"モジュールキーボード 小さなデスク向けコンパクトワイヤレスキーボード · 2\"></figure><figure><img src=\"pixen-module-keyboard-03.jpg\" alt=\"モジュールキーボード 小さなデスク向けコンパクトワイヤレスキーボード · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>追加モジュールはメインベッドの横にあり、音量やショートカットを文字キーから離せます。</p></section><section><h3>使用シーン</h3><p>グライドマウスとフォリオノートと合わせて小さな机のセットになります。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>ダークグレーのキーキャップとフレーム</td></tr><tr><th scope=\"row\">接続</th><td>USB-C と Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>キーボード、モジュール、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">모듈 키보드 작은 책상용 컴팩트 무선 키보드</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">컴팩트 베드와 조작 모듈</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-module-keyboard-01.jpg\" alt=\"모듈 키보드 작은 책상용 컴팩트 무선 키보드 · 1\"></figure><figure><img src=\"pixen-module-keyboard-02.jpg\" alt=\"모듈 키보드 작은 책상용 컴팩트 무선 키보드 · 2\"></figure><figure><img src=\"pixen-module-keyboard-03.jpg\" alt=\"모듈 키보드 작은 책상용 컴팩트 무선 키보드 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>추가 모듈은 메인 베드 옆에 있어 볼륨이나 단축키를 글자 키에서 떼어 둘 수 있습니다.</p></section><section><h3>사용 장면</h3><p>글라이드 마우스, 폴리오 노트북과 함께 작은 책상 세트를 만들 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>다크 그레이 키캡과 프레임</td></tr><tr><th scope=\"row\">연결</th><td>USB-C와 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>키보드, 모듈, 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Module Mechanical Keyboard</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Compact bed plus control module</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-module-keyboard-01.jpg\" alt=\"Module Mechanical Keyboard · 1\"></figure><figure><img src=\"pixen-module-keyboard-02.jpg\" alt=\"Module Mechanical Keyboard · 2\"></figure><figure><img src=\"pixen-module-keyboard-03.jpg\" alt=\"Module Mechanical Keyboard · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Raised keys and a separate control module share a compact frame with mint accents.</p></section><section><h3>Everyday use</h3><p>Move the side module out of the way when you need room for a sketchbook beside the keyboard.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Graphite / Light Gray</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C and Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Keyboard, module, cable</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/pixen-glide-mouse\">Glide Wireless Mouse</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Module 模块机械键盘</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">紧凑键床加控制模块</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-module-keyboard-01.jpg\" alt=\"Module 模块机械键盘 · 1\"></figure><figure><img src=\"pixen-module-keyboard-02.jpg\" alt=\"Module 模块机械键盘 · 2\"></figure><figure><img src=\"pixen-module-keyboard-03.jpg\" alt=\"Module 模块机械键盘 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>悬浮键帽下露出薄荷绿灯带，紧凑键区旁配有可拆分的控制模块。</p></section><section><h3>使用场景</h3><p>切换到手绘时，把侧边模块移开，键盘旁就能多留出一块放速写本的地方。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>石墨灰 / 浅灰</td></tr><tr><th scope=\"row\">连接</th><td>USB-C 与蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>键盘、模块、线缆</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/pixen-glide-mouse\">Glide 滑行无线鼠标</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">モジュール メカニカルキーボード</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">コンパクトベッドと操作モジュール</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-module-keyboard-01.jpg\" alt=\"モジュール メカニカルキーボード · 1\"></figure><figure><img src=\"pixen-module-keyboard-02.jpg\" alt=\"モジュール メカニカルキーボード · 2\"></figure><figure><img src=\"pixen-module-keyboard-03.jpg\" alt=\"モジュール メカニカルキーボード · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>浮き上がったキーと独立した操作モジュールに、ミント色の光を添えました。</p></section><section><h3>使用シーン</h3><p>スケッチを始めるときは横のモジュールを外して、ノートを広げる場所を作れます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>グラファイト / ライトグレー</td></tr><tr><th scope=\"row\">接続</th><td>USB-C と Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>キーボード、モジュール、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/pixen-glide-mouse\">グライド ワイヤレスマウス</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">모듈 기계식 키보드</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">컴팩트 베드와 조작 모듈</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-module-keyboard-01.jpg\" alt=\"모듈 기계식 키보드 · 1\"></figure><figure><img src=\"pixen-module-keyboard-02.jpg\" alt=\"모듈 기계식 키보드 · 2\"></figure><figure><img src=\"pixen-module-keyboard-03.jpg\" alt=\"모듈 기계식 키보드 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>높게 올라온 키캡 아래로 민트색 빛이 보이고 옆에는 별도 조작 모듈이 있습니다.</p></section><section><h3>사용 장면</h3><p>그림을 그릴 때는 옆 모듈을 옮겨 스케치북을 펼칠 자리를 만들어 보세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>그래파이트 / 라이트 그레이</td></tr><tr><th scope=\"row\">연결</th><td>USB-C와 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>키보드, 모듈, 케이블</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/pixen-glide-mouse\">글라이드 무선 마우스</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "pixen",
   "categorySlug": "computing",
@@ -46,32 +87,32 @@
   "specifications": {
     "en": {
       "Brand": "Pixen",
-      "Product": "Module Keyboard Compact Wireless Keyboard for a Small Desk",
-      "Finish": "Dark gray keycaps and frame",
+      "Product": "Module Mechanical Keyboard",
+      "Finish": "Graphite / Light Gray",
       "Key feature": "Compact bed plus control module",
       "Connectivity": "USB-C and Bluetooth",
       "In the box": "Keyboard, module, cable"
     },
     "zh": {
       "品牌": "Pixen",
-      "品名": "模块键盘 紧凑无线键盘 适合小桌面日常输入",
-      "外观": "深灰键帽与边框",
+      "品名": "Module 模块机械键盘",
+      "外观": "石墨灰 / 浅灰",
       "主要特点": "紧凑键床加控制模块",
       "连接": "USB-C 与蓝牙",
       "包装": "键盘、模块、线缆"
     },
     "ja": {
       "ブランド": "Pixen",
-      "品名": "モジュールキーボード 小さなデスク向けコンパクトワイヤレスキーボード",
-      "仕上げ": "ダークグレーのキーキャップとフレーム",
+      "品名": "モジュール メカニカルキーボード",
+      "仕上げ": "グラファイト / ライトグレー",
       "主な特徴": "コンパクトベッドと操作モジュール",
       "接続": "USB-C と Bluetooth",
       "同梱": "キーボード、モジュール、ケーブル"
     },
     "ko": {
       "브랜드": "Pixen",
-      "품명": "모듈 키보드 작은 책상용 컴팩트 무선 키보드",
-      "마감": "다크 그레이 키캡과 프레임",
+      "품명": "모듈 기계식 키보드",
+      "마감": "그래파이트 / 라이트 그레이",
       "주요 특징": "컴팩트 베드와 조작 모듈",
       "연결": "USB-C와 블루투스",
       "구성": "키보드, 모듈, 케이블"
@@ -85,15 +126,15 @@
     "height": "32"
   },
   "seoTitle": {
-    "en": "Pixen Module · Wireless mechanical keyboard | Zivo Devices",
-    "zh": "Pixen 模块键盘 · 紧凑型无线机械键盘 | Zivo Devices",
-    "ja": "Pixen モジュールキーボード 小型無線メカニカル | Zivo Devices",
-    "ko": "Pixen 모듈 키보드 소형 무선 기계식 키보드 | Zivo Devices"
+    "en": "Pixen Module Mechanical Keyboard · Demo Store | ZivoCommerce",
+    "zh": "Pixen Module 模块机械键盘 · 演示商城 | ZivoCommerce",
+    "ja": "Pixen モジュール メカニカルキーボード · デモストア | ZivoCommerce",
+    "ko": "Pixen 모듈 기계식 키보드 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "A floating key layout and a dedicated control module share a narrow deck, leaving more space for the mouse on a small desk.",
-    "zh": "小桌面也能给鼠标多留一点活动空间。悬浮按键与独立控制模块排在紧凑的键盘面板上，减少了桌面走线。",
-    "ja": "浮いて見えるキーと操作モジュールをコンパクトに配置。配線を減らし、小さな机でもマウスを動かす場所を確保できます。",
-    "ko": "플로팅 키와 별도 조작 모듈을 좁은 본체에 담아 작은 책상에서도 마우스를 움직일 자리를 남겼습니다."
+    "en": "Explore the Pixen Module Mechanical Keyboard in the ZivoCommerce demo store. Switch colors to compare product photos and check availability.",
+    "zh": "在 ZivoCommerce 演示商城体验 Pixen Module 模块机械键盘 商品页。切换配色，查看对应的商品图片与库存。",
+    "ja": "ZivoCommerce デモストアでPixenのモジュール メカニカルキーボードを紹介。色を切り替えて商品写真と在庫を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Pixen 모듈 기계식 키보드 상품 페이지를 둘러보세요. 색상별 사진과 재고를 확인하세요."
   }
 }

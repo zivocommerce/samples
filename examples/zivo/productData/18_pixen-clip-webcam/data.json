@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Clip Webcam Clip-On Webcam for Laptop and Monitor Edges",
-    "zh": "夹式摄像头 夹持式摄像头 可固定在笔记本或显示器边缘",
-    "ja": "クリップウェブカム ノートPCやモニター縁に挟めるクリップ式カメラ",
-    "ko": "클립 웹캠 노트북과 모니터 가장자리에 고정하는 클립형 웹캠"
+    "en": "Clip USB-C Webcam",
+    "zh": "Clip 夹式 USB-C 摄像头",
+    "ja": "クリップ ウェブカメラ",
+    "ko": "클립 웹캠"
   },
   "slug": "pixen-clip-webcam",
   "description": {
-    "en": "Clip Webcam is a small desk camera with a clip mount and a dark lens housing. It is the Pixen camera for calls on Folio Laptop or Carry Display.",
-    "zh": "夹式摄像头是带夹具的小型桌面相机，镜头舱深色。用于对开笔记本或随行显示器上的通话。",
-    "ja": "クリップウェブカムはクリップ付きの小さなデスクカメラで、レンズ周りは暗いです。フォリオノートやキャリーディスプレイの通話向けです。",
-    "ko": "클립 웹캠은 클립이 있는 작은 데스크 카메라로, 렌즈 하우징이 어둡습니다. 폴리오 노트북이나 캐리 디스플레이 통화용입니다."
+    "en": "A hinged clip holds the lens just above the screen without taking up desk space.",
+    "zh": "转轴夹座把镜头固定在屏幕上沿，桌面不必另留支架的位置。",
+    "ja": "可動式のクリップで画面の上にレンズを固定でき、机に台を置く必要がありません。",
+    "ko": "접이식 클립으로 화면 위에 렌즈를 고정해 책상에 받침대를 둘 필요가 없습니다."
   },
   "hasVariants": false,
   "variants": [
@@ -28,10 +28,10 @@
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Clip Webcam Clip-On Webcam for Laptop and Monitor Edges</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Clip-on call camera</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-clip-webcam-01.jpg\" alt=\"Clip Webcam Clip-On Webcam for Laptop and Monitor Edges · 1\"></figure><figure><img src=\"pixen-clip-webcam-02.jpg\" alt=\"Clip Webcam Clip-On Webcam for Laptop and Monitor Edges · 2\"></figure><figure><img src=\"pixen-clip-webcam-03.jpg\" alt=\"Clip Webcam Clip-On Webcam for Laptop and Monitor Edges · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The clip sits on a laptop lid or the top of a portable display. The body stays small so it does not cover the screen.</p></section><section><h3>Everyday use</h3><p>Pair it with Stem Microphone when the sample desk is set for a call.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark compact housing</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Webcam, clip, cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">夹式摄像头 夹持式摄像头 可固定在笔记本或显示器边缘</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">夹式通话摄像头</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-clip-webcam-01.jpg\" alt=\"夹式摄像头 夹持式摄像头 可固定在笔记本或显示器边缘 · 1\"></figure><figure><img src=\"pixen-clip-webcam-02.jpg\" alt=\"夹式摄像头 夹持式摄像头 可固定在笔记本或显示器边缘 · 2\"></figure><figure><img src=\"pixen-clip-webcam-03.jpg\" alt=\"夹式摄像头 夹持式摄像头 可固定在笔记本或显示器边缘 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>夹具可夹在笔记本盖或便携屏顶部。机身小，不会挡住屏幕。</p></section><section><h3>使用场景</h3><p>样品桌要通话时，可与立式麦克风搭配。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色紧凑机身</td></tr><tr><th scope=\"row\">连接</th><td>USB-C</td></tr><tr><th scope=\"row\">包装</th><td>摄像头、夹具、线缆</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">クリップウェブカム ノートPCやモニター縁に挟めるクリップ式カメラ</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">クリップ式の通話カメラ</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-clip-webcam-01.jpg\" alt=\"クリップウェブカム ノートPCやモニター縁に挟めるクリップ式カメラ · 1\"></figure><figure><img src=\"pixen-clip-webcam-02.jpg\" alt=\"クリップウェブカム ノートPCやモニター縁に挟めるクリップ式カメラ · 2\"></figure><figure><img src=\"pixen-clip-webcam-03.jpg\" alt=\"クリップウェブカム ノートPCやモニター縁に挟めるクリップ式カメラ · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>クリップはノートの蓋や携帯ディスプレイの上に付きます。本体は小さく、画面を隠しません。</p></section><section><h3>使用シーン</h3><p>見本机で通話するときはステムマイクと組み合わせます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い小型筐体</td></tr><tr><th scope=\"row\">接続</th><td>USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>ウェブカメラ、クリップ、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">클립 웹캠 노트북과 모니터 가장자리에 고정하는 클립형 웹캠</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">클립형 통화 카메라</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-clip-webcam-01.jpg\" alt=\"클립 웹캠 노트북과 모니터 가장자리에 고정하는 클립형 웹캠 · 1\"></figure><figure><img src=\"pixen-clip-webcam-02.jpg\" alt=\"클립 웹캠 노트북과 모니터 가장자리에 고정하는 클립형 웹캠 · 2\"></figure><figure><img src=\"pixen-clip-webcam-03.jpg\" alt=\"클립 웹캠 노트북과 모니터 가장자리에 고정하는 클립형 웹캠 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>클립은 노트북 덮개나 휴대용 디스플레이 위에 앉습니다. 본체가 작아 화면을 가리지 않습니다.</p></section><section><h3>사용 장면</h3><p>샘플 책상에서 통화할 때는 스템 마이크와 함께 둘 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 소형 하우징</td></tr><tr><th scope=\"row\">연결</th><td>USB-C</td></tr><tr><th scope=\"row\">구성</th><td>웹캠, 클립, 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Clip USB-C Webcam</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Clip-on call camera</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-clip-webcam-01.jpg\" alt=\"Clip USB-C Webcam · 1\"></figure><figure><img src=\"pixen-clip-webcam-02.jpg\" alt=\"Clip USB-C Webcam · 2\"></figure><figure><img src=\"pixen-clip-webcam-03.jpg\" alt=\"Clip USB-C Webcam · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>A hinged clip holds the lens just above the screen without taking up desk space.</p></section><section><h3>Everyday use</h3><p>Centre it over the window you use for calls so you can read faces close to the lens.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark compact housing</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Webcam, clip, cable</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/pixen-stem-mic\">Stem USB-C Microphone</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Clip 夹式 USB-C 摄像头</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">夹式通话摄像头</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-clip-webcam-01.jpg\" alt=\"Clip 夹式 USB-C 摄像头 · 1\"></figure><figure><img src=\"pixen-clip-webcam-02.jpg\" alt=\"Clip 夹式 USB-C 摄像头 · 2\"></figure><figure><img src=\"pixen-clip-webcam-03.jpg\" alt=\"Clip 夹式 USB-C 摄像头 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>转轴夹座把镜头固定在屏幕上沿，桌面不必另留支架的位置。</p></section><section><h3>使用场景</h3><p>把通话窗口移到镜头正下方，开会时看向对方的表情，视线也更接近镜头。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色紧凑机身</td></tr><tr><th scope=\"row\">连接</th><td>USB-C</td></tr><tr><th scope=\"row\">包装</th><td>摄像头、夹具、线缆</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/pixen-stem-mic\">Stem 立式 USB-C 麦克风</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">クリップ ウェブカメラ</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">クリップ式の通話カメラ</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-clip-webcam-01.jpg\" alt=\"クリップ ウェブカメラ · 1\"></figure><figure><img src=\"pixen-clip-webcam-02.jpg\" alt=\"クリップ ウェブカメラ · 2\"></figure><figure><img src=\"pixen-clip-webcam-03.jpg\" alt=\"クリップ ウェブカメラ · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>可動式のクリップで画面の上にレンズを固定でき、机に台を置く必要がありません。</p></section><section><h3>使用シーン</h3><p>通話ウィンドウをレンズのすぐ下に移すと、相手の表情を見ながら自然に目線を合わせられます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い小型筐体</td></tr><tr><th scope=\"row\">接続</th><td>USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>ウェブカメラ、クリップ、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/pixen-stem-mic\">ステム USB-Cマイク</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">클립 웹캠</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">클립형 통화 카메라</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-clip-webcam-01.jpg\" alt=\"클립 웹캠 · 1\"></figure><figure><img src=\"pixen-clip-webcam-02.jpg\" alt=\"클립 웹캠 · 2\"></figure><figure><img src=\"pixen-clip-webcam-03.jpg\" alt=\"클립 웹캠 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>접이식 클립으로 화면 위에 렌즈를 고정해 책상에 받침대를 둘 필요가 없습니다.</p></section><section><h3>사용 장면</h3><p>통화 창을 렌즈 바로 아래에 두면 상대의 표정을 보면서 자연스럽게 시선을 맞출 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 소형 하우징</td></tr><tr><th scope=\"row\">연결</th><td>USB-C</td></tr><tr><th scope=\"row\">구성</th><td>웹캠, 클립, 케이블</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/pixen-stem-mic\">스템 USB-C 마이크</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "pixen",
   "categorySlug": "imaging",
@@ -45,7 +45,7 @@
   "specifications": {
     "en": {
       "Brand": "Pixen",
-      "Product": "Clip Webcam Clip-On Webcam for Laptop and Monitor Edges",
+      "Product": "Clip USB-C Webcam",
       "Finish": "Dark compact housing",
       "Key feature": "Clip-on call camera",
       "Connectivity": "USB-C",
@@ -53,7 +53,7 @@
     },
     "zh": {
       "品牌": "Pixen",
-      "品名": "夹式摄像头 夹持式摄像头 可固定在笔记本或显示器边缘",
+      "品名": "Clip 夹式 USB-C 摄像头",
       "外观": "深色紧凑机身",
       "主要特点": "夹式通话摄像头",
       "连接": "USB-C",
@@ -61,7 +61,7 @@
     },
     "ja": {
       "ブランド": "Pixen",
-      "品名": "クリップウェブカム ノートPCやモニター縁に挟めるクリップ式カメラ",
+      "品名": "クリップ ウェブカメラ",
       "仕上げ": "暗い小型筐体",
       "主な特徴": "クリップ式の通話カメラ",
       "接続": "USB-C",
@@ -69,7 +69,7 @@
     },
     "ko": {
       "브랜드": "Pixen",
-      "품명": "클립 웹캠 노트북과 모니터 가장자리에 고정하는 클립형 웹캠",
+      "품명": "클립 웹캠",
       "마감": "짙은 소형 하우징",
       "주요 특징": "클립형 통화 카메라",
       "연결": "USB-C",
@@ -84,15 +84,15 @@
     "height": "48"
   },
   "seoTitle": {
-    "en": "Pixen Clip · Screen-mounted webcam | Zivo Devices",
-    "zh": "Pixen 夹式摄像头 · 屏幕边缘安装 | Zivo Devices",
-    "ja": "Pixen クリップウェブカム 画面取り付け型 | Zivo Devices",
-    "ko": "Pixen 클립 웹캠 화면 고정형 카메라 | Zivo Devices"
+    "en": "Pixen Clip USB-C Webcam · Demo Store | ZivoCommerce",
+    "zh": "Pixen Clip 夹式 USB-C 摄像头 · 演示商城 | ZivoCommerce",
+    "ja": "Pixen クリップ ウェブカメラ · デモストア | ZivoCommerce",
+    "ko": "Pixen 클립 웹캠 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Clip the camera to a laptop or monitor and frame your next video call at eye level without adding another stand to the desk.",
-    "zh": "把镜头夹在笔记本或外接显示器上沿，按坐姿调整视频会议的取景高度，桌面上也就少了一只支架。",
-    "ja": "ノートPCや外付けモニターの上端に挟むだけ。卓上スタンドを使わず、目線に合わせて通話の構図を決められます。",
-    "ko": "노트북이나 모니터 상단에 끼워 눈높이에 맞게 화상 회의 구도를 잡아 보세요. 책상 위 스탠드가 필요 없습니다."
+    "en": "Pixen Clip USB-C Webcam in the ZivoCommerce demo store. Clip-on call camera. Browse photos, specifications and box contents.",
+    "zh": "在 ZivoCommerce 演示商城查看 Pixen Clip 夹式 USB-C 摄像头。夹式通话摄像头，可浏览多角度图片、规格和包装清单。",
+    "ja": "ZivoCommerce デモストアでPixenのクリップ ウェブカメラを紹介。クリップ式の通話カメラ。商品写真、仕様、付属品を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Pixen 클립 웹캠 상품을 살펴보세요. 클립형 통화 카메라. 사진과 사양, 구성품을 확인하세요."
   }
 }

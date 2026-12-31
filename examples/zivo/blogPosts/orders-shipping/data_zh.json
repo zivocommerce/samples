@@ -2,7 +2,7 @@
   "title": "订单与配送",
   "slug": "orders-shipping",
   "language": "zh",
-  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>订单与配送</h1><p>本演示的样品订单会经过购物车、结账和订单记录页。标准配送 $12，加急 $28，订单满 $200 免标准运费。</p><ol><li>把对开笔记本或卵石耳机等设备加入购物车</li><li>查看样品配送选项</li><li>打开订单记录，看演示订单如何列出</li></ol><p>完整运费见 <a href=\"/post/shipping-policy\">配送政策</a>。</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"订单与配送\"></figure>",
+  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>订单与配送</h1><p class=\"zivo-note\">Zivo Devices 是基于 ZivoCommerce 搭建的虚构数码商城。商品和订单仅供演示，不实际销售或发货。</p><p>本演示的样品订单会经过购物车、结账和订单记录页。标准配送 $12，加急 $28，订单满 $200 免标准运费。</p><ol><li>把对开笔记本或卵石耳机等设备加入购物车</li><li>查看样品配送选项</li><li>打开订单记录，看演示订单如何列出</li></ol><p>完整运费见 <a href=\"/post/shipping-policy\">配送政策</a>。</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"订单与配送\"></figure>",
   "excerpt": "演示店样品订单与配送的短指南。",
   "categorySlug": "official",
   "coverImage": "zivo-block-desk.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "模拟订单从购物车到订单记录 | Zivo Devices",
-  "seoDescription": "选好一件设备加入购物车，结账时查看可用配送方式，再回到账户里找到这笔演示订单。按步骤了解下单流程。"
+  "seoTitle": "模拟订单从购物车到订单记录 · 演示商城 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 演示商城。选好一件设备加入购物车，结账时查看可用配送方式，再回到账户里找到这笔演示订单。按步骤了解下单流程。"
 }

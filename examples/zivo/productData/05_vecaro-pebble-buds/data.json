@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Pebble Buds Compact Wireless Earbuds for Daily Commute",
-    "zh": "卵石耳机 小巧无线耳塞 适合日常通勤携带",
-    "ja": "ペブルバッズ 毎日の通勤に持ちやすい小型ワイヤレスイヤホン",
-    "ko": "페블 버즈 매일 출퇴근에 챙기기 좋은 소형 무선 이어버드"
+    "en": "Pebble Wireless Earbuds",
+    "zh": "Pebble 卵石无线耳机",
+    "ja": "ペブル ワイヤレスイヤホン",
+    "ko": "페블 무선 이어버드"
   },
   "slug": "vecaro-pebble-buds",
   "description": {
-    "en": "Pebble Buds are small wireless earbuds with a rounded charging case. Graphite and cream finishes share the same shape, so the product page can show a finish switch.",
-    "zh": "卵石耳机是小型无线耳塞，充电盒圆润。石墨灰和奶油白共用同一外形，商品页可以展示外观切换。",
-    "ja": "ペブルバッズは丸い充電ケースの小さなワイヤレスイヤホンです。グラファイトとクリームは同じ形で、仕上げ切替を見せられます。",
-    "ko": "페블 버즈는 둥근 충전 케이스의 작은 무선 이어버드입니다. 그래파이트와 크림은 같은 형태라 마감 전환을 보여 줄 수 있습니다."
+    "en": "Short stems nest in a rounded charging case that slips into a coat pocket.",
+    "zh": "短柄耳机嵌入圆润的充电盒，合盖后就能滑进外套口袋。",
+    "ja": "短い軸のイヤホンを丸いケースに収めると、コートのポケットにもすっと入ります。",
+    "ko": "짧은 이어버드를 둥근 충전 케이스에 넣으면 코트 주머니에 쏙 들어갑니다."
   },
   "hasVariants": true,
   "variants": [
@@ -63,15 +63,16 @@
         }
       },
       "images": [
+        "vecaro-pebble-buds-05.jpg",
         "vecaro-pebble-buds-04.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Pebble Buds Compact Wireless Earbuds for Daily Commute</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Pocket case, two finishes</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-pebble-buds-01.jpg\" alt=\"Pebble Buds Compact Wireless Earbuds for Daily Commute · 1\"></figure><figure><img src=\"vecaro-pebble-buds-02.jpg\" alt=\"Pebble Buds Compact Wireless Earbuds for Daily Commute · 2\"></figure><figure><img src=\"vecaro-pebble-buds-03.jpg\" alt=\"Pebble Buds Compact Wireless Earbuds for Daily Commute · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The case opens like a pebble split in two. Each bud sits in a shallow well so the pair is easy to pick up.</p></section><section><h3>Everyday use</h3><p>This is the travel audio piece in the Vecaro set, next to Halo Headphones for longer listening.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Graphite or cream case</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Earbuds, case, spare tips</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">卵石耳机 小巧无线耳塞 适合日常通勤携带</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">口袋充电盒，两种外观</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-pebble-buds-01.jpg\" alt=\"卵石耳机 小巧无线耳塞 适合日常通勤携带 · 1\"></figure><figure><img src=\"vecaro-pebble-buds-02.jpg\" alt=\"卵石耳机 小巧无线耳塞 适合日常通勤携带 · 2\"></figure><figure><img src=\"vecaro-pebble-buds-03.jpg\" alt=\"卵石耳机 小巧无线耳塞 适合日常通勤携带 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>充电盒像一颗卵石对半打开。每只耳机坐在浅槽里，方便拿取。</p></section><section><h3>使用场景</h3><p>这是 Vecaro 套装里的出行音频，长时间聆听可改用光环耳机。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>石墨灰或奶油白充电盒</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>耳机、充电盒、备用耳塞套</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">ペブルバッズ 毎日の通勤に持ちやすい小型ワイヤレスイヤホン</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ポケットケース、二つの仕上げ</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-pebble-buds-01.jpg\" alt=\"ペブルバッズ 毎日の通勤に持ちやすい小型ワイヤレスイヤホン · 1\"></figure><figure><img src=\"vecaro-pebble-buds-02.jpg\" alt=\"ペブルバッズ 毎日の通勤に持ちやすい小型ワイヤレスイヤホン · 2\"></figure><figure><img src=\"vecaro-pebble-buds-03.jpg\" alt=\"ペブルバッズ 毎日の通勤に持ちやすい小型ワイヤレスイヤホン · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>ケースは小石を二つに割ったように開きます。各イヤホンは浅い座に収まり、取り出しやすいです。</p></section><section><h3>使用シーン</h3><p>Vecaro セットの移動用オーディオで、長く聴くときはハローヘッドホンに切り替えます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>グラファイトまたはクリームのケース</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>イヤホン、ケース、予備チップ</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">페블 버즈 매일 출퇴근에 챙기기 좋은 소형 무선 이어버드</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">포켓 케이스, 두 가지 마감</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-pebble-buds-01.jpg\" alt=\"페블 버즈 매일 출퇴근에 챙기기 좋은 소형 무선 이어버드 · 1\"></figure><figure><img src=\"vecaro-pebble-buds-02.jpg\" alt=\"페블 버즈 매일 출퇴근에 챙기기 좋은 소형 무선 이어버드 · 2\"></figure><figure><img src=\"vecaro-pebble-buds-03.jpg\" alt=\"페블 버즈 매일 출퇴근에 챙기기 좋은 소형 무선 이어버드 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>케이스는 조약돌을 반으로 가른 듯 열립니다. 각 이어버드는 얕은 홈에 앉아 꺼내기 쉽습니다.</p></section><section><h3>사용 장면</h3><p>Vecaro 세트의 이동용 오디오이며, 오래 들을 때는 헤일로 헤드폰으로 바꿀 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>그래파이트 또는 크림 케이스</td></tr><tr><th scope=\"row\">연결</th><td>블루투스</td></tr><tr><th scope=\"row\">구성</th><td>이어버드, 케이스, 여분 팁</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Pebble Wireless Earbuds</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Pocket case, two finishes</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-pebble-buds-01.jpg\" alt=\"Pebble Wireless Earbuds · 1\"></figure><figure><img src=\"vecaro-pebble-buds-02.jpg\" alt=\"Pebble Wireless Earbuds · 2\"></figure><figure><img src=\"vecaro-pebble-buds-03.jpg\" alt=\"Pebble Wireless Earbuds · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Short stems nest in a rounded charging case that slips into a coat pocket.</p></section><section><h3>Everyday use</h3><p>Try the spare ear tips for fit before your commute. Pick graphite or cream to match your everyday bag.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Graphite or cream case</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Earbuds, case, spare tips</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/vecaro-slate-phone\">Slate Dual-Camera Phone</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Pebble 卵石无线耳机</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">口袋充电盒，两种外观</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-pebble-buds-01.jpg\" alt=\"Pebble 卵石无线耳机 · 1\"></figure><figure><img src=\"vecaro-pebble-buds-02.jpg\" alt=\"Pebble 卵石无线耳机 · 2\"></figure><figure><img src=\"vecaro-pebble-buds-03.jpg\" alt=\"Pebble 卵石无线耳机 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>短柄耳机嵌入圆润的充电盒，合盖后就能滑进外套口袋。</p></section><section><h3>使用场景</h3><p>出门前试试随附的备用耳塞套，选好贴合的尺寸。充电盒有石墨灰和奶油白两色。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>石墨灰或奶油白充电盒</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>耳机、充电盒、备用耳塞套</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/vecaro-slate-phone\">Slate 岩板双摄手机</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">ペブル ワイヤレスイヤホン</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ポケットケース、二つの仕上げ</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-pebble-buds-01.jpg\" alt=\"ペブル ワイヤレスイヤホン · 1\"></figure><figure><img src=\"vecaro-pebble-buds-02.jpg\" alt=\"ペブル ワイヤレスイヤホン · 2\"></figure><figure><img src=\"vecaro-pebble-buds-03.jpg\" alt=\"ペブル ワイヤレスイヤホン · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>短い軸のイヤホンを丸いケースに収めると、コートのポケットにもすっと入ります。</p></section><section><h3>使用シーン</h3><p>通勤前に予備のイヤーピースでフィット感を調整。ケースはグラファイトとクリームの二色です。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>グラファイトまたはクリームのケース</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>イヤホン、ケース、予備チップ</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/vecaro-slate-phone\">スレート デュアルカメラスマートフォン</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">페블 무선 이어버드</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">포켓 케이스, 두 가지 마감</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-pebble-buds-01.jpg\" alt=\"페블 무선 이어버드 · 1\"></figure><figure><img src=\"vecaro-pebble-buds-02.jpg\" alt=\"페블 무선 이어버드 · 2\"></figure><figure><img src=\"vecaro-pebble-buds-03.jpg\" alt=\"페블 무선 이어버드 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>짧은 이어버드를 둥근 충전 케이스에 넣으면 코트 주머니에 쏙 들어갑니다.</p></section><section><h3>사용 장면</h3><p>출근 전에 여분의 이어팁으로 착용감을 맞춰 보세요. 케이스는 그래파이트와 크림 두 가지입니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>그래파이트 또는 크림 케이스</td></tr><tr><th scope=\"row\">연결</th><td>블루투스</td></tr><tr><th scope=\"row\">구성</th><td>이어버드, 케이스, 여분 팁</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/vecaro-slate-phone\">슬레이트 듀얼 카메라 스마트폰</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "vecaro",
   "categorySlug": "audio",
@@ -85,7 +86,7 @@
   "specifications": {
     "en": {
       "Brand": "Vecaro",
-      "Product": "Pebble Buds Compact Wireless Earbuds for Daily Commute",
+      "Product": "Pebble Wireless Earbuds",
       "Finish": "Graphite or cream case",
       "Key feature": "Pocket case, two finishes",
       "Connectivity": "Bluetooth",
@@ -93,7 +94,7 @@
     },
     "zh": {
       "品牌": "Vecaro",
-      "品名": "卵石耳机 小巧无线耳塞 适合日常通勤携带",
+      "品名": "Pebble 卵石无线耳机",
       "外观": "石墨灰或奶油白充电盒",
       "主要特点": "口袋充电盒，两种外观",
       "连接": "蓝牙",
@@ -101,7 +102,7 @@
     },
     "ja": {
       "ブランド": "Vecaro",
-      "品名": "ペブルバッズ 毎日の通勤に持ちやすい小型ワイヤレスイヤホン",
+      "品名": "ペブル ワイヤレスイヤホン",
       "仕上げ": "グラファイトまたはクリームのケース",
       "主な特徴": "ポケットケース、二つの仕上げ",
       "接続": "Bluetooth",
@@ -109,7 +110,7 @@
     },
     "ko": {
       "브랜드": "Vecaro",
-      "품명": "페블 버즈 매일 출퇴근에 챙기기 좋은 소형 무선 이어버드",
+      "품명": "페블 무선 이어버드",
       "마감": "그래파이트 또는 크림 케이스",
       "주요 특징": "포켓 케이스, 두 가지 마감",
       "연결": "블루투스",
@@ -124,15 +125,15 @@
     "height": "28"
   },
   "seoTitle": {
-    "en": "Vecaro Pebble Buds · Pocket wireless earbuds | Zivo Devices",
-    "zh": "Vecaro 卵石耳机 · 双色无线耳塞 | Zivo Devices",
-    "ja": "Vecaro ペブルバッズ 2色のワイヤレスイヤホン | Zivo Devices",
-    "ko": "Vecaro 페블 버즈 두 가지 색상의 무선 이어버드 | Zivo Devices"
+    "en": "Vecaro Pebble Wireless Earbuds · Demo Store | ZivoCommerce",
+    "zh": "Vecaro Pebble 卵石无线耳机 · 演示商城 | ZivoCommerce",
+    "ja": "Vecaro ペブル ワイヤレスイヤホン · デモストア | ZivoCommerce",
+    "ko": "Vecaro 페블 무선 이어버드 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Pick graphite or cream for your commute. Both pairs tuck into a rounded charging case small enough to slip into a coat pocket.",
-    "zh": "石墨灰和奶油白两款耳塞共用圆润的充电盒造型。下车前把耳塞放回盒里，连盒一起收进外套口袋。",
-    "ja": "グラファイトとクリームの2色を写真で比較。丸みのある充電ケースは通勤用の上着のポケットにも収まります。",
-    "ko": "그래파이트와 크림 색상을 비교해 보세요. 둥근 충전 케이스는 출퇴근길 외투 주머니에 쏙 들어갑니다."
+    "en": "Explore the Vecaro Pebble Wireless Earbuds in the ZivoCommerce demo store. Switch colors to compare product photos and check availability.",
+    "zh": "在 ZivoCommerce 演示商城体验 Vecaro Pebble 卵石无线耳机 商品页。切换配色，查看对应的商品图片与库存。",
+    "ja": "ZivoCommerce デモストアでVecaroのペブル ワイヤレスイヤホンを紹介。色を切り替えて商品写真と在庫を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Vecaro 페블 무선 이어버드 상품 페이지를 둘러보세요. 색상별 사진과 재고를 확인하세요."
   }
 }

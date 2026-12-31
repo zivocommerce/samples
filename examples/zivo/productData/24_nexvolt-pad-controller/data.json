@@ -1,18 +1,18 @@
 {
   "name": {
-    "en": "Pad Controller Handheld Game Controller with a Wide Comfort Grip",
-    "zh": "掌上手柄 手持游戏手柄 握持面较宽更稳",
-    "ja": "パッドコントローラー 幅広グリップの手持ちゲームコントローラー",
-    "ko": "패드 컨트롤러 넓은 그립의 휴대용 게임 컨트롤러"
+    "en": "Pad Wireless Controller",
+    "zh": "Pad 无线游戏手柄",
+    "ja": "パッド ワイヤレスコントローラー",
+    "ko": "패드 무선 컨트롤러"
   },
   "slug": "nexvolt-pad-controller",
   "description": {
-    "en": "Pad Controller is a dark wireless gamepad with twin sticks, a directional pad, and face buttons. It is the Nexvolt control for handhelds, the headset, and the projector.",
-    "zh": "掌上手柄是深色无线手柄，双摇杆、方向键和面部按键。用于掌机、头显和投影仪。",
-    "ja": "パッドコントローラーはツインスティック、十字キー、フェイスボタンの暗いワイヤレスパッドです。携帯機、ヘッドセット、プロジェクター向けです。",
-    "ko": "패드 컨트롤러는 트윈 스틱, 방향 패드, 페이스 버튼이 있는 어두운 무선 패드입니다. 휴대용 게임기, 헤드셋, 프로젝터용입니다."
+    "en": "Two offset sticks sit between broad grips, with a light ring around each base.",
+    "zh": "双摇杆一高一低，底部各有一圈细光，宽握柄顺着掌心弯曲。",
+    "ja": "左右のスティックは高さをずらして配置し、根元を光の輪で囲みました。",
+    "ko": "높이가 다른 두 스틱 아래에 빛의 테두리를 두고 양쪽 손잡이를 넓게 만들었습니다."
   },
-  "hasVariants": false,
+  "hasVariants": true,
   "variants": [
     {
       "sku": "NV-PAD",
@@ -21,17 +21,56 @@
       },
       "salePrice": {},
       "stock": 59,
-      "attributes": {},
+      "attributes": {
+        "en": {
+          "Finish": "Graphite"
+        },
+        "zh": {
+          "外观": "石墨灰"
+        },
+        "ja": {
+          "仕上げ": "グラファイト"
+        },
+        "ko": {
+          "마감": "그래파이트"
+        }
+      },
       "images": [
-        "nexvolt-pad-controller-01.jpg"
+        "nexvolt-pad-controller-01.jpg",
+        "nexvolt-pad-controller-05.jpg"
+      ]
+    },
+    {
+      "sku": "NV-PAD-ICE-WHITE",
+      "price": {
+        "USD": "69"
+      },
+      "salePrice": {},
+      "stock": 59,
+      "attributes": {
+        "en": {
+          "Finish": "Ice White"
+        },
+        "zh": {
+          "外观": "冰白"
+        },
+        "ja": {
+          "仕上げ": "アイスホワイト"
+        },
+        "ko": {
+          "마감": "아이스 화이트"
+        }
+      },
+      "images": [
+        "nexvolt-pad-controller-06.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Pad Controller Handheld Game Controller with a Wide Comfort Grip</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Wireless pad for the play set</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pad-controller-01.jpg\" alt=\"Pad Controller Handheld Game Controller with a Wide Comfort Grip · 1\"></figure><figure><img src=\"nexvolt-pad-controller-02.jpg\" alt=\"Pad Controller Handheld Game Controller with a Wide Comfort Grip · 2\"></figure><figure><img src=\"nexvolt-pad-controller-03.jpg\" alt=\"Pad Controller Handheld Game Controller with a Wide Comfort Grip · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The grips are short and the face stays symmetrical. The gallery shows the front, the top, and a three-quarter view.</p></section><section><h3>Everyday use</h3><p>Keep one pad next to Mint Handheld or Pocket Handheld on the play shelf.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark gray gamepad</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth and USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Controller, cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">掌上手柄 手持游戏手柄 握持面较宽更稳</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">娱乐套装用无线手柄</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pad-controller-01.jpg\" alt=\"掌上手柄 手持游戏手柄 握持面较宽更稳 · 1\"></figure><figure><img src=\"nexvolt-pad-controller-02.jpg\" alt=\"掌上手柄 手持游戏手柄 握持面较宽更稳 · 2\"></figure><figure><img src=\"nexvolt-pad-controller-03.jpg\" alt=\"掌上手柄 手持游戏手柄 握持面较宽更稳 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>握把不长，正面左右对称。图库展示正面、顶部和四分之三侧面。</p></section><section><h3>使用场景</h3><p>娱乐架上可在薄荷掌机或口袋掌机旁边放一只手柄。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深灰手柄</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙与 USB-C</td></tr><tr><th scope=\"row\">包装</th><td>手柄、线缆</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">パッドコントローラー 幅広グリップの手持ちゲームコントローラー</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">プレイセット用ワイヤレスパッド</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pad-controller-01.jpg\" alt=\"パッドコントローラー 幅広グリップの手持ちゲームコントローラー · 1\"></figure><figure><img src=\"nexvolt-pad-controller-02.jpg\" alt=\"パッドコントローラー 幅広グリップの手持ちゲームコントローラー · 2\"></figure><figure><img src=\"nexvolt-pad-controller-03.jpg\" alt=\"パッドコントローラー 幅広グリップの手持ちゲームコントローラー · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>グリップは短く、正面は左右対称です。ギャラリーは正面、上面、斜めを見せます。</p></section><section><h3>使用シーン</h3><p>プレイ棚ではミントハンドヘルドやポケットハンドヘルドの横に置けます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>ダークグレーのゲームパッド</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth と USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>コントローラー、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">패드 컨트롤러 넓은 그립의 휴대용 게임 컨트롤러</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">플레이 세트용 무선 패드</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pad-controller-01.jpg\" alt=\"패드 컨트롤러 넓은 그립의 휴대용 게임 컨트롤러 · 1\"></figure><figure><img src=\"nexvolt-pad-controller-02.jpg\" alt=\"패드 컨트롤러 넓은 그립의 휴대용 게임 컨트롤러 · 2\"></figure><figure><img src=\"nexvolt-pad-controller-03.jpg\" alt=\"패드 컨트롤러 넓은 그립의 휴대용 게임 컨트롤러 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>그립은 짧고 앞면은 좌우 대칭입니다. 갤러리는 앞면, 윗면, 사선 모습을 보여 줍니다.</p></section><section><h3>사용 장면</h3><p>플레이 선반에서 민트 핸드헬드나 포켓 핸드헬드 옆에 둘 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>다크 그레이 게임패드</td></tr><tr><th scope=\"row\">연결</th><td>블루투스와 USB-C</td></tr><tr><th scope=\"row\">구성</th><td>컨트롤러, 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Pad Wireless Controller</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Offset sticks and wide grips</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pad-controller-01.jpg\" alt=\"Pad Wireless Controller · 1\"></figure><figure><img src=\"nexvolt-pad-controller-05.jpg\" alt=\"Pad Wireless Controller · 2\"></figure><figure><img src=\"nexvolt-pad-controller-06.jpg\" alt=\"Pad Wireless Controller · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Two offset sticks sit between broad grips, with a light ring around each base.</p></section><section><h3>Everyday use</h3><p>Choose graphite and ice white for a shared sofa so each player can spot their controller.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Graphite / Ice White</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth and USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Controller, cable</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/nexvolt-beam-projector\">Beam Compact Projector</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Pad 无线游戏手柄</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">非对称双摇杆与宽握柄</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pad-controller-01.jpg\" alt=\"Pad 无线游戏手柄 · 1\"></figure><figure><img src=\"nexvolt-pad-controller-05.jpg\" alt=\"Pad 无线游戏手柄 · 2\"></figure><figure><img src=\"nexvolt-pad-controller-06.jpg\" alt=\"Pad 无线游戏手柄 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>双摇杆一高一低，底部各有一圈细光，宽握柄顺着掌心弯曲。</p></section><section><h3>使用场景</h3><p>两个人轮流玩时，石墨灰和冰白两种配色让各自的手柄一眼就能认出来。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>石墨灰 / 冰白</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙与 USB-C</td></tr><tr><th scope=\"row\">包装</th><td>手柄、线缆</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/nexvolt-beam-projector\">Beam 光束家用投影仪</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">パッド ワイヤレスコントローラー</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">左右非対称スティックと幅広グリップ</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pad-controller-01.jpg\" alt=\"パッド ワイヤレスコントローラー · 1\"></figure><figure><img src=\"nexvolt-pad-controller-05.jpg\" alt=\"パッド ワイヤレスコントローラー · 2\"></figure><figure><img src=\"nexvolt-pad-controller-06.jpg\" alt=\"パッド ワイヤレスコントローラー · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>左右のスティックは高さをずらして配置し、根元を光の輪で囲みました。</p></section><section><h3>使用シーン</h3><p>二人で遊ぶならグラファイトとアイスホワイトで自分の一台を見分けられます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>グラファイト / アイスホワイト</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth と USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>コントローラー、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/nexvolt-beam-projector\">ビーム 小型プロジェクター</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">패드 무선 컨트롤러</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">비대칭 스틱과 넓은 그립</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pad-controller-01.jpg\" alt=\"패드 무선 컨트롤러 · 1\"></figure><figure><img src=\"nexvolt-pad-controller-05.jpg\" alt=\"패드 무선 컨트롤러 · 2\"></figure><figure><img src=\"nexvolt-pad-controller-06.jpg\" alt=\"패드 무선 컨트롤러 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>높이가 다른 두 스틱 아래에 빛의 테두리를 두고 양쪽 손잡이를 넓게 만들었습니다.</p></section><section><h3>사용 장면</h3><p>둘이 함께 즐길 때 그래파이트와 아이스 화이트로 각자의 컨트롤러를 구분해 보세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>그래파이트 / 아이스 화이트</td></tr><tr><th scope=\"row\">연결</th><td>블루투스와 USB-C</td></tr><tr><th scope=\"row\">구성</th><td>컨트롤러, 케이블</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/nexvolt-beam-projector\">빔 소형 프로젝터</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "nexvolt",
   "categorySlug": "play",
@@ -45,33 +84,33 @@
   "specifications": {
     "en": {
       "Brand": "Nexvolt",
-      "Product": "Pad Controller Handheld Game Controller with a Wide Comfort Grip",
-      "Finish": "Dark gray gamepad",
-      "Key feature": "Wireless pad for the play set",
+      "Product": "Pad Wireless Controller",
+      "Finish": "Graphite / Ice White",
+      "Key feature": "Offset sticks and wide grips",
       "Connectivity": "Bluetooth and USB-C",
       "In the box": "Controller, cable"
     },
     "zh": {
       "品牌": "Nexvolt",
-      "品名": "掌上手柄 手持游戏手柄 握持面较宽更稳",
-      "外观": "深灰手柄",
-      "主要特点": "娱乐套装用无线手柄",
+      "品名": "Pad 无线游戏手柄",
+      "外观": "石墨灰 / 冰白",
+      "主要特点": "非对称双摇杆与宽握柄",
       "连接": "蓝牙与 USB-C",
       "包装": "手柄、线缆"
     },
     "ja": {
       "ブランド": "Nexvolt",
-      "品名": "パッドコントローラー 幅広グリップの手持ちゲームコントローラー",
-      "仕上げ": "ダークグレーのゲームパッド",
-      "主な特徴": "プレイセット用ワイヤレスパッド",
+      "品名": "パッド ワイヤレスコントローラー",
+      "仕上げ": "グラファイト / アイスホワイト",
+      "主な特徴": "左右非対称スティックと幅広グリップ",
       "接続": "Bluetooth と USB-C",
       "同梱": "コントローラー、ケーブル"
     },
     "ko": {
       "브랜드": "Nexvolt",
-      "품명": "패드 컨트롤러 넓은 그립의 휴대용 게임 컨트롤러",
-      "마감": "다크 그레이 게임패드",
-      "주요 특징": "플레이 세트용 무선 패드",
+      "품명": "패드 무선 컨트롤러",
+      "마감": "그래파이트 / 아이스 화이트",
+      "주요 특징": "비대칭 스틱과 넓은 그립",
       "연결": "블루투스와 USB-C",
       "구성": "컨트롤러, 케이블"
     }
@@ -84,15 +123,15 @@
     "height": "42"
   },
   "seoTitle": {
-    "en": "Nexvolt Pad · Wireless twin-stick controller | Zivo Devices",
-    "zh": "Nexvolt 掌上手柄 · 双摇杆无线手柄 | Zivo Devices",
-    "ja": "Nexvolt パッドコントローラー 無線デュアルスティック | Zivo Devices",
-    "ko": "Nexvolt 패드 컨트롤러 무선 듀얼 스틱 | Zivo Devices"
+    "en": "Nexvolt Pad Wireless Controller · Demo Store | ZivoCommerce",
+    "zh": "Nexvolt Pad 无线游戏手柄 · 演示商城 | ZivoCommerce",
+    "ja": "Nexvolt パッド ワイヤレスコントローラー · デモストア | ZivoCommerce",
+    "ko": "Nexvolt 패드 무선 컨트롤러 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Settle into the sofa with a wide grip, two analog sticks and a directional pad. See where the face buttons fall under your thumb.",
-    "zh": "宽握把贴合掌心，双摇杆、方向键和正面按键分布在拇指活动范围内。坐到沙发上也少了线缆牵绊。",
-    "ja": "幅広のグリップに2本のスティックと方向キーを搭載。ソファで握ったときのボタン配置を写真で確認できます。",
-    "ko": "넓은 그립에 스틱 두 개와 방향키를 배치했습니다. 소파에 앉아 쥐었을 때 엄지가 닿는 버튼 위치를 살펴보세요."
+    "en": "Explore the Nexvolt Pad Wireless Controller in the ZivoCommerce demo store. Switch colors to compare product photos and check availability.",
+    "zh": "在 ZivoCommerce 演示商城体验 Nexvolt Pad 无线游戏手柄 商品页。切换配色，查看对应的商品图片与库存。",
+    "ja": "ZivoCommerce デモストアでNexvoltのパッド ワイヤレスコントローラーを紹介。色を切り替えて商品写真と在庫を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Nexvolt 패드 무선 컨트롤러 상품 페이지를 둘러보세요. 색상별 사진과 재고를 확인하세요."
   }
 }

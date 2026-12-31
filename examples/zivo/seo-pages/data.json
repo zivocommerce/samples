@@ -2,254 +2,254 @@
   "pages": {
     "home": {
       "en": {
-        "title": "Everyday tech for work, travel and play | {siteName}",
-        "description": "From a watch for the morning commute to a projector for movie night, explore six fictional electronics brands in this demo store."
+        "title": "ZivoCommerce Demo Store – Open-Source E-commerce",
+        "description": "Explore Zivo Devices, the ZivoCommerce demo store. Switch languages, compare variants and try discounts, shipping options and checkout with fictional products."
       },
       "zh": {
-        "title": "从随身穿戴到客厅影音 | {siteName}",
-        "description": "早上抬腕看时间，白天用双屏办公，晚上把电影投到客厅墙上。在这家演示店里，按一天的生活节奏逛逛六个虚构数码品牌。"
+        "title": "ZivoCommerce 演示商城 · 开源电商系统体验",
+        "description": "在 ZivoCommerce 演示商城 Zivo Devices 体验四语言购物流程。切换商品规格，查看价格和库存变化，试用促销、配送选择与模拟结账。"
       },
       "ja": {
-        "title": "暮らしの家電とデジタル機器 | {siteName}",
-        "description": "通勤時の腕時計から夜の映画を映すプロジェクターまで。架空の6ブランドが並ぶデモストアで、暮らしに合う一台を探せます。"
+        "title": "ZivoCommerce デモストア・オープンソースのECサイト",
+        "description": "ZivoCommerce のデモストア Zivo Devices で4言語の買い物を体験。商品の色や容量ごとの価格と在庫を比べ、割引や配送方法、購入手続きを試せます。"
       },
       "ko": {
-        "title": "출근길부터 영화 보는 밤까지, 생활 속 전자기기 | {siteName}",
-        "description": "아침에 차는 시계부터 저녁에 영화를 비추는 프로젝터까지, 가상의 여섯 브랜드로 꾸민 데모 스토어를 둘러보세요."
+        "title": "ZivoCommerce 데모 스토어 · 오픈 소스 쇼핑몰 체험",
+        "description": "ZivoCommerce 데모 스토어 Zivo Devices에서 네 가지 언어로 쇼핑을 체험하세요. 옵션별 가격과 재고를 비교하고 할인, 배송 선택, 모의 결제를 살펴보세요."
       }
     },
     "products": {
       "en": {
-        "title": "All devices and accessories | {siteName}",
-        "description": "Compare photos, specifications and color options across 31 devices, including Pixen keyboards, Xyron computers and Nexvolt handhelds."
+        "title": "All devices and accessories | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Compare photos, specifications and color options across 31 devices, including Pixen keyboards, Xyron computers and Nexvolt handhelds."
       },
       "zh": {
-        "title": "全部数码设备与配件 | {siteName}",
-        "description": "浏览 31 款设备的实拍风格图片、规格与配色。把两款 Pixen 键盘放在一起比较，或为 Xyron 笔记本找一块便携屏。"
+        "title": "全部数码设备与配件 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。浏览 31 款设备的实拍风格图片、规格与配色。把两款 Pixen 键盘放在一起比较，或为 Xyron 笔记本找一块便携屏。"
       },
       "ja": {
-        "title": "全製品とアクセサリー | {siteName}",
-        "description": "PixenのキーボードやXyronのパソコン、Nexvoltの携帯ゲーム機など、全31点の写真や仕様、カラーを見比べられます。"
+        "title": "全製品とアクセサリー | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。PixenのキーボードやXyronのパソコン、Nexvoltの携帯ゲーム機など、全31点の写真や仕様、カラーを見比べられます。"
       },
       "ko": {
-        "title": "전체 기기와 액세서리 | {siteName}",
-        "description": "Pixen 키보드, Xyron 컴퓨터, Nexvolt 휴대용 게임기 등 31가지 제품의 사진과 사양, 색상을 비교해 보세요."
+        "title": "전체 기기와 액세서리 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. Pixen 키보드, Xyron 컴퓨터, Nexvolt 휴대용 게임기 등 31가지 제품의 사진과 사양, 색상을 비교해 보세요."
       }
     },
     "categories": {
       "en": {
-        "title": "Browse electronics by category | {siteName}",
-        "description": "Start with one of six categories. Find a microphone under Audio, a webcam under Imaging or a portable monitor under Computing."
+        "title": "Browse electronics by category | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Start with one of six categories. Find a microphone under Audio, a webcam under Imaging or a portable monitor under Computing."
       },
       "zh": {
-        "title": "按品类查找数码产品 | {siteName}",
-        "description": "从个人设备、音频、电脑、影像、娱乐和家居六个分类进入。找麦克风看音频，找摄像头看影像，便携显示器则在电脑分类下。"
+        "title": "按品类查找数码产品 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。从个人设备、音频、电脑、影像、娱乐和家居六个分类进入。找麦克风看音频，找摄像头看影像，便携显示器则在电脑分类下。"
       },
       "ja": {
-        "title": "カテゴリーから製品を探す | {siteName}",
-        "description": "マイクはオーディオ、ウェブカメラは撮影機器、モバイルモニターはパソコン関連へ。6つの分類から目的の製品を探せます。"
+        "title": "カテゴリーから製品を探す | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。マイクはオーディオ、ウェブカメラは撮影機器、モバイルモニターはパソコン関連へ。6つの分類から目的の製品を探せます。"
       },
       "ko": {
-        "title": "분류별 전자기기 찾기 | {siteName}",
-        "description": "마이크는 오디오에서, 웹캠은 영상 기기에서, 휴대용 모니터는 컴퓨팅에서 찾아보세요. 여섯 가지 분류로 나누었습니다."
+        "title": "분류별 전자기기 찾기 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 마이크는 오디오에서, 웹캠은 영상 기기에서, 휴대용 모니터는 컴퓨팅에서 찾아보세요. 여섯 가지 분류로 나누었습니다."
       }
     },
     "brands": {
       "en": {
-        "title": "Six electronics brands and their collections | {siteName}",
-        "description": "Meet the brands behind the devices. Follow Vecaro from wrist to pocket, explore a Pixen studio or step into an Orbitec home."
+        "title": "Six electronics brands and their collections | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Meet the brands behind the devices. Follow Vecaro from wrist to pocket, explore a Pixen studio or step into an Orbitec home."
       },
       "zh": {
-        "title": "六大数码品牌与产品系列 | {siteName}",
-        "description": "想配齐一套随身设备，可以从 Vecaro 开始。看看 Pixen 如何布置录音桌，或逛逛 Orbitec 的家居系列，按品牌浏览各自的代表作。"
+        "title": "六大数码品牌与产品系列 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。想配齐一套随身设备，可以从 Vecaro 开始。看看 Pixen 如何布置录音桌，或逛逛 Orbitec 的家居系列，按品牌浏览各自的代表作。"
       },
       "ja": {
-        "title": "6ブランドの製品シリーズ | {siteName}",
-        "description": "身につけるVecaro、制作環境を整えるPixen、部屋を彩るOrbitecなど、各ブランドの得意分野と代表製品を紹介します。"
+        "title": "6ブランドの製品シリーズ | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。身につけるVecaro、制作環境を整えるPixen、部屋を彩るOrbitecなど、各ブランドの得意分野と代表製品を紹介します。"
       },
       "ko": {
-        "title": "여섯 브랜드의 대표 제품 | {siteName}",
-        "description": "Vecaro의 웨어러블부터 Pixen의 작업 도구와 Orbitec의 홈 기기까지, 브랜드별로 어떤 제품을 선보이는지 살펴보세요."
+        "title": "여섯 브랜드의 대표 제품 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. Vecaro의 웨어러블부터 Pixen의 작업 도구와 Orbitec의 홈 기기까지, 브랜드별로 어떤 제품을 선보이는지 살펴보세요."
       }
     },
     "tags": {
       "en": {
-        "title": "Device collections by activity | {siteName}",
-        "description": "Planning a trip, a recording session or a game night? Browse themed collections that bring together gear from different categories."
+        "title": "Device collections by activity | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Planning a trip, a recording session or a game night? Browse themed collections that bring together gear from different categories."
       },
       "zh": {
-        "title": "按使用场景挑选设备 | {siteName}",
-        "description": "把不同品类放进同一份清单。出行时一起看相机和移动硬盘，准备录音时搭配耳机与麦克风，还能按无线或新品筛选。"
+        "title": "按使用场景挑选设备 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。把不同品类放进同一份清单。出行时一起看相机和移动硬盘，准备录音时搭配耳机与麦克风，还能按无线或新品筛选。"
       },
       "ja": {
-        "title": "使い方から選ぶ製品特集 | {siteName}",
-        "description": "旅行の準備や音声収録、ゲームの夜に。カテゴリーをまたいで機器をまとめた特集から、用途に合う組み合わせを探せます。"
+        "title": "使い方から選ぶ製品特集 | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。旅行の準備や音声収録、ゲームの夜に。カテゴリーをまたいで機器をまとめた特集から、用途に合う組み合わせを探せます。"
       },
       "ko": {
-        "title": "활동별 기기 모음 | {siteName}",
-        "description": "여행 가방을 꾸리거나 녹음과 게임을 준비할 때 필요한 장비를 여러 품목에서 모았습니다. 무선 기기와 신제품도 찾아보세요."
+        "title": "활동별 기기 모음 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 여행 가방을 꾸리거나 녹음과 게임을 준비할 때 필요한 장비를 여러 품목에서 모았습니다. 무선 기기와 신제품도 찾아보세요."
       }
     },
     "blog": {
       "en": {
-        "title": "Device guides and store information | {siteName}",
-        "description": "Read Notes for small desk layouts and travel camera ideas. Visit Official for ordering, delivery and return guides."
+        "title": "Device guides and store information | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Read Notes for small desk layouts and travel camera ideas. Visit Official for ordering, delivery and return guides."
       },
       "zh": {
-        "title": "数码使用笔记与店铺指南 | {siteName}",
-        "description": "小桌面怎么摆下两块屏幕，出门拍摄该带哪台相机？到使用笔记里找灵感，或查阅官方栏目中的订单、配送和退货说明。"
+        "title": "数码使用笔记与店铺指南 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。小桌面怎么摆下两块屏幕，出门拍摄该带哪台相机？到使用笔记里找灵感，或查阅官方栏目中的订单、配送和退货说明。"
       },
       "ja": {
-        "title": "製品コラムとストアガイド | {siteName}",
-        "description": "小さな机の使い方や旅のカメラ選びはコラムで。注文から配送、返品までの流れは公式ガイドで確認できます。"
+        "title": "製品コラムとストアガイド | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。小さな机の使い方や旅のカメラ選びはコラムで。注文から配送、返品までの流れは公式ガイドで確認できます。"
       },
       "ko": {
-        "title": "기기 활용기와 스토어 안내 | {siteName}",
-        "description": "작은 책상 배치와 여행용 카메라 선택은 노트에서 읽고, 주문과 배송 및 반품 절차는 공식 안내에서 확인하세요."
+        "title": "기기 활용기와 스토어 안내 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 작은 책상 배치와 여행용 카메라 선택은 노트에서 읽고, 주문과 배송 및 반품 절차는 공식 안내에서 확인하세요."
       }
     },
     "search": {
       "en": {
-        "title": "Search the device catalog | {siteName}",
-        "description": "Enter a model name like Arc Watch or a product type like keyboard to find matching devices and check their specifications."
+        "title": "Search the device catalog | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Enter a model name like Arc Watch or a product type like keyboard to find matching devices and check their specifications."
       },
       "zh": {
-        "title": "按型号或品名搜索商品 | {siteName}",
-        "description": "输入 Arc Watch 这样的型号，或搜索键盘、耳机等品名，从结果中打开商品页查看图片、规格与可选款式。"
+        "title": "按型号或品名搜索商品 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。输入 Arc Watch 这样的型号，或搜索键盘、耳机等品名，从结果中打开商品页查看图片、规格与可选款式。"
       },
       "ja": {
-        "title": "製品名・型番で検索 | {siteName}",
-        "description": "Arc Watchなどのモデル名やキーボードなどの品名で検索し、該当する製品の写真と仕様を確認できます。"
+        "title": "製品名・型番で検索 | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。Arc Watchなどのモデル名やキーボードなどの品名で検索し、該当する製品の写真と仕様を確認できます。"
       },
       "ko": {
-        "title": "제품명과 모델명으로 검색 | {siteName}",
-        "description": "Arc Watch 같은 모델명이나 키보드 같은 품목을 입력해 관련 제품의 사진과 사양을 확인하세요."
+        "title": "제품명과 모델명으로 검색 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. Arc Watch 같은 모델명이나 키보드 같은 품목을 입력해 관련 제품의 사진과 사양을 확인하세요."
       }
     },
     "cart": {
       "en": {
-        "title": "Review your shopping cart | {siteName}",
-        "description": "Check the models, quantities and subtotal in your cart before heading to the demo checkout."
+        "title": "Review your shopping cart | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Check the models, quantities and subtotal in your cart before heading to the demo checkout."
       },
       "zh": {
-        "title": "购物车商品与小计 | {siteName}",
-        "description": "结账前核对所选设备的型号、款式和数量，查看商品小计，再进入演示结账流程。"
+        "title": "购物车商品与小计 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。结账前核对所选设备的型号、款式和数量，查看商品小计，再进入演示结账流程。"
       },
       "ja": {
-        "title": "カートの中身と小計 | {siteName}",
-        "description": "選んだ機種やカラー、数量と小計を確認してから、デモの購入手続きへ進めます。"
+        "title": "カートの中身と小計 | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。選んだ機種やカラー、数量と小計を確認してから、デモの購入手続きへ進めます。"
       },
       "ko": {
-        "title": "장바구니 상품과 소계 | {siteName}",
-        "description": "선택한 기종과 색상, 수량과 상품 소계를 확인한 뒤 데모 결제 화면으로 이동하세요."
+        "title": "장바구니 상품과 소계 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 선택한 기종과 색상, 수량과 상품 소계를 확인한 뒤 데모 결제 화면으로 이동하세요."
       }
     },
     "checkout": {
       "en": {
-        "title": "Demo checkout and delivery options | {siteName}",
-        "description": "Review delivery options, shipping charges and the order total in a simulated checkout. No devices will be shipped."
+        "title": "Demo checkout and delivery options | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Review delivery options, shipping charges and the order total in a simulated checkout. No devices will be shipped."
       },
       "zh": {
-        "title": "模拟结账与配送选择 | {siteName}",
-        "description": "体验从确认收货信息到选择配送方式的过程，查看运费和订单总额。演示订单不会实际发货。"
+        "title": "模拟结账与配送选择 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。体验从确认收货信息到选择配送方式的过程，查看运费和订单总额。演示订单不会实际发货。"
       },
       "ja": {
-        "title": "デモ購入手続きと配送方法 | {siteName}",
-        "description": "お届け先や配送方法を選び、送料を含む合計金額を確認するデモ画面です。商品の発送はありません。"
+        "title": "デモ購入手続きと配送方法 | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。お届け先や配送方法を選び、送料を含む合計金額を確認するデモ画面です。商品の発送はありません。"
       },
       "ko": {
-        "title": "모의 결제와 배송 방법 | {siteName}",
-        "description": "배송지와 배송 방법을 선택하고 배송비를 포함한 합계 금액을 확인하세요. 데모 주문은 실제로 배송되지 않습니다."
+        "title": "모의 결제와 배송 방법 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 배송지와 배송 방법을 선택하고 배송비를 포함한 합계 금액을 확인하세요. 데모 주문은 실제로 배송되지 않습니다."
       }
     },
     "orders": {
       "en": {
-        "title": "Order history and details | {siteName}",
-        "description": "Look up a demo order to review the devices it contains, its current status and the total recorded at checkout."
+        "title": "Order history and details | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Look up a demo order to review the devices it contains, its current status and the total recorded at checkout."
       },
       "zh": {
-        "title": "订单记录与状态查询 | {siteName}",
-        "description": "从历史记录中找到一笔演示订单，查看其中的设备、结账时的订单金额和当前状态。"
+        "title": "订单记录与状态查询 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。从历史记录中找到一笔演示订单，查看其中的设备、结账时的订单金额和当前状态。"
       },
       "ja": {
-        "title": "注文履歴とステータス | {siteName}",
-        "description": "デモ注文の履歴から、注文ごとの商品や合計金額、現在の状況を確認できます。"
+        "title": "注文履歴とステータス | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。デモ注文の履歴から、注文ごとの商品や合計金額、現在の状況を確認できます。"
       },
       "ko": {
-        "title": "주문 내역과 진행 상태 | {siteName}",
-        "description": "데모 주문 내역에서 주문별 상품과 결제 시점의 합계 금액, 현재 상태를 확인하세요."
+        "title": "주문 내역과 진행 상태 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 데모 주문 내역에서 주문별 상품과 결제 시점의 합계 금액, 현재 상태를 확인하세요."
       }
     },
     "profile": {
       "en": {
-        "title": "Account details and settings | {siteName}",
-        "description": "Review your store profile and check the contact information associated with your account."
+        "title": "Account details and settings | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Review your store profile and check the contact information associated with your account."
       },
       "zh": {
-        "title": "个人资料与账户设置 | {siteName}",
-        "description": "在个人中心查看账户资料，核对店铺账户关联的姓名和联系方式。"
+        "title": "个人资料与账户设置 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。在个人中心查看账户资料，核对店铺账户关联的姓名和联系方式。"
       },
       "ja": {
-        "title": "登録情報とアカウント設定 | {siteName}",
-        "description": "ストアに登録したプロフィールを開き、名前や連絡先などのアカウント情報を確認できます。"
+        "title": "登録情報とアカウント設定 | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。ストアに登録したプロフィールを開き、名前や連絡先などのアカウント情報を確認できます。"
       },
       "ko": {
-        "title": "회원 정보와 계정 설정 | {siteName}",
-        "description": "스토어 프로필에서 계정에 등록한 이름과 연락처를 확인하세요."
+        "title": "회원 정보와 계정 설정 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 스토어 프로필에서 계정에 등록한 이름과 연락처를 확인하세요."
       }
     },
     "wishlist": {
       "en": {
-        "title": "Your saved devices | {siteName}",
-        "description": "Revisit the devices you saved, check the details of each model and narrow down your shortlist before adding items to your cart."
+        "title": "Your saved devices | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Revisit the devices you saved, check the details of each model and narrow down your shortlist before adding items to your cart."
       },
       "zh": {
-        "title": "心愿单与收藏设备 | {siteName}",
-        "description": "把感兴趣的设备留在心愿单里，随时回来对照各款的外观和规格，选好后再加入购物车。"
+        "title": "心愿单与收藏设备 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。把感兴趣的设备留在心愿单里，随时回来对照各款的外观和规格，选好后再加入购物车。"
       },
       "ja": {
-        "title": "お気に入りの製品一覧 | {siteName}",
-        "description": "保存した製品をもう一度見比べて、デザインや仕様を確認してからカートに入れられます。"
+        "title": "お気に入りの製品一覧 | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。保存した製品をもう一度見比べて、デザインや仕様を確認してからカートに入れられます。"
       },
       "ko": {
-        "title": "찜한 기기 다시 보기 | {siteName}",
-        "description": "관심 목록에 저장한 제품의 디자인과 사양을 다시 비교하고 마음에 드는 기기를 장바구니에 담아 보세요."
+        "title": "찜한 기기 다시 보기 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 관심 목록에 저장한 제품의 디자인과 사양을 다시 비교하고 마음에 드는 기기를 장바구니에 담아 보세요."
       }
     },
     "login": {
       "en": {
-        "title": "Sign in to your store account | {siteName}",
-        "description": "Sign in to revisit saved devices, open your order history and check your account details."
+        "title": "Sign in to your store account | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. Sign in to revisit saved devices, open your order history and check your account details."
       },
       "zh": {
-        "title": "登录店铺账户 | {siteName}",
-        "description": "登录后继续查看收藏的设备，查找之前的演示订单，或打开个人中心核对账户资料。"
+        "title": "登录店铺账户 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。登录后继续查看收藏的设备，查找之前的演示订单，或打开个人中心核对账户资料。"
       },
       "ja": {
-        "title": "ストアアカウントにログイン | {siteName}",
-        "description": "ログインすると、お気に入りに登録した製品や過去のデモ注文、会員情報を確認できます。"
+        "title": "ストアアカウントにログイン | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。ログインすると、お気に入りに登録した製品や過去のデモ注文、会員情報を確認できます。"
       },
       "ko": {
-        "title": "스토어 계정 로그인 | {siteName}",
-        "description": "로그인하면 저장한 기기와 이전 데모 주문 내역을 다시 보고 회원 정보를 확인할 수 있습니다."
+        "title": "스토어 계정 로그인 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 로그인하면 저장한 기기와 이전 데모 주문 내역을 다시 보고 회원 정보를 확인할 수 있습니다."
       }
     },
     "notfound": {
       "en": {
-        "title": "Page unavailable · Browse devices | {siteName}",
-        "description": "This link may be out of date. Return to the catalog or search by model name to find the device you wanted."
+        "title": "Page unavailable · Browse devices | ZivoCommerce Demo",
+        "description": "ZivoCommerce demo store. This link may be out of date. Return to the catalog or search by model name to find the device you wanted."
       },
       "zh": {
-        "title": "页面未找到，返回商品目录 | {siteName}",
-        "description": "链接可能已经失效。可以回到商品目录按品类浏览，或输入型号重新查找设备。"
+        "title": "页面未找到，返回商品目录 | ZivoCommerce 演示商城",
+        "description": "ZivoCommerce 演示商城。链接可能已经失效。可以回到商品目录按品类浏览，或输入型号重新查找设备。"
       },
       "ja": {
-        "title": "ページが見つかりませんでした | {siteName}",
-        "description": "リンクが古くなっている可能性があります。製品一覧に戻るか、モデル名で検索してください。"
+        "title": "ページが見つかりませんでした | ZivoCommerce デモストア",
+        "description": "ZivoCommerce デモストア。リンクが古くなっている可能性があります。製品一覧に戻るか、モデル名で検索してください。"
       },
       "ko": {
-        "title": "요청한 페이지를 찾을 수 없습니다 | {siteName}",
-        "description": "링크가 만료되었을 수 있습니다. 제품 목록으로 돌아가거나 모델명으로 기기를 검색해 보세요."
+        "title": "요청한 페이지를 찾을 수 없습니다 | ZivoCommerce 데모 스토어",
+        "description": "ZivoCommerce 데모 스토어. 링크가 만료되었을 수 있습니다. 제품 목록으로 돌아가거나 모델명으로 기기를 검색해 보세요."
       }
     }
   }

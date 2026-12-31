@@ -2,8 +2,8 @@
   "title": "持ち歩けるカメラ",
   "slug": "a-camera-you-can-carry",
   "language": "ja",
-  "content": "<p>Zivo Devices はデモカタログです。このジャーナルは持ち歩ける三つの見本カメラを比べます。</p><p><a href=\"/product/pixen-field-camera\">フィールドカメラ</a>は静止画用です。短いレンズ、背面画面、散歩のあと机に置ける形。<a href=\"/product/aeronix-trail-camera\">トレイルカメラ</a>はより小さく、トレイルや自転車のクリップ向けの屋外機材に見えます。</p><h2>視点が地面を離れるとき</h2><p><a href=\"/product/aeronix-fold-drone\">フォールドドローン</a>は旅の道具に畳め、上空のジンバル視点を足します。一人称なら <a href=\"/product/aeronix-visor-camera\">バイザーカメラ</a>がレンズを目の高さに保ちます。</p><figure><img src=\"zivo-journal-camera.jpg\" alt=\"持ち歩けるカメラ\"></figure><p>カタログはこれらを別掲載にし、イメージングとプレイが同じ屋外の一日をどう分けるか見せます。</p>",
-  "excerpt": "フィールドカメラ、トレイルカメラ、フォールドドローンが静止画、屋外クリップ、上空の視点を分担します。",
+  "content": "<p>川沿いの道を歩く日。どのカメラを持っていくかは、どこで足を止めたいかで決まります。</p><figure><img src=\"zivo-journal-camera.jpg\" alt=\"持ち歩けるカメラ\"></figure><h2>橋の下に光が差す数分間</h2><p>まず<a href=\"/product/pixen-field-camera\">フィールドカメラ</a>で橋全体を一枚。少し近づいて水面の反射だけを切り取り、最後に自転車が光の中を通るのを待ちます。三枚を並べると時間の流れが見えてきます。</p><figure><img src=\"a-camera-you-can-carry-detail.jpg\" alt=\"フィールドカメラ\"></figure><h2>歩き出したら</h2><p>砂利を踏む音は<a href=\"/product/aeronix-trail-camera\">トレイルカメラ</a>で短く録画。角を曲がった瞬間の景色には<a href=\"/product/aeronix-visor-camera\">バイザーカメラ</a>が合います。飛行が許可され安全に使える場所なら、<a href=\"/product/aeronix-fold-drone\">フォールドドローン</a>で川と遊歩道の曲線を一緒に収められます。</p><p class=\"zivo-note\">帰宅したら、場所がわかる一枚、足を止めた細部、歩き去る音の三つに絞ってみましょう。</p>",
+  "excerpt": "川沿いの道を歩く日。どのカメラを持っていくかは、どこで足を止めたいかで決まります。",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-camera.jpg",
   "tags": [
@@ -13,6 +13,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-11-18T08:00:00.000Z",
-  "seoTitle": "散歩に持ち出すカメラの選び方 | Zivo Devices",
-  "seoDescription": "写真を撮るならフィールド、動きを残すならトレイル。空から道全体を見渡せるドローンも含めて使い分けを紹介します。"
+  "seoTitle": "散歩に持ち出すカメラの選び方 · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。写真を撮るならフィールド、動きを残すならトレイル。空から道全体を見渡せるドローンも含めて使い分けを紹介します。"
 }

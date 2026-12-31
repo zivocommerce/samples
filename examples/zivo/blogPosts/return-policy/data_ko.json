@@ -2,7 +2,7 @@
   "title": "반품 정책",
   "slug": "return-policy",
   "language": "ko",
-  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>반품 정책</h1><p>이 샘플 정책은 사용하지 않은 데모 상품의 14일 반품 기간을 보여 줍니다. 카탈로그는 실제 가게가 아니므로 실제 반품은 이행되지 않습니다. 푸터와 계정 흐름에 완전한 정책을 두기 위한 페이지입니다.</p><h2>샘플 조건</h2><ul><li>샘플 원래 포장의 미사용 기기</li><li>샘플 배송일로부터 14일 이내 연락</li><li>개봉한 이어팁이나 손상된 드론은 품질 메모로 다루며 실제 청구가 아닙니다</li></ul><p>반품 경로를 시험한다면 <a href=\"/post/contact-us\">문의</a>로 적어 주세요.</p><figure><img src=\"zivo-carousel-drone.jpg\" alt=\"반품 정책\"></figure>",
+  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>반품 정책</h1><p class=\"zivo-note\">Zivo Devices는 ZivoCommerce로 만든 가상 쇼핑몰입니다. 상품과 주문은 체험용이며 실제 판매나 배송은 이루어지지 않습니다.</p><p>이 샘플 정책은 사용하지 않은 데모 상품의 14일 반품 기간을 보여 줍니다. 카탈로그는 실제 가게가 아니므로 실제 반품은 이행되지 않습니다. 푸터와 계정 흐름에 완전한 정책을 두기 위한 페이지입니다.</p><h2>샘플 조건</h2><ul><li>샘플 원래 포장의 미사용 기기</li><li>샘플 배송일로부터 14일 이내 연락</li><li>개봉한 이어팁이나 손상된 드론은 품질 메모로 다루며 실제 청구가 아닙니다</li></ul><p>반품 경로를 시험한다면 <a href=\"/post/contact-us\">문의</a>로 적어 주세요.</p><figure><img src=\"zivo-carousel-drone.jpg\" alt=\"반품 정책\"></figure>",
   "excerpt": "데모 카탈로그의 샘플 14일 반품 안내.",
   "categorySlug": "official",
   "coverImage": "zivo-carousel-drone.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "모의 반품 조건과 14일 신청 기간 | Zivo Devices",
-  "seoDescription": "수령 후 14일 기한과 미사용 제품의 원래 포장 조건, 문의 방법을 안내합니다. 실제 반품은 처리하지 않습니다."
+  "seoTitle": "모의 반품 조건과 14일 신청 기간 · 데모 스토어 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 데모 스토어. 수령 후 14일 기한과 미사용 제품의 원래 포장 조건, 문의 방법을 안내합니다. 실제 반품은 처리하지 않습니다."
 }

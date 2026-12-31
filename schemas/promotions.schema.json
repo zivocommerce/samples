@@ -46,9 +46,10 @@
         "type": "string",
         "enum": [
           "FIXED_AMOUNT",
-          "PERCENTAGE"
+          "PERCENTAGE",
+          "ITEM_RULES"
         ],
-        "description": "Threshold mode defaults to PERCENTAGE."
+        "description": "Use ITEM_RULES for item campaigns. Order thresholds default to PERCENTAGE."
       },
       "discountValue": {
         "type": "number",
@@ -187,15 +188,13 @@
           "properties": {
             "productSlugs": {
               "minItems": 1
+            },
+            "discountType": {
+              "const": "ITEM_RULES"
             }
           },
           "not": {
             "anyOf": [
-              {
-                "required": [
-                  "discountType"
-                ]
-              },
               {
                 "required": [
                   "discountValue"
@@ -259,7 +258,15 @@
                 }
               }
             }
-          ]
+          ],
+          "properties": {
+            "discountType": {
+              "enum": [
+                "FIXED_AMOUNT",
+                "PERCENTAGE"
+              ]
+            }
+          }
         }
       }
     ],

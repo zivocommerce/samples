@@ -17,16 +17,16 @@
     "sortOrder": 100,
     "isActive": true,
     "seoTitle": {
-      "en": "Wireless audio, wearables and controls | Zivo Devices",
-      "zh": "无线耳机、音箱与桌面外设 | Zivo Devices",
-      "ja": "ワイヤレス機器特集 | Zivo Devices",
-      "ko": "무선 오디오와 입력 기기 | Zivo Devices"
+      "en": "Wireless audio, wearables and controls · Demo Store | ZivoCommerce",
+      "zh": "无线耳机、音箱与桌面外设 · 演示商城 | ZivoCommerce",
+      "ja": "ワイヤレス機器特集 · デモストア | ZivoCommerce",
+      "ko": "무선 오디오와 입력 기기 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Clear a cable from the desk with a wireless mouse or take your music across the room with Bluetooth speakers and earbuds.",
-      "zh": "给桌面减一根线，或让音乐跟着人走。一起浏览无线键鼠、蓝牙音箱、随身耳塞和游戏手柄。",
-      "ja": "机の配線を減らせるマウスやキーボード、部屋を移動しながら聴けるイヤホンやスピーカーを集めました。",
-      "ko": "책상 위 케이블을 줄일 무선 키보드와 마우스, 방을 옮겨 다니며 쓸 이어폰과 스피커를 모았습니다."
+      "en": "ZivoCommerce demo store. Clear a cable from the desk with a wireless mouse or take your music across the room with Bluetooth speakers and earbuds.",
+      "zh": "ZivoCommerce 演示商城。给桌面减一根线，或让音乐跟着人走。一起浏览无线键鼠、蓝牙音箱、随身耳塞和游戏手柄。",
+      "ja": "ZivoCommerce デモストア。机の配線を減らせるマウスやキーボード、部屋を移動しながら聴けるイヤホンやスピーカーを集めました。",
+      "ko": "ZivoCommerce 데모 스토어. 책상 위 케이블을 줄일 무선 키보드와 마우스, 방을 옮겨 다니며 쓸 이어폰과 스피커를 모았습니다."
     }
   },
   {
@@ -47,16 +47,16 @@
     "sortOrder": 90,
     "isActive": true,
     "seoTitle": {
-      "en": "Travel tech for work and downtime | Zivo Devices",
-      "zh": "旅行数码装备清单 | Zivo Devices",
-      "ja": "旅に持っていくデジタル機器 | Zivo Devices",
-      "ko": "여행용 디지털 기기 | Zivo Devices"
+      "en": "Travel tech for work and downtime · Demo Store | ZivoCommerce",
+      "zh": "旅行数码装备清单 · 演示商城 | ZivoCommerce",
+      "ja": "旅に持っていくデジタル機器 · デモストア | ZivoCommerce",
+      "ko": "여행용 디지털 기기 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Pack a camera for the walk, a handheld for the ride and an SSD for backing up photos at the end of the day.",
-      "zh": "按行程打包随身设备。路上用掌机打发时间，到站后带上相机，晚上用移动固态硬盘备份当天的照片。",
-      "ja": "移動中の携帯ゲーム機、街歩きのカメラ、夜の写真整理に役立つSSDを旅の流れに沿って選べます。",
-      "ko": "이동 중 즐길 게임기와 산책용 카메라, 하루 동안 찍은 사진을 백업할 SSD를 여행 일정에 맞춰 챙겨 보세요."
+      "en": "ZivoCommerce demo store. Pack a camera for the walk, a handheld for the ride and an SSD for backing up photos at the end of the day.",
+      "zh": "ZivoCommerce 演示商城。按行程打包随身设备。路上用掌机打发时间，到站后带上相机，晚上用移动固态硬盘备份当天的照片。",
+      "ja": "ZivoCommerce デモストア。移動中の携帯ゲーム機、街歩きのカメラ、夜の写真整理に役立つSSDを旅の流れに沿って選べます。",
+      "ko": "ZivoCommerce 데모 스토어. 이동 중 즐길 게임기와 산책용 카메라, 하루 동안 찍은 사진을 백업할 SSD를 여행 일정에 맞춰 챙겨 보세요."
     }
   },
   {
@@ -77,16 +77,16 @@
     "sortOrder": 80,
     "isActive": true,
     "seoTitle": {
-      "en": "Desk setups for typing and video calls | Zivo Devices",
-      "zh": "办公桌搭配与视频会议设备 | Zivo Devices",
-      "ja": "仕事机の周辺機器と通話用品 | Zivo Devices",
-      "ko": "업무용 책상과 화상 회의 장비 | Zivo Devices"
+      "en": "Desk setups for typing and video calls · Demo Store | ZivoCommerce",
+      "zh": "办公桌搭配与视频会议设备 · 演示商城 | ZivoCommerce",
+      "ja": "仕事机の周辺機器と通話用品 · デモストア | ZivoCommerce",
+      "ko": "업무용 책상과 화상 회의 장비 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Start with a keyboard and mouse, then fit a second screen, microphone and webcam into the space you have left.",
-      "zh": "键鼠放好后还剩多少空间？按桌面大小搭配便携屏、夹式摄像头和短支架麦克风，兼顾输入与视频会议。",
-      "ja": "キーボードとマウスの位置を決めたら、残りのスペースに合わせて外部画面やマイク、カメラを選べます。",
-      "ko": "키보드와 마우스를 놓고 남는 자리에 맞춰 보조 화면과 웹캠, 탁상용 마이크를 골라 보세요."
+      "en": "ZivoCommerce demo store. Start with a keyboard and mouse, then fit a second screen, microphone and webcam into the space you have left.",
+      "zh": "ZivoCommerce 演示商城。键鼠放好后还剩多少空间？按桌面大小搭配便携屏、夹式摄像头和短支架麦克风，兼顾输入与视频会议。",
+      "ja": "ZivoCommerce デモストア。キーボードとマウスの位置を決めたら、残りのスペースに合わせて外部画面やマイク、カメラを選べます。",
+      "ko": "ZivoCommerce 데모 스토어. 키보드와 마우스를 놓고 남는 자리에 맞춰 보조 화면과 웹캠, 탁상용 마이크를 골라 보세요."
     }
   },
   {
@@ -107,16 +107,16 @@
     "sortOrder": 70,
     "isActive": true,
     "seoTitle": {
-      "en": "Outdoor photography and sound | Zivo Devices",
-      "zh": "户外拍摄与野餐音响 | Zivo Devices",
-      "ja": "屋外撮影とピクニックの機器 | Zivo Devices",
-      "ko": "야외 촬영과 피크닉 장비 | Zivo Devices"
+      "en": "Outdoor photography and sound · Demo Store | ZivoCommerce",
+      "zh": "户外拍摄与野餐音响 · 演示商城 | ZivoCommerce",
+      "ja": "屋外撮影とピクニックの機器 · デモストア | ZivoCommerce",
+      "ko": "야외 촬영과 피크닉 장비 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Take a camera along the trail, film from above with a drone and bring a portable speaker for the picnic stop.",
-      "zh": "徒步带便携相机，骑行用头戴镜头，航拍选折叠无人机。休息时还能在野餐桌上摆一台蓝牙音箱。",
-      "ja": "散策用のカメラや空撮用ドローンと一緒に、休憩時間に使える携帯スピーカーも探せます。",
-      "ko": "산책용 카메라와 항공 촬영용 드론을 비교하고 피크닉에서 음악을 들을 휴대용 스피커도 찾아보세요."
+      "en": "ZivoCommerce demo store. Take a camera along the trail, film from above with a drone and bring a portable speaker for the picnic stop.",
+      "zh": "ZivoCommerce 演示商城。徒步带便携相机，骑行用头戴镜头，航拍选折叠无人机。休息时还能在野餐桌上摆一台蓝牙音箱。",
+      "ja": "ZivoCommerce デモストア。散策用のカメラや空撮用ドローンと一緒に、休憩時間に使える携帯スピーカーも探せます。",
+      "ko": "ZivoCommerce 데모 스토어. 산책용 카메라와 항공 촬영용 드론을 비교하고 피크닉에서 음악을 들을 휴대용 스피커도 찾아보세요."
     }
   },
   {
@@ -137,16 +137,16 @@
     "sortOrder": 60,
     "isActive": true,
     "seoTitle": {
-      "en": "Creator gear for recording and playback | Zivo Devices",
-      "zh": "创作录音、拍摄与回听设备 | Zivo Devices",
-      "ja": "撮影・録音・音声チェック用機器 | Zivo Devices",
-      "ko": "촬영과 녹음, 모니터링 장비 | Zivo Devices"
+      "en": "Creator gear for recording and playback · Demo Store | ZivoCommerce",
+      "zh": "创作录音、拍摄与回听设备 · 演示商城 | ZivoCommerce",
+      "ja": "撮影・録音・音声チェック用機器 · デモストア | ZivoCommerce",
+      "ko": "촬영과 녹음, 모니터링 장비 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Frame a shot with a camera, capture your voice with a USB mic and listen back through over-ear headphones.",
-      "zh": "从镜头取景到人声收录，再到耳机回听，按创作步骤挑选相机、摄像头、USB 麦克风和包耳式耳机。",
-      "ja": "カメラで構図を決め、USBマイクで声を録り、ヘッドホンで確認するまでの制作機器をまとめました。",
-      "ko": "카메라로 구도를 잡고 USB 마이크로 목소리를 녹음한 뒤 헤드폰으로 다시 듣는 과정을 준비해 보세요."
+      "en": "ZivoCommerce demo store. Frame a shot with a camera, capture your voice with a USB mic and listen back through over-ear headphones.",
+      "zh": "ZivoCommerce 演示商城。从镜头取景到人声收录，再到耳机回听，按创作步骤挑选相机、摄像头、USB 麦克风和包耳式耳机。",
+      "ja": "ZivoCommerce デモストア。カメラで構図を決め、USBマイクで声を録り、ヘッドホンで確認するまでの制作機器をまとめました。",
+      "ko": "ZivoCommerce 데모 스토어. 카메라로 구도를 잡고 USB 마이크로 목소리를 녹음한 뒤 헤드폰으로 다시 듣는 과정을 준비해 보세요."
     }
   },
   {
@@ -167,16 +167,16 @@
     "sortOrder": 50,
     "isActive": true,
     "seoTitle": {
-      "en": "Gaming gear from handhelds to big screens | Zivo Devices",
-      "zh": "掌上游戏与客厅大屏装备 | Zivo Devices",
-      "ja": "携帯ゲームから大画面まで | Zivo Devices",
-      "ko": "휴대용부터 대화면까지 게임 장비 | Zivo Devices"
+      "en": "Gaming gear from handhelds to big screens · Demo Store | ZivoCommerce",
+      "zh": "掌上游戏与客厅大屏装备 · 演示商城 | ZivoCommerce",
+      "ja": "携帯ゲームから大画面まで · デモストア | ZivoCommerce",
+      "ko": "휴대용부터 대화면까지 게임 장비 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Play a few rounds on a handheld, try a headset for solo play or share the action on a wall with a compact projector.",
-      "zh": "从独自游玩的掌机、头显到多人围观的投影大屏，按屏幕大小和游玩人数挑选游戏设备。",
-      "ja": "一人で遊ぶ携帯ゲーム機やヘッドセット、みんなで観戦するためのプロジェクターを紹介します。",
-      "ko": "혼자 즐길 휴대용 게임기와 헤드셋부터 여럿이 함께 지켜볼 프로젝터까지 화면 크기에 맞게 골라 보세요."
+      "en": "ZivoCommerce demo store. Play a few rounds on a handheld, try a headset for solo play or share the action on a wall with a compact projector.",
+      "zh": "ZivoCommerce 演示商城。从独自游玩的掌机、头显到多人围观的投影大屏，按屏幕大小和游玩人数挑选游戏设备。",
+      "ja": "ZivoCommerce デモストア。一人で遊ぶ携帯ゲーム機やヘッドセット、みんなで観戦するためのプロジェクターを紹介します。",
+      "ko": "ZivoCommerce 데모 스토어. 혼자 즐길 휴대용 게임기와 헤드셋부터 여럿이 함께 지켜볼 프로젝터까지 화면 크기에 맞게 골라 보세요."
     }
   },
   {
@@ -197,16 +197,16 @@
     "sortOrder": 40,
     "isActive": true,
     "seoTitle": {
-      "en": "New arrivals in tech and home robotics | Zivo Devices",
-      "zh": "数码新品与家用机器人上新 | Zivo Devices",
-      "ja": "新着デバイスと家庭用ロボット | Zivo Devices",
-      "ko": "신제품과 홈 로봇 소식 | Zivo Devices"
+      "en": "New arrivals in tech and home robotics · Demo Store | ZivoCommerce",
+      "zh": "数码新品与家用机器人上新 · 演示商城 | ZivoCommerce",
+      "ja": "新着デバイスと家庭用ロボット · デモストア | ZivoCommerce",
+      "ko": "신제품과 홈 로봇 소식 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "See the latest additions side by side, including the Arc Watch, Mint handheld, Fold drone and Orbitec robot collection.",
-      "zh": "集中查看新加入目录的 Arc 手表、Mint 掌机和 Fold 无人机，还有 Orbitec 的桌面机器人与两款机器犬。",
-      "ja": "新しく加わった腕時計や携帯ゲーム機、折りたたみドローンとOrbitecのロボットシリーズを一覧で確認できます。",
-      "ko": "새로 등록된 아크 워치, 민트 게임기, 폴드 드론과 Orbitec의 탁상용 로봇 및 로봇 강아지를 한눈에 살펴보세요."
+      "en": "ZivoCommerce demo store. See the latest additions side by side, including the Arc Watch, Mint handheld, Fold drone and Orbitec robot collection.",
+      "zh": "ZivoCommerce 演示商城。集中查看新加入目录的 Arc 手表、Mint 掌机和 Fold 无人机，还有 Orbitec 的桌面机器人与两款机器犬。",
+      "ja": "ZivoCommerce デモストア。新しく加わった腕時計や携帯ゲーム機、折りたたみドローンとOrbitecのロボットシリーズを一覧で確認できます。",
+      "ko": "ZivoCommerce 데모 스토어. 새로 등록된 아크 워치, 민트 게임기, 폴드 드론과 Orbitec의 탁상용 로봇 및 로봇 강아지를 한눈에 살펴보세요."
     }
   }
 ]

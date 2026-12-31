@@ -2,7 +2,7 @@
   "title": "お問い合わせ",
   "slug": "contact-us",
   "language": "ja",
-  "content": "<p><em>最終更新：2026年12月</em></p><h1>お問い合わせ</h1><p>Zivo Devices デモカタログについての質問は <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a> へ。店頭用の見本アドレスです。</p><h2>書いてほしいこと</h2><ul><li>見ていたページや商品。例：アークウォッチ、フォールドドローン</li><li>閲覧していた言語</li><li>レイアウトや画像がおかしい場合はスクリーンショット</li></ul><p>ポリシー：<a href=\"/post/shipping-policy\">配送</a>、<a href=\"/post/return-policy\">返品</a>、<a href=\"/post/privacy-policy\">プライバシー</a>。</p><figure><img src=\"zivo-carousel-watch.jpg\" alt=\"お問い合わせ\"></figure>",
+  "content": "<p><em>最終更新：2026年12月</em></p><h1>お問い合わせ</h1><p class=\"zivo-note\">Zivo Devices は ZivoCommerce で構築した架空のデモストアです。商品と注文は体験用で、販売や発送は行いません。</p><p>Zivo Devices デモカタログについての質問は <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a> へ。店頭用の見本アドレスです。</p><h2>書いてほしいこと</h2><ul><li>見ていたページや商品。例：アークウォッチ、フォールドドローン</li><li>閲覧していた言語</li><li>レイアウトや画像がおかしい場合はスクリーンショット</li></ul><p>ポリシー：<a href=\"/post/shipping-policy\">配送</a>、<a href=\"/post/return-policy\">返品</a>、<a href=\"/post/privacy-policy\">プライバシー</a>。</p><figure><img src=\"zivo-carousel-watch.jpg\" alt=\"お問い合わせ\"></figure>",
   "excerpt": "Zivo Devices デモストアの見本連絡先。",
   "categorySlug": "official",
   "coverImage": "zivo-carousel-watch.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "カタログに関するお問い合わせ方法 | Zivo Devices",
-  "seoDescription": "画像やレイアウトについて連絡する際に必要な製品名や表示言語、画面の添付方法をデモ用の連絡先とともに案内します。"
+  "seoTitle": "カタログに関するお問い合わせ方法 · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。画像やレイアウトについて連絡する際に必要な製品名や表示言語、画面の添付方法をデモ用の連絡先とともに案内します。"
 }

@@ -2,8 +2,8 @@
   "title": "更安静的互联房间",
   "slug": "a-quieter-connected-room",
   "language": "zh",
-  "content": "<p>Zivo Devices 是演示目录。这篇短记看 Orbitec 家居架。</p><p><a href=\"/product/orbitec-glow-lamp\">氛围灯</a>用一圈彩光代替刺眼的顶灯。<a href=\"/product/orbitec-nook-speaker\">角落音箱</a>放在旁边，安静播放。</p><h2>陪伴，不是工具</h2><p><a href=\"/product/orbitec-buddy-robot\">陪伴机器人</a>是桌上的角色。<a href=\"/product/orbitec-night-pup\">夜色机器犬</a>和 <a href=\"/product/orbitec-day-pup\">日间机器犬</a>是同一只狗的两种外观，架子上可以同时有晚间和日间陪伴。</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"更安静的互联房间\"></figure>",
-  "excerpt": "氛围灯、角落音箱和 Orbitec 陪伴机器人，放在同一层家居架上。",
+  "content": "<p>晚上关掉顶灯，坐到平时读书的位置。先看看书页上有没有自己的影子，再决定灯放哪边。</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"更安静的互联房间\"></figure><h2>让光落在书页上</h2><p>把<a href=\"/product/orbitec-glow-lamp\">氛围灯</a>放到手臂外侧，翻几页书试试。若亮边正好映在窗玻璃上，往墙边挪一掌宽。把<a href=\"/product/orbitec-nook-speaker\">角落音箱</a>放在另一端，坐回原位，听一首熟悉的歌。</p><figure><img src=\"a-quieter-connected-room-detail.jpg\" alt=\"氛围灯\"></figure><h2>给书架留一块空位</h2><p>把<a href=\"/product/orbitec-buddy-robot\">陪伴机器人</a>挪到常用的书旁边，合上书时就能看见它。深色木架上，浅色的<a href=\"/product/orbitec-day-pup\">日间机器犬</a>轮廓更清楚；换到浅色桌面，<a href=\"/product/orbitec-night-pup\">夜色机器犬</a>的耳朵和尾巴更醒目。</p><p class=\"zivo-note\">试着在天黑后再看一次摆放效果。白天不起眼的一点反光，晚上可能刚好落在视线里。</p>",
+  "excerpt": "晚上关掉顶灯，坐到平时读书的位置。先看看书页上有没有自己的影子，再决定灯放哪边。",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-home.jpg",
   "tags": [
@@ -12,6 +12,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-16T08:00:00.000Z",
-  "seoTitle": "一层书架，怎么摆下灯、音箱和机器人 | Zivo Devices",
-  "seoDescription": "从 Glow 灯的一圈彩光到 Nook 音箱的织物网面，看看怎样把声音、灯光和小机器人放在一起，还给书架留些空隙。"
+  "seoTitle": "一层书架，怎么摆下灯、音箱和机器人 · 演示商城 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 演示商城。从 Glow 灯的一圈彩光到 Nook 音箱的织物网面，看看怎样把声音、灯光和小机器人放在一起，还给书架留些空隙。"
 }

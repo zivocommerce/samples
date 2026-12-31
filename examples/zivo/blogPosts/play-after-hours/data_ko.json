@@ -2,8 +2,8 @@
   "title": "퇴근 후의 플레이",
   "slug": "play-after-hours",
   "language": "ko",
-  "content": "<p>Zivo Devices는 데모 카탈로그입니다. 이 메모는 플레이 선반으로 샘플 저녁을 구성합니다.</p><p>먼저 <a href=\"/product/nexvolt-mint-handheld\">민트 핸드헬드</a>나 <a href=\"/product/nexvolt-pocket-handheld\">포켓 핸드헬드</a>를 켭니다. 소파가 더 나으면 <a href=\"/product/nexvolt-pad-controller\">패드 컨트롤러</a>를 더합니다. 더 큰 화면이 필요하면 <a href=\"/product/nexvolt-beam-projector\">빔 프로젝터</a>를 빈 벽에 비춥니다.</p><h2>방이 닫혀야 할 때</h2><p><a href=\"/product/aeronix-room-headset\">룸 헤드셋</a>은 프로젝터가 필요 없는 짧은 세션을 위한 Aeronix 기기입니다.</p><figure><img src=\"zivo-journal-play.jpg\" alt=\"퇴근 후의 플레이\"></figure>",
-  "excerpt": "휴대용 게임기, 컨트롤러, 헤드셋, 프로젝터로 구성하는 샘플 저녁.",
+  "content": "<p>저녁 식사 뒤 20분이면 한 판 즐기기에 충분합니다. 소파 옆자리 친구도 같은 스테이지에 도전하고 싶을까요?</p><figure><img src=\"zivo-journal-play.jpg\" alt=\"퇴근 후의 플레이\"></figure><h2>저장한 지점에서 시작하기</h2><p><a href=\"/product/nexvolt-mint-handheld\">민트 핸드헬드</a>로 지난번에 멈춘 곳부터 이어 갑니다. <a href=\"/product/nexvolt-pocket-handheld\">포켓 핸드헬드</a>를 자주 들고 다닌다면 즐겨 하는 게임의 용량을 더해 보고 업데이트할 여유까지 남겨 두세요.</p><figure><img src=\"play-after-hours-detail.jpg\" alt=\"패드 컨트롤러\"></figure><h2>가장 재미있는 구간은 친구와 함께</h2><p>소파 가운데에 <a href=\"/product/nexvolt-pad-controller\">패드 컨트롤러</a>를 놓습니다. <a href=\"/product/nexvolt-beam-projector\">빔 프로젝터</a>로 빈 벽에 화면을 띄우고 가장 먼 자리에서도 메뉴 글씨가 읽히는지 확인하세요. 한 스테이지씩 번갈아 도전합니다. 혼자 다른 시점을 즐기고 싶다면 <a href=\"/product/aeronix-room-headset\">룸 헤드셋</a>을 꺼내 보세요.</p><p class=\"zivo-note\">헤어지기 전에 가장 어려웠던 스테이지와 최고 점수를 적어 두세요. 다음 모임의 첫 판은 거기서 시작합니다.</p>",
+  "excerpt": "저녁 식사 뒤 20분이면 한 판 즐기기에 충분합니다. 소파 옆자리 친구도 같은 스테이지에 도전하고 싶을까요?",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-play.jpg",
   "tags": [
@@ -13,6 +13,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-09T08:00:00.000Z",
-  "seoTitle": "퇴근 후 한 판, 휴대용 게임기일까 큰 화면일까? | Zivo Devices",
-  "seoDescription": "혼자 잠깐 즐길 때와 친구들과 함께 볼 때를 나눠 게임기와 헤드셋, 컨트롤러, 프로젝터의 쓰임을 살펴봅니다."
+  "seoTitle": "퇴근 후 한 판, 휴대용 게임기일까 큰 화면일까? · 데모 스토어 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 데모 스토어. 혼자 잠깐 즐길 때와 친구들과 함께 볼 때를 나눠 게임기와 헤드셋, 컨트롤러, 프로젝터의 쓰임을 살펴봅니다."
 }

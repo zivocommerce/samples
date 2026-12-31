@@ -2,7 +2,7 @@
   "title": "Quality Guarantee",
   "slug": "quality-guarantee",
   "language": "en",
-  "content": "<p><em>Last updated: December 2026</em></p><h1>Quality Guarantee</h1><p>Each listing in this demo uses the product photographs and sample specifications on its page. The guarantee text exists so a storefront can show a quality page. It is not a live warranty for real hardware.</p><h2>What the sample pages promise</h2><ul><li>The gallery matches the named device, such as Halo Headphones or Glow Lamp</li><li>Finish options, where present, stay on the same product page</li><li>If a demo shipment were damaged, the return path would start from Contact Us</li></ul><figure><img src=\"zivo-block-imaging.jpg\" alt=\"Quality Guarantee\"></figure>",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>Quality Guarantee</h1><p class=\"zivo-note\">Zivo Devices is a fictional store built with ZivoCommerce. Products and orders are for demonstration only. Nothing will be shipped.</p><p>Each listing in this demo uses the product photographs and sample specifications on its page. The guarantee text exists so a storefront can show a quality page. It is not a live warranty for real hardware.</p><h2>What the sample pages promise</h2><ul><li>The gallery matches the named device, such as Halo Headphones or Glow Lamp</li><li>Finish options, where present, stay on the same product page</li><li>If a demo shipment were damaged, the return path would start from Contact Us</li></ul><figure><img src=\"zivo-block-imaging.jpg\" alt=\"Quality Guarantee\"></figure>",
   "excerpt": "Sample quality notes for the demo device catalog.",
   "categorySlug": "official",
   "coverImage": "zivo-block-imaging.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "Product photos, finishes and warranty scope | Zivo Devices",
-  "seoDescription": "Check how photos match product names and finishes, and where a damage inquiry begins. The demo does not provide a hardware warranty."
+  "seoTitle": "Product photos, finishes and warranty scope · Demo Store | ZivoCommerce",
+  "seoDescription": "ZivoCommerce demo store. Check how photos match product names and finishes, and where a damage inquiry begins. The demo does not provide a hardware warranty."
 }

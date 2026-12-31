@@ -2,7 +2,7 @@
   "title": "品質保証",
   "slug": "quality-guarantee",
   "language": "ja",
-  "content": "<p><em>最終更新：2026年12月</em></p><h1>品質保証</h1><p>このデモの各掲載は、そのページの商品写真と見本仕様を使います。保証文は店頭が品質ページを見せるためにあり、実機の有効な保証ではありません。</p><h2>見本ページが示すこと</h2><ul><li>ギャラリーはハローヘッドホンやグローランプなど、名前の機器と一致する</li><li>仕上げの選択肢がある場合は同じ商品ページに残る</li><li>デモ配送が破損した場合、返品経路はお問い合わせから始まる</li></ul><figure><img src=\"zivo-block-imaging.jpg\" alt=\"品質保証\"></figure>",
+  "content": "<p><em>最終更新：2026年12月</em></p><h1>品質保証</h1><p class=\"zivo-note\">Zivo Devices は ZivoCommerce で構築した架空のデモストアです。商品と注文は体験用で、販売や発送は行いません。</p><p>このデモの各掲載は、そのページの商品写真と見本仕様を使います。保証文は店頭が品質ページを見せるためにあり、実機の有効な保証ではありません。</p><h2>見本ページが示すこと</h2><ul><li>ギャラリーはハローヘッドホンやグローランプなど、名前の機器と一致する</li><li>仕上げの選択肢がある場合は同じ商品ページに残る</li><li>デモ配送が破損した場合、返品経路はお問い合わせから始まる</li></ul><figure><img src=\"zivo-block-imaging.jpg\" alt=\"品質保証\"></figure>",
   "excerpt": "デモ機器カタログの見本品質案内。",
   "categorySlug": "official",
   "coverImage": "zivo-block-imaging.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "製品写真・カラーと保証の範囲 | Zivo Devices",
-  "seoDescription": "製品名と写真の対応や色違いの表示、破損時の問い合わせ例を紹介します。実際の製品保証はありません。"
+  "seoTitle": "製品写真・カラーと保証の範囲 · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。製品名と写真の対応や色違いの表示、破損時の問い合わせ例を紹介します。実際の製品保証はありません。"
 }

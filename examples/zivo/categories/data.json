@@ -19,16 +19,16 @@
     "sortOrder": 100,
     "isActive": true,
     "seoTitle": {
-      "en": "Smartwatches, rings and phones | Zivo Devices",
-      "zh": "智能手表、指环与手机 | Zivo Devices",
-      "ja": "スマートウォッチ・リング・スマホ | Zivo Devices",
-      "ko": "스마트워치와 스마트 링, 휴대폰 | Zivo Devices"
+      "en": "Smartwatches, rings and phones · Demo Store | ZivoCommerce",
+      "zh": "智能手表、指环与手机 · 演示商城 | ZivoCommerce",
+      "ja": "スマートウォッチ・リング・スマホ · デモストア | ZivoCommerce",
+      "ko": "스마트워치와 스마트 링, 휴대폰 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Check the time on Arc, track steps with Loop or plan a route on Slate. Compare three ways to keep daily essentials close.",
-      "zh": "抬腕看时间、用指环记步，或拿起手机查路线。比较 Vecaro 三款随身设备的佩戴方式与日常用途。",
-      "ja": "時刻は腕で、歩数は指で、地図はスマホで。Vecaroの3機種を身につけ方や用途で比較できます。",
-      "ko": "손목으로 시간을 보고 손가락으로 걸음 수를 기록하세요. Vecaro 기기 세 가지의 휴대 방식과 용도를 비교해 보세요."
+      "en": "ZivoCommerce demo store. Check the time on Arc, track steps with Loop or plan a route on Slate. Compare three ways to keep daily essentials close.",
+      "zh": "ZivoCommerce 演示商城。抬腕看时间、用指环记步，或拿起手机查路线。比较 Vecaro 三款随身设备的佩戴方式与日常用途。",
+      "ja": "ZivoCommerce デモストア。時刻は腕で、歩数は指で、地図はスマホで。Vecaroの3機種を身につけ方や用途で比較できます。",
+      "ko": "ZivoCommerce 데모 스토어. 손목으로 시간을 보고 손가락으로 걸음 수를 기록하세요. Vecaro 기기 세 가지의 휴대 방식과 용도를 비교해 보세요."
     }
   },
   {
@@ -51,16 +51,16 @@
     "sortOrder": 90,
     "isActive": true,
     "seoTitle": {
-      "en": "Headphones, speakers and microphones | Zivo Devices",
-      "zh": "耳机、蓝牙音箱与麦克风 | Zivo Devices",
-      "ja": "イヤホン・スピーカー・マイク | Zivo Devices",
-      "ko": "이어폰과 스피커, 마이크 | Zivo Devices"
+      "en": "Headphones, speakers and microphones · Demo Store | ZivoCommerce",
+      "zh": "耳机、蓝牙音箱与麦克风 · 演示商城 | ZivoCommerce",
+      "ja": "イヤホン・スピーカー・マイク · デモストア | ZivoCommerce",
+      "ko": "이어폰과 스피커, 마이크 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Choose earbuds for the train, a speaker for the whole room or a USB mic for recording at your desk.",
-      "zh": "通勤想轻装就选无线耳塞，想和朋友分享音乐可以比较室内与户外音箱。录音桌上还有一款 USB 麦克风。",
-      "ja": "通勤のイヤホン、部屋で音楽を楽しむスピーカー、机で録音するUSBマイクを用途から選べます。",
-      "ko": "출근길 이어폰부터 방 안을 채우는 스피커, 책상에서 녹음하는 USB 마이크까지 필요한 오디오 기기를 찾아보세요."
+      "en": "ZivoCommerce demo store. Choose earbuds for the train, a speaker for the whole room or a USB mic for recording at your desk.",
+      "zh": "ZivoCommerce 演示商城。通勤想轻装就选无线耳塞，想和朋友分享音乐可以比较室内与户外音箱。录音桌上还有一款 USB 麦克风。",
+      "ja": "ZivoCommerce デモストア。通勤のイヤホン、部屋で音楽を楽しむスピーカー、机で録音するUSBマイクを用途から選べます。",
+      "ko": "ZivoCommerce 데모 스토어. 출근길 이어폰부터 방 안을 채우는 스피커, 책상에서 녹음하는 USB 마이크까지 필요한 오디오 기기를 찾아보세요."
     }
   },
   {
@@ -83,16 +83,16 @@
     "sortOrder": 80,
     "isActive": true,
     "seoTitle": {
-      "en": "Computers, monitors and desk accessories | Zivo Devices",
-      "zh": "电脑、显示器与桌面配件 | Zivo Devices",
-      "ja": "パソコン・モニター・周辺機器 | Zivo Devices",
-      "ko": "컴퓨터와 모니터, 주변기기 | Zivo Devices"
+      "en": "Computers, monitors and desk accessories · Demo Store | ZivoCommerce",
+      "zh": "电脑、显示器与桌面配件 · 演示商城 | ZivoCommerce",
+      "ja": "パソコン・モニター・周辺機器 · デモストア | ZivoCommerce",
+      "ko": "컴퓨터와 모니터, 주변기기 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Build a desk around a laptop or mini PC. Compare mechanical keyboards, portable screens, storage and charging options.",
-      "zh": "从笔记本或迷你主机开始搭配工位，比较机械键盘、无线鼠标与便携屏，再按需补齐移动存储和充电配件。",
-      "ja": "ノートPCやミニPCに合うキーボードとモニターを比較。外付けSSDや充電器もまとめて探せます。",
-      "ko": "노트북이나 미니 PC에 맞는 키보드와 휴대용 화면을 비교하고 외장 SSD와 충전기까지 살펴보세요."
+      "en": "ZivoCommerce demo store. Build a desk around a laptop or mini PC. Compare mechanical keyboards, portable screens, storage and charging options.",
+      "zh": "ZivoCommerce 演示商城。从笔记本或迷你主机开始搭配工位，比较机械键盘、无线鼠标与便携屏，再按需补齐移动存储和充电配件。",
+      "ja": "ZivoCommerce デモストア。ノートPCやミニPCに合うキーボードとモニターを比較。外付けSSDや充電器もまとめて探せます。",
+      "ko": "ZivoCommerce 데모 스토어. 노트북이나 미니 PC에 맞는 키보드와 휴대용 화면을 비교하고 외장 SSD와 충전기까지 살펴보세요."
     }
   },
   {
@@ -115,16 +115,16 @@
     "sortOrder": 70,
     "isActive": true,
     "seoTitle": {
-      "en": "Webcams, stills and action cameras | Zivo Devices",
-      "zh": "摄像头、便携相机与运动相机 | Zivo Devices",
-      "ja": "ウェブカメラと写真・動画用カメラ | Zivo Devices",
-      "ko": "웹캠과 휴대용 카메라, 액션캠 | Zivo Devices"
+      "en": "Webcams, stills and action cameras · Demo Store | ZivoCommerce",
+      "zh": "摄像头、便携相机与运动相机 · 演示商城 | ZivoCommerce",
+      "ja": "ウェブカメラと写真・動画用カメラ · デモストア | ZivoCommerce",
+      "ko": "웹캠과 휴대용 카메라, 액션캠 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Compare four viewpoints, from a webcam above your screen to a head-mounted camera that follows your line of sight.",
-      "zh": "视频通话、街头摄影、骑行短片和第一视角记录各有合适的镜头。按拍摄方式比较四款影像设备。",
-      "ja": "画面に挟むタイプから目線で撮れる装着型まで、通話や街歩き、サイクリングに合う4機種を比較できます。",
-      "ko": "화상 통화부터 거리 사진과 라이딩 영상까지, 촬영 방식과 시점에 따라 네 가지 카메라를 비교하세요."
+      "en": "ZivoCommerce demo store. Compare four viewpoints, from a webcam above your screen to a head-mounted camera that follows your line of sight.",
+      "zh": "ZivoCommerce 演示商城。视频通话、街头摄影、骑行短片和第一视角记录各有合适的镜头。按拍摄方式比较四款影像设备。",
+      "ja": "ZivoCommerce デモストア。画面に挟むタイプから目線で撮れる装着型まで、通話や街歩き、サイクリングに合う4機種を比較できます。",
+      "ko": "ZivoCommerce 데모 스토어. 화상 통화부터 거리 사진과 라이딩 영상까지, 촬영 방식과 시점에 따라 네 가지 카메라를 비교하세요."
     }
   },
   {
@@ -147,16 +147,16 @@
     "sortOrder": 60,
     "isActive": true,
     "seoTitle": {
-      "en": "Handheld consoles, projectors and drones | Zivo Devices",
-      "zh": "掌机、投影与无人机 | Zivo Devices",
-      "ja": "携帯ゲーム機・プロジェクター・ドローン | Zivo Devices",
-      "ko": "휴대용 게임기와 프로젝터, 드론 | Zivo Devices"
+      "en": "Handheld consoles, projectors and drones · Demo Store | ZivoCommerce",
+      "zh": "掌机、投影与无人机 · 演示商城 | ZivoCommerce",
+      "ja": "携帯ゲーム機・プロジェクター・ドローン · デモストア | ZivoCommerce",
+      "ko": "휴대용 게임기와 프로젝터, 드론 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Pick a handheld for the train, set up a projected game at home or take a folding drone outdoors for a new view.",
-      "zh": "比较两款随身掌机，给客厅选一套手柄和投影仪，或在周末带上折叠无人机换个角度看风景。",
-      "ja": "移動中に遊ぶ携帯ゲーム機やリビング用の映像機器、週末の空撮に使うドローンを紹介します。",
-      "ko": "이동 중 즐길 게임기 두 종을 비교하고 거실용 프로젝터나 주말 항공 촬영용 드론도 살펴보세요."
+      "en": "ZivoCommerce demo store. Pick a handheld for the train, set up a projected game at home or take a folding drone outdoors for a new view.",
+      "zh": "ZivoCommerce 演示商城。比较两款随身掌机，给客厅选一套手柄和投影仪，或在周末带上折叠无人机换个角度看风景。",
+      "ja": "ZivoCommerce デモストア。移動中に遊ぶ携帯ゲーム機やリビング用の映像機器、週末の空撮に使うドローンを紹介します。",
+      "ko": "ZivoCommerce 데모 스토어. 이동 중 즐길 게임기 두 종을 비교하고 거실용 프로젝터나 주말 항공 촬영용 드론도 살펴보세요."
     }
   },
   {
@@ -179,16 +179,16 @@
     "sortOrder": 50,
     "isActive": true,
     "seoTitle": {
-      "en": "Ambient lighting and companion robots | Zivo Devices",
-      "zh": "家居氛围灯与陪伴机器人 | Zivo Devices",
-      "ja": "間接照明と家庭用ロボット | Zivo Devices",
-      "ko": "무드등과 반려 로봇 | Zivo Devices"
+      "en": "Ambient lighting and companion robots · Demo Store | ZivoCommerce",
+      "zh": "家居氛围灯与陪伴机器人 · 演示商城 | ZivoCommerce",
+      "ja": "間接照明と家庭用ロボット · デモストア | ZivoCommerce",
+      "ko": "무드등과 반려 로봇 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Meet Buddy and the two Pup robot dogs alongside the Glow bedside lamp. Compare shapes, colors and lighting details for your room.",
-      "zh": "床头适合放一盏环形氛围灯，书架上可以摆笑脸机器人。再看看一深一浅两款机器犬的造型与灯光细节。",
-      "ja": "枕元のグローランプや笑顔のバディ、色違いのロボット犬2種を、部屋に置いたときの印象で選べます。",
-      "ko": "침대 옆 무드등과 웃는 얼굴의 버디, 두 가지 색상의 로봇 강아지를 놓을 자리에 맞춰 골라 보세요."
+      "en": "ZivoCommerce demo store. Meet Buddy and the two Pup robot dogs alongside the Glow bedside lamp. Compare shapes, colors and lighting details for your room.",
+      "zh": "ZivoCommerce 演示商城。床头适合放一盏环形氛围灯，书架上可以摆笑脸机器人。再看看一深一浅两款机器犬的造型与灯光细节。",
+      "ja": "ZivoCommerce デモストア。枕元のグローランプや笑顔のバディ、色違いのロボット犬2種を、部屋に置いたときの印象で選べます。",
+      "ko": "ZivoCommerce 데모 스토어. 침대 옆 무드등과 웃는 얼굴의 버디, 두 가지 색상의 로봇 강아지를 놓을 자리에 맞춰 골라 보세요."
     }
   }
 ]

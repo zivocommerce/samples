@@ -18,16 +18,16 @@
     "sortOrder": 200,
     "isActive": true,
     "seoTitle": {
-      "en": "Official store guides and policies | Zivo Devices",
-      "zh": "官方指南、联系方式与店铺政策 | Zivo Devices",
-      "ja": "公式ストアガイドと各種規約 | Zivo Devices",
-      "ko": "공식 스토어 안내와 이용 정책 | Zivo Devices"
+      "en": "Official store guides and policies · Demo Store | ZivoCommerce",
+      "zh": "官方指南、联系方式与店铺政策 · 演示商城 | ZivoCommerce",
+      "ja": "公式ストアガイドと各種規約 · デモストア | ZivoCommerce",
+      "ko": "공식 스토어 안내와 이용 정책 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Find contact details, follow a demo order from cart to delivery options and check the store’s return, privacy and service terms.",
-      "zh": "从联系店铺到查询模拟订单，这里汇集配送、自提、退货和质量说明，也可查阅隐私政策与服务条款。",
-      "ja": "お問い合わせ先やデモ注文の手順、配送と返品の条件、個人情報の取り扱いを案内します。",
-      "ko": "문의 방법과 데모 주문 절차부터 배송, 반품 조건 및 개인정보 처리 안내까지 한곳에서 확인하세요."
+      "en": "ZivoCommerce demo store. Find contact details, follow a demo order from cart to delivery options and check the store’s return, privacy and service terms.",
+      "zh": "ZivoCommerce 演示商城。从联系店铺到查询模拟订单，这里汇集配送、自提、退货和质量说明，也可查阅隐私政策与服务条款。",
+      "ja": "ZivoCommerce デモストア。お問い合わせ先やデモ注文の手順、配送と返品の条件、個人情報の取り扱いを案内します。",
+      "ko": "ZivoCommerce 데모 스토어. 문의 방법과 데모 주문 절차부터 배송, 반품 조건 및 개인정보 처리 안내까지 한곳에서 확인하세요."
     }
   },
   {
@@ -49,16 +49,16 @@
     "sortOrder": 180,
     "isActive": true,
     "seoTitle": {
-      "en": "Field notes on choosing and using tech | Zivo Devices",
-      "zh": "数码生活笔记与设备搭配 | Zivo Devices",
-      "ja": "機器選びと暮らしのコラム | Zivo Devices",
-      "ko": "일상 속 기기 선택과 활용 노트 | Zivo Devices"
+      "en": "Field notes on choosing and using tech · Demo Store | ZivoCommerce",
+      "zh": "数码生活笔记与设备搭配 · 演示商城 | ZivoCommerce",
+      "ja": "機器選びと暮らしのコラム · デモストア | ZivoCommerce",
+      "ko": "일상 속 기기 선택과 활용 노트 · 데모 스토어 | ZivoCommerce"
     },
     "seoDescription": {
-      "en": "Five short reads on fitting a desk into a small room, choosing a travel camera, wearing tech and making time for games at home.",
-      "zh": "五篇短文聊聊小书桌怎么摆、散步带什么相机、穿戴设备如何分工，以及下班后的客厅和家居角落。",
-      "ja": "小さな机の配置や散歩に持っていくカメラ、身につける機器、家での遊び方を5本のコラムで紹介します。",
-      "ko": "작은 책상 배치와 산책용 카메라 선택, 웨어러블 활용법과 퇴근 후 거실에서 보내는 시간을 다섯 편에 담았습니다."
+      "en": "ZivoCommerce demo store. Five short reads on fitting a desk into a small room, choosing a travel camera, wearing tech and making time for games at home.",
+      "zh": "ZivoCommerce 演示商城。五篇短文聊聊小书桌怎么摆、散步带什么相机、穿戴设备如何分工，以及下班后的客厅和家居角落。",
+      "ja": "ZivoCommerce デモストア。小さな机の配置や散歩に持っていくカメラ、身につける機器、家での遊び方を5本のコラムで紹介します。",
+      "ko": "ZivoCommerce 데모 스토어. 작은 책상 배치와 산책용 카메라 선택, 웨어러블 활용법과 퇴근 후 거실에서 보내는 시간을 다섯 편에 담았습니다."
     }
   }
 ]

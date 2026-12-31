@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Rail Keyboard Low-Profile Keyboard with a Slim Rail Frame",
-    "zh": "轨道键盘 低行程键盘 细长轨道边框设计",
-    "ja": "レールキーボード 細いレールフレームのロープロファイルキーボード",
-    "ko": "레일 키보드 슬림 레일 프레임의 로우프로파일 키보드"
+    "en": "Rail Low-Profile Keyboard",
+    "zh": "Rail 轨道薄型键盘",
+    "ja": "レール 薄型キーボード",
+    "ko": "레일 슬림 키보드"
   },
   "slug": "pixen-rail-keyboard",
   "description": {
-    "en": "Rail Keyboard is a low mechanical keyboard with a metal rail along the back and a round control knob. It is the quieter, longer sibling of Module Keyboard.",
-    "zh": "轨道键盘是低矮机械键盘，后方有金属轨道和圆形旋钮。它是模块键盘更安静、更修长的同伴。",
-    "ja": "レールキーボードは背面に金属レールと丸いノブがある低い機械式です。モジュールキーボードの静かで長い兄弟です。",
-    "ko": "레일 키보드는 뒤쪽에 메탈 레일과 둥근 노브가 있는 낮은 기계식 키보드입니다. 모듈 키보드의 더 조용하고 긴 짝입니다."
+    "en": "A slim metal rail runs behind the low keys, with a round dial at one end.",
+    "zh": "低矮键帽沿金属横梁排开，边角的圆形旋钮在指尖就能辨认。",
+    "ja": "低いキーの奥に金属のレールが走り、端には丸いダイヤルがあります。",
+    "ko": "낮은 키 뒤로 금속 레일이 이어지고 한쪽 끝에는 둥근 다이얼이 있습니다."
   },
   "hasVariants": false,
   "variants": [
@@ -28,10 +28,10 @@
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Rail Keyboard Low-Profile Keyboard with a Slim Rail Frame</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Low board with a rear rail and knob</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-rail-keyboard-01.jpg\" alt=\"Rail Keyboard Low-Profile Keyboard with a Slim Rail Frame · 1\"></figure><figure><img src=\"pixen-rail-keyboard-02.jpg\" alt=\"Rail Keyboard Low-Profile Keyboard with a Slim Rail Frame · 2\"></figure><figure><img src=\"pixen-rail-keyboard-03.jpg\" alt=\"Rail Keyboard Low-Profile Keyboard with a Slim Rail Frame · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The rail gives the board a hard edge and a place for the knob. The typing angle stays low for long sessions.</p></section><section><h3>Everyday use</h3><p>Keep it on the computing shelf with Carry Display when the laptop needs a full-size desk.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark metal rail, gray keys</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C and Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Keyboard, cable, spare keycap</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">轨道键盘 低行程键盘 细长轨道边框设计</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">低矮键盘，后轨与旋钮</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-rail-keyboard-01.jpg\" alt=\"轨道键盘 低行程键盘 细长轨道边框设计 · 1\"></figure><figure><img src=\"pixen-rail-keyboard-02.jpg\" alt=\"轨道键盘 低行程键盘 细长轨道边框设计 · 2\"></figure><figure><img src=\"pixen-rail-keyboard-03.jpg\" alt=\"轨道键盘 低行程键盘 细长轨道边框设计 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>轨道让键盘有硬朗边缘，也给旋钮一个位置。打字角度低，适合长时间使用。</p></section><section><h3>使用场景</h3><p>笔记本需要完整桌面时，可与随行显示器一起放在电脑架上。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色金属轨道，灰色键帽</td></tr><tr><th scope=\"row\">连接</th><td>USB-C 与蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>键盘、线缆、备用键帽</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">レールキーボード 細いレールフレームのロープロファイルキーボード</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">低いボード、背面レールとノブ</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-rail-keyboard-01.jpg\" alt=\"レールキーボード 細いレールフレームのロープロファイルキーボード · 1\"></figure><figure><img src=\"pixen-rail-keyboard-02.jpg\" alt=\"レールキーボード 細いレールフレームのロープロファイルキーボード · 2\"></figure><figure><img src=\"pixen-rail-keyboard-03.jpg\" alt=\"レールキーボード 細いレールフレームのロープロファイルキーボード · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>レールが硬い縁とノブの場所を作ります。打鍵角は低く、長い作業向けです。</p></section><section><h3>使用シーン</h3><p>ノートに本格的な机が必要なときはキャリーディスプレイとコンピューティング棚に置きます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い金属レール、グレーキー</td></tr><tr><th scope=\"row\">接続</th><td>USB-C と Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>キーボード、ケーブル、予備キーキャップ</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">레일 키보드 슬림 레일 프레임의 로우프로파일 키보드</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">낮은 보드, 후면 레일과 노브</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-rail-keyboard-01.jpg\" alt=\"레일 키보드 슬림 레일 프레임의 로우프로파일 키보드 · 1\"></figure><figure><img src=\"pixen-rail-keyboard-02.jpg\" alt=\"레일 키보드 슬림 레일 프레임의 로우프로파일 키보드 · 2\"></figure><figure><img src=\"pixen-rail-keyboard-03.jpg\" alt=\"레일 키보드 슬림 레일 프레임의 로우프로파일 키보드 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>레일이 단단한 가장자리와 노브 자리를 만듭니다. 타건 각도가 낮아 긴 작업에 맞습니다.</p></section><section><h3>사용 장면</h3><p>노트북에 제대로 된 책상이 필요하면 캐리 디스플레이와 함께 컴퓨팅 선반에 둡니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 메탈 레일, 그레이 키</td></tr><tr><th scope=\"row\">연결</th><td>USB-C와 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>키보드, 케이블, 여분 키캡</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Rail Low-Profile Keyboard</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Low board with a rear rail and knob</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-rail-keyboard-01.jpg\" alt=\"Rail Low-Profile Keyboard · 1\"></figure><figure><img src=\"pixen-rail-keyboard-02.jpg\" alt=\"Rail Low-Profile Keyboard · 2\"></figure><figure><img src=\"pixen-rail-keyboard-03.jpg\" alt=\"Rail Low-Profile Keyboard · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>A slim metal rail runs behind the low keys, with a round dial at one end.</p></section><section><h3>Everyday use</h3><p>Slide it under a raised monitor shelf when you switch from typing to paper notes.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark metal rail, gray keys</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C and Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Keyboard, cable, spare keycap</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/xyron-carry-display\">Carry Portable Display</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Rail 轨道薄型键盘</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">低矮键盘，后轨与旋钮</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-rail-keyboard-01.jpg\" alt=\"Rail 轨道薄型键盘 · 1\"></figure><figure><img src=\"pixen-rail-keyboard-02.jpg\" alt=\"Rail 轨道薄型键盘 · 2\"></figure><figure><img src=\"pixen-rail-keyboard-03.jpg\" alt=\"Rail 轨道薄型键盘 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>低矮键帽沿金属横梁排开，边角的圆形旋钮在指尖就能辨认。</p></section><section><h3>使用场景</h3><p>从打字切换到纸笔记录时，可以把薄键盘推到显示器增高架下方，腾出桌面。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色金属轨道，灰色键帽</td></tr><tr><th scope=\"row\">连接</th><td>USB-C 与蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>键盘、线缆、备用键帽</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/xyron-carry-display\">Carry 随行便携显示器</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">レール 薄型キーボード</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">低いボード、背面レールとノブ</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-rail-keyboard-01.jpg\" alt=\"レール 薄型キーボード · 1\"></figure><figure><img src=\"pixen-rail-keyboard-02.jpg\" alt=\"レール 薄型キーボード · 2\"></figure><figure><img src=\"pixen-rail-keyboard-03.jpg\" alt=\"レール 薄型キーボード · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>低いキーの奥に金属のレールが走り、端には丸いダイヤルがあります。</p></section><section><h3>使用シーン</h3><p>手書きの時間にはモニター台の下に滑り込ませて、机を広く使えます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い金属レール、グレーキー</td></tr><tr><th scope=\"row\">接続</th><td>USB-C と Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>キーボード、ケーブル、予備キーキャップ</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/xyron-carry-display\">キャリー モバイルモニター</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">레일 슬림 키보드</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">낮은 보드, 후면 레일과 노브</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-rail-keyboard-01.jpg\" alt=\"레일 슬림 키보드 · 1\"></figure><figure><img src=\"pixen-rail-keyboard-02.jpg\" alt=\"레일 슬림 키보드 · 2\"></figure><figure><img src=\"pixen-rail-keyboard-03.jpg\" alt=\"레일 슬림 키보드 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>낮은 키 뒤로 금속 레일이 이어지고 한쪽 끝에는 둥근 다이얼이 있습니다.</p></section><section><h3>사용 장면</h3><p>손으로 메모할 때는 모니터 받침대 아래로 밀어 책상을 넓게 쓰세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 메탈 레일, 그레이 키</td></tr><tr><th scope=\"row\">연결</th><td>USB-C와 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>키보드, 케이블, 여분 키캡</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/xyron-carry-display\">캐리 휴대용 모니터</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "pixen",
   "categorySlug": "computing",
@@ -44,7 +44,7 @@
   "specifications": {
     "en": {
       "Brand": "Pixen",
-      "Product": "Rail Keyboard Low-Profile Keyboard with a Slim Rail Frame",
+      "Product": "Rail Low-Profile Keyboard",
       "Finish": "Dark metal rail, gray keys",
       "Key feature": "Low board with a rear rail and knob",
       "Connectivity": "USB-C and Bluetooth",
@@ -52,7 +52,7 @@
     },
     "zh": {
       "品牌": "Pixen",
-      "品名": "轨道键盘 低行程键盘 细长轨道边框设计",
+      "品名": "Rail 轨道薄型键盘",
       "外观": "深色金属轨道，灰色键帽",
       "主要特点": "低矮键盘，后轨与旋钮",
       "连接": "USB-C 与蓝牙",
@@ -60,7 +60,7 @@
     },
     "ja": {
       "ブランド": "Pixen",
-      "品名": "レールキーボード 細いレールフレームのロープロファイルキーボード",
+      "品名": "レール 薄型キーボード",
       "仕上げ": "暗い金属レール、グレーキー",
       "主な特徴": "低いボード、背面レールとノブ",
       "接続": "USB-C と Bluetooth",
@@ -68,7 +68,7 @@
     },
     "ko": {
       "브랜드": "Pixen",
-      "품명": "레일 키보드 슬림 레일 프레임의 로우프로파일 키보드",
+      "품명": "레일 슬림 키보드",
       "마감": "짙은 메탈 레일, 그레이 키",
       "주요 특징": "낮은 보드, 후면 레일과 노브",
       "연결": "USB-C와 블루투스",
@@ -83,15 +83,15 @@
     "height": "28"
   },
   "seoTitle": {
-    "en": "Pixen Rail · Low-profile keyboard with dial | Zivo Devices",
-    "zh": "Pixen 轨道键盘 · 带旋钮的低行程机械键盘 | Zivo Devices",
-    "ja": "Pixen レールキーボード ダイヤル付き薄型モデル | Zivo Devices",
-    "ko": "Pixen 레일 키보드 다이얼이 달린 로우프로파일 키보드 | Zivo Devices"
+    "en": "Pixen Rail Low-Profile Keyboard · Demo Store | ZivoCommerce",
+    "zh": "Pixen Rail 轨道薄型键盘 · 演示商城 | ZivoCommerce",
+    "ja": "Pixen レール 薄型キーボード · デモストア | ZivoCommerce",
+    "ko": "Pixen 레일 슬림 키보드 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "A round dial sits along the rear metal rail. See how the shallow keys and elongated frame change the typing layout compared with Module.",
-    "zh": "沿着后侧金属轨道看过去，圆形旋钮就在指尖附近。与模块键盘相比，这款的键帽更低，横向布局也更舒展。",
-    "ja": "背面の金属レールに丸いダイヤルを配置。モジュールとの違いを、キーの高さや横に広いレイアウトから確認できます。",
-    "ko": "후면 금속 레일을 따라 둥근 다이얼을 배치했습니다. 모듈 키보드와 키 높이와 가로 폭을 비교해 보세요."
+    "en": "Pixen Rail Low-Profile Keyboard in the ZivoCommerce demo store. Low board with a rear rail and knob. Browse photos, specifications and box contents.",
+    "zh": "在 ZivoCommerce 演示商城查看 Pixen Rail 轨道薄型键盘。低矮键盘，后轨与旋钮，可浏览多角度图片、规格和包装清单。",
+    "ja": "ZivoCommerce デモストアでPixenのレール 薄型キーボードを紹介。低いボード、背面レールとノブ。商品写真、仕様、付属品を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Pixen 레일 슬림 키보드 상품을 살펴보세요. 낮은 보드, 후면 레일과 노브. 사진과 사양, 구성품을 확인하세요."
   }
 }

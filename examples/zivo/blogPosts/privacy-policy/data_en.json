@@ -2,7 +2,7 @@
   "title": "Privacy Policy",
   "slug": "privacy-policy",
   "language": "en",
-  "content": "<p><em>Last updated: December 2026</em></p><h1>Privacy Policy</h1><p>This sample policy shows how a Zivo Devices demo store can describe data handling. The catalog is for display. If a demo checkout is enabled, only the details needed to show an order flow are used.</p><h2>What a demo order may collect</h2><ul><li>Name, email, and a shipping address for a sample order</li><li>Device and browser details needed to keep the store working</li><li>Messages sent from the contact page</li></ul><h2>How it is used</h2><p>Sample data is used to display account, cart, and order pages. It is not sold. Write to <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a> with privacy questions about this demo.</p><figure><img src=\"zivo-block-audio.jpg\" alt=\"Privacy Policy\"></figure>",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>Privacy Policy</h1><p class=\"zivo-note\">Zivo Devices is a fictional store built with ZivoCommerce. Products and orders are for demonstration only. Nothing will be shipped.</p><p>This sample policy shows how a Zivo Devices demo store can describe data handling. The catalog is for display. If a demo checkout is enabled, only the details needed to show an order flow are used.</p><h2>What a demo order may collect</h2><ul><li>Name, email, and a shipping address for a sample order</li><li>Device and browser details needed to keep the store working</li><li>Messages sent from the contact page</li></ul><h2>How it is used</h2><p>Sample data is used to display account, cart, and order pages. It is not sold. Write to <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a> with privacy questions about this demo.</p><figure><img src=\"zivo-block-audio.jpg\" alt=\"Privacy Policy\"></figure>",
   "excerpt": "Sample privacy notes for the Zivo Devices demo store.",
   "categorySlug": "official",
   "coverImage": "zivo-block-audio.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "Privacy policy for demo orders and messages | Zivo Devices",
-  "seoDescription": "See what contact, delivery and browser details a demo order may involve and how the store describes their use in accounts and carts."
+  "seoTitle": "Privacy policy for demo orders and messages · Demo Store | ZivoCommerce",
+  "seoDescription": "ZivoCommerce demo store. See what contact, delivery and browser details a demo order may involve and how the store describes their use in accounts and carts."
 }

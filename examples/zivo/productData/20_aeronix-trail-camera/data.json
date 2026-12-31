@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Trail Camera Rugged Action Camera for Outdoor Clips and Travel",
-    "zh": "运动相机 坚固运动相机 适合户外短片与出行记录",
-    "ja": "トレイルカメラ 屋外クリップと旅の記録向け頑丈アクションカメラ",
-    "ko": "트레일 카메라 야외 영상과 여행 기록용 튼튼한 액션 카메라"
+    "en": "Trail Action Camera",
+    "zh": "Trail 户外运动相机",
+    "ja": "トレイル アクションカメラ",
+    "ko": "트레일 액션 카메라"
   },
   "slug": "aeronix-trail-camera",
   "description": {
-    "en": "Trail Camera is a compact action camera in a dark square body. It is the Aeronix camera for outdoor clips, a bike ride, or a day on the water.",
-    "zh": "运动相机是深色方形机身的紧凑运动相机。适合户外短片、骑行或水边的一天。",
-    "ja": "トレイルカメラは暗い四角いボディのコンパクトアクションカメラです。屋外クリップ、自転車、水辺の一日向けです。",
-    "ko": "트레일 카메라는 어두운 사각 바디의 컴팩트 액션 카메라입니다. 야외 클립, 자전거, 물가의 하루를 위한 카메라입니다."
+    "en": "A prominent round lens and a rear screen share a compact rectangular body.",
+    "zh": "方正的小机身正面是圆形镜头，翻到背面就能查看取景画面。",
+    "ja": "四角い本体に丸いレンズを配し、背面の画面で構図を確かめられます。",
+    "ko": "작은 사각 본체 앞에는 둥근 렌즈, 뒤에는 구도를 확인할 화면이 있습니다."
   },
   "hasVariants": false,
   "variants": [
@@ -30,10 +30,10 @@
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Trail Camera Rugged Action Camera for Outdoor Clips and Travel</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Pocket outdoor camera</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-trail-camera-01.jpg\" alt=\"Trail Camera Rugged Action Camera for Outdoor Clips and Travel · 1\"></figure><figure><img src=\"aeronix-trail-camera-02.jpg\" alt=\"Trail Camera Rugged Action Camera for Outdoor Clips and Travel · 2\"></figure><figure><img src=\"aeronix-trail-camera-03.jpg\" alt=\"Trail Camera Rugged Action Camera for Outdoor Clips and Travel · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The body is smaller than Field Camera and reads as gear, not a stills camera. The lens sits in a protected square face.</p></section><section><h3>Everyday use</h3><p>Pack it with Field Speaker and Fold Drone for an Aeronix outdoor set.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark action-camera body</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi and USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Camera, mount, cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">运动相机 坚固运动相机 适合户外短片与出行记录</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">口袋户外相机</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-trail-camera-01.jpg\" alt=\"运动相机 坚固运动相机 适合户外短片与出行记录 · 1\"></figure><figure><img src=\"aeronix-trail-camera-02.jpg\" alt=\"运动相机 坚固运动相机 适合户外短片与出行记录 · 2\"></figure><figure><img src=\"aeronix-trail-camera-03.jpg\" alt=\"运动相机 坚固运动相机 适合户外短片与出行记录 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>机身比随行相机更小，看起来像装备，不是静态相机。镜头在受保护的方形正面。</p></section><section><h3>使用场景</h3><p>可与随行音箱、折叠无人机组成 Aeronix 户外套装。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色运动相机机身</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi 与 USB-C</td></tr><tr><th scope=\"row\">包装</th><td>相机、支架、线缆</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">トレイルカメラ 屋外クリップと旅の記録向け頑丈アクションカメラ</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ポケット屋外カメラ</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-trail-camera-01.jpg\" alt=\"トレイルカメラ 屋外クリップと旅の記録向け頑丈アクションカメラ · 1\"></figure><figure><img src=\"aeronix-trail-camera-02.jpg\" alt=\"トレイルカメラ 屋外クリップと旅の記録向け頑丈アクションカメラ · 2\"></figure><figure><img src=\"aeronix-trail-camera-03.jpg\" alt=\"トレイルカメラ 屋外クリップと旅の記録向け頑丈アクションカメラ · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>フィールドカメラより小さく、静止画カメラではなく機材に見えます。レンズは守られた四角い面にあります。</p></section><section><h3>使用シーン</h3><p>フィールドスピーカーとフォールドドローンで Aeronix の屋外セットになります。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いアクションカメラボディ</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi と USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>カメラ、マウント、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">트레일 카메라 야외 영상과 여행 기록용 튼튼한 액션 카메라</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">포켓 야외 카메라</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-trail-camera-01.jpg\" alt=\"트레일 카메라 야외 영상과 여행 기록용 튼튼한 액션 카메라 · 1\"></figure><figure><img src=\"aeronix-trail-camera-02.jpg\" alt=\"트레일 카메라 야외 영상과 여행 기록용 튼튼한 액션 카메라 · 2\"></figure><figure><img src=\"aeronix-trail-camera-03.jpg\" alt=\"트레일 카메라 야외 영상과 여행 기록용 튼튼한 액션 카메라 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>필드 카메라보다 작고 스틸 카메라가 아니라 장비처럼 보입니다. 렌즈는 보호된 사각 면에 있습니다.</p></section><section><h3>사용 장면</h3><p>필드 스피커, 폴드 드론과 함께 Aeronix 야외 세트를 만들 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 액션 카메라 바디</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi와 USB-C</td></tr><tr><th scope=\"row\">구성</th><td>카메라, 마운트, 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Trail Action Camera</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Pocket outdoor camera</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-trail-camera-01.jpg\" alt=\"Trail Action Camera · 1\"></figure><figure><img src=\"aeronix-trail-camera-02.jpg\" alt=\"Trail Action Camera · 2\"></figure><figure><img src=\"aeronix-trail-camera-03.jpg\" alt=\"Trail Action Camera · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>A prominent round lens and a rear screen share a compact rectangular body.</p></section><section><h3>Everyday use</h3><p>Use the included mount to frame the trail, then check a short test clip before setting off.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark action-camera body</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi and USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Camera, mount, cable</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/aeronix-visor-camera\">Visor Head Camera</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Trail 户外运动相机</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">口袋户外相机</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-trail-camera-01.jpg\" alt=\"Trail 户外运动相机 · 1\"></figure><figure><img src=\"aeronix-trail-camera-02.jpg\" alt=\"Trail 户外运动相机 · 2\"></figure><figure><img src=\"aeronix-trail-camera-03.jpg\" alt=\"Trail 户外运动相机 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>方正的小机身正面是圆形镜头，翻到背面就能查看取景画面。</p></section><section><h3>使用场景</h3><p>出发前用随附的安装座固定相机，先录几秒，看看画面里是否留够了前方的路。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色运动相机机身</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi 与 USB-C</td></tr><tr><th scope=\"row\">包装</th><td>相机、支架、线缆</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/aeronix-visor-camera\">Visor 头戴式相机</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">トレイル アクションカメラ</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ポケット屋外カメラ</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-trail-camera-01.jpg\" alt=\"トレイル アクションカメラ · 1\"></figure><figure><img src=\"aeronix-trail-camera-02.jpg\" alt=\"トレイル アクションカメラ · 2\"></figure><figure><img src=\"aeronix-trail-camera-03.jpg\" alt=\"トレイル アクションカメラ · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>四角い本体に丸いレンズを配し、背面の画面で構図を確かめられます。</p></section><section><h3>使用シーン</h3><p>付属のマウントに固定したら、出発前に短く試し撮りして道の入り方を確認しましょう。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いアクションカメラボディ</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi と USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>カメラ、マウント、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/aeronix-visor-camera\">バイザー ヘッドマウントカメラ</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">트레일 액션 카메라</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">포켓 야외 카메라</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-trail-camera-01.jpg\" alt=\"트레일 액션 카메라 · 1\"></figure><figure><img src=\"aeronix-trail-camera-02.jpg\" alt=\"트레일 액션 카메라 · 2\"></figure><figure><img src=\"aeronix-trail-camera-03.jpg\" alt=\"트레일 액션 카메라 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>작은 사각 본체 앞에는 둥근 렌즈, 뒤에는 구도를 확인할 화면이 있습니다.</p></section><section><h3>사용 장면</h3><p>동봉된 마운트에 고정한 뒤 출발 전에 짧게 촬영해 길이 얼마나 담기는지 확인하세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 액션 카메라 바디</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi와 USB-C</td></tr><tr><th scope=\"row\">구성</th><td>카메라, 마운트, 케이블</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/aeronix-visor-camera\">바이저 헤드 카메라</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "aeronix",
   "categorySlug": "imaging",
@@ -47,7 +47,7 @@
   "specifications": {
     "en": {
       "Brand": "Aeronix",
-      "Product": "Trail Camera Rugged Action Camera for Outdoor Clips and Travel",
+      "Product": "Trail Action Camera",
       "Finish": "Dark action-camera body",
       "Key feature": "Pocket outdoor camera",
       "Connectivity": "Wi-Fi and USB-C",
@@ -55,7 +55,7 @@
     },
     "zh": {
       "品牌": "Aeronix",
-      "品名": "运动相机 坚固运动相机 适合户外短片与出行记录",
+      "品名": "Trail 户外运动相机",
       "外观": "深色运动相机机身",
       "主要特点": "口袋户外相机",
       "连接": "Wi-Fi 与 USB-C",
@@ -63,7 +63,7 @@
     },
     "ja": {
       "ブランド": "Aeronix",
-      "品名": "トレイルカメラ 屋外クリップと旅の記録向け頑丈アクションカメラ",
+      "品名": "トレイル アクションカメラ",
       "仕上げ": "暗いアクションカメラボディ",
       "主な特徴": "ポケット屋外カメラ",
       "接続": "Wi-Fi と USB-C",
@@ -71,7 +71,7 @@
     },
     "ko": {
       "브랜드": "Aeronix",
-      "품명": "트레일 카메라 야외 영상과 여행 기록용 튼튼한 액션 카메라",
+      "품명": "트레일 액션 카메라",
       "마감": "짙은 액션 카메라 바디",
       "주요 특징": "포켓 야외 카메라",
       "연결": "Wi-Fi와 USB-C",
@@ -86,15 +86,15 @@
     "height": "42"
   },
   "seoTitle": {
-    "en": "Aeronix Trail · Outdoor action camera | Zivo Devices",
-    "zh": "Aeronix 运动相机 · 骑行与户外短片 | Zivo Devices",
-    "ja": "Aeronix トレイルカメラ 屋外用アクションカメラ | Zivo Devices",
-    "ko": "Aeronix 트레일 카메라 야외용 액션캠 | Zivo Devices"
+    "en": "Aeronix Trail Action Camera · Demo Store | ZivoCommerce",
+    "zh": "Aeronix Trail 户外运动相机 · 演示商城 | ZivoCommerce",
+    "ja": "Aeronix トレイル アクションカメラ · デモストア | ZivoCommerce",
+    "ko": "Aeronix 트레일 액션 카메라 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Capture a bend in the bike trail or a short clip by the lake. The compact square body packs neatly alongside the rest of your riding gear.",
-    "zh": "记录骑行道上的一个弯，或在湖边拍一段短片。方形小机身方便连同骑行装备一起收进包里。",
-    "ja": "自転車で走るカーブや湖畔の風景を短い動画に。四角い小型ボディはサイクリング用品と一緒に持ち運べます。",
-    "ko": "자전거 도로의 굽은 길이나 호숫가 풍경을 짧은 영상으로 담으세요. 작은 사각 본체라 라이딩 장비와 함께 챙기기 좋습니다."
+    "en": "Aeronix Trail Action Camera in the ZivoCommerce demo store. Pocket outdoor camera. Browse photos, specifications and box contents.",
+    "zh": "在 ZivoCommerce 演示商城查看 Aeronix Trail 户外运动相机。口袋户外相机，可浏览多角度图片、规格和包装清单。",
+    "ja": "ZivoCommerce デモストアでAeronixのトレイル アクションカメラを紹介。ポケット屋外カメラ。商品写真、仕様、付属品を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Aeronix 트레일 액션 카메라 상품을 살펴보세요. 포켓 야외 카메라. 사진과 사양, 구성품을 확인하세요."
   }
 }

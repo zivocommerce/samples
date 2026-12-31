@@ -2,7 +2,7 @@
   "title": "质量保证",
   "slug": "quality-guarantee",
   "language": "zh",
-  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>质量保证</h1><p>本演示的每件商品都使用该页的产品照片和样品规格。保证文案是为了让店面能展示质量页，不是真实硬件的有效保修。</p><h2>样品页承诺什么</h2><ul><li>图库与商品名一致，例如光环耳机或氛围灯</li><li>如有外观选项，留在同一商品页</li><li>如果演示运输受损，退货路径从联系我们开始</li></ul><figure><img src=\"zivo-block-imaging.jpg\" alt=\"质量保证\"></figure>",
+  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>质量保证</h1><p class=\"zivo-note\">Zivo Devices 是基于 ZivoCommerce 搭建的虚构数码商城。商品和订单仅供演示，不实际销售或发货。</p><p>本演示的每件商品都使用该页的产品照片和样品规格。保证文案是为了让店面能展示质量页，不是真实硬件的有效保修。</p><h2>样品页承诺什么</h2><ul><li>图库与商品名一致，例如光环耳机或氛围灯</li><li>如有外观选项，留在同一商品页</li><li>如果演示运输受损，退货路径从联系我们开始</li></ul><figure><img src=\"zivo-block-imaging.jpg\" alt=\"质量保证\"></figure>",
   "excerpt": "演示设备目录的样品质量说明。",
   "categorySlug": "official",
   "coverImage": "zivo-block-imaging.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "商品图片、外观选项与质量保证范围 | Zivo Devices",
-  "seoDescription": "说明图库如何对应商品名称和不同外观，以及模拟运输损坏时从哪里发起咨询。演示说明不提供真实硬件保修。"
+  "seoTitle": "商品图片、外观选项与质量保证范围 · 演示商城 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 演示商城。说明图库如何对应商品名称和不同外观，以及模拟运输损坏时从哪里发起咨询。演示说明不提供真实硬件保修。"
 }

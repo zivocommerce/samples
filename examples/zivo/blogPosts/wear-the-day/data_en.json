@@ -2,8 +2,8 @@
   "title": "Wear the Day",
   "slug": "wear-the-day",
   "language": "en",
-  "content": "<p>Zivo Devices is a demo catalog. This note walks through the Vecaro personal set.</p><p><a href=\"/product/vecaro-slate-phone\">Slate Phone</a> is the hub. <a href=\"/product/vecaro-arc-watch\">Arc Watch</a> keeps the day on the wrist, and <a href=\"/product/vecaro-loop-ring\">Loop Ring</a> stays on the hand when the wrist should stay free.</p><h2>Audio for the same day</h2><p><a href=\"/product/vecaro-pebble-buds\">Pebble Buds</a> cover a commute. <a href=\"/product/vecaro-halo-headphones\">Halo Headphones</a> take over when the desk session is longer.</p><figure><img src=\"zivo-journal-wear.jpg\" alt=\"Wear the Day\"></figure>",
-  "excerpt": "Arc Watch, Loop Ring, and Slate Phone as a quiet personal set from morning to night.",
+  "content": "<p>The lift arrives while your phone is still somewhere in your bag. A glance at your wrist beats searching every pocket.</p><figure><img src=\"zivo-journal-wear.jpg\" alt=\"Wear the Day\"></figure><h2>What belongs on your wrist?</h2><p>Look back through yesterday’s notifications on the <a href=\"/product/vecaro-slate-phone\">Slate Phone</a>. Which ones needed an immediate glance? Try fastening a shirt cuff over the <a href=\"/product/vecaro-arc-watch\">Arc Watch</a>. For a long stretch of typing, you might prefer to leave your wrist free and wear just the <a href=\"/product/vecaro-loop-ring\">Loop Ring</a>.</p><figure><img src=\"wear-the-day-detail.jpg\" alt=\"Arc Watch\"></figure><h2>From train to desk</h2><p>Slip the <a href=\"/product/vecaro-pebble-buds\">Pebble Buds</a> into their case as you step off the train. Keep the case in the same small pocket each day. At your desk, put on the <a href=\"/product/vecaro-halo-headphones\">Halo Headphones</a> and finish the album you started that morning.</p><p class=\"zivo-note\">Leave a shallow tray by the door for the watch, ring and earbud case. Tomorrow you can spot what is missing before you leave.</p>",
+  "excerpt": "The lift arrives while your phone is still somewhere in your bag. A glance at your wrist beats searching every pocket.",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-wear.jpg",
   "tags": [
@@ -12,6 +12,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-02T08:00:00.000Z",
-  "seoTitle": "A day with a smartwatch, ring and phone | Zivo Devices",
-  "seoDescription": "Follow Arc Watch, Loop Ring and Slate Phone from the first notification to bedtime and see which tasks move off the phone."
+  "seoTitle": "A day with a smartwatch, ring and phone · Demo Store | ZivoCommerce",
+  "seoDescription": "ZivoCommerce demo store. Follow Arc Watch, Loop Ring and Slate Phone from the first notification to bedtime and see which tasks move off the phone."
 }

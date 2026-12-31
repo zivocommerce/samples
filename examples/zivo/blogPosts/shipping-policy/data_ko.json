@@ -2,7 +2,7 @@
   "title": "배송 정책",
   "slug": "shipping-policy",
   "language": "ko",
-  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>배송 정책</h1><p>Zivo Devices 데모 스토어는 결제 확인을 위해 샘플 배송을 사용합니다. 샘플 일반 배송은 $12이며, 주문이 $200를 넘으면 일반 배송이 무료입니다. 샘플 특급 배송은 $28입니다.</p><h2>픽업</h2><p>샘플 카운터는 로스앤젤레스 100 Demo Street에 있습니다. 운영 시간은 월요일부터 토요일 10:00–18:00입니다. 이 주소는 가상입니다.</p><h2>배송 대상</h2><p>루프 링부터 폴드 드론까지 카탈로그의 실물 상품은 같은 샘플 템플릿을 사용합니다. 짧은 안내는 <a href=\"/post/orders-shipping\">주문 및 배송</a>을 보세요.</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"배송 정책\"></figure>",
+  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>배송 정책</h1><p class=\"zivo-note\">Zivo Devices는 ZivoCommerce로 만든 가상 쇼핑몰입니다. 상품과 주문은 체험용이며 실제 판매나 배송은 이루어지지 않습니다.</p><p>Zivo Devices 데모 스토어는 결제 확인을 위해 샘플 배송을 사용합니다. 샘플 일반 배송은 $12이며, 주문이 $200를 넘으면 일반 배송이 무료입니다. 샘플 특급 배송은 $28입니다.</p><h2>픽업</h2><p>샘플 카운터는 로스앤젤레스 100 Demo Street에 있습니다. 운영 시간은 월요일부터 토요일 10:00–18:00입니다. 이 주소는 가상입니다.</p><h2>배송 대상</h2><p>루프 링부터 폴드 드론까지 카탈로그의 실물 상품은 같은 샘플 템플릿을 사용합니다. 짧은 안내는 <a href=\"/post/orders-shipping\">주문 및 배송</a>을 보세요.</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"배송 정책\"></figure>",
   "excerpt": "데모 카탈로그의 샘플 배송비와 픽업 안내.",
   "categorySlug": "official",
   "coverImage": "zivo-block-desk.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "배송비와 무료 배송 기준, 방문 수령 시간 | Zivo Devices",
-  "seoDescription": "일반 배송 12달러와 특급 배송 28달러, 200달러 이상 일반 배송 무료 기준과 가상 수령처 운영 시간을 안내합니다."
+  "seoTitle": "배송비와 무료 배송 기준, 방문 수령 시간 · 데모 스토어 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 데모 스토어. 일반 배송 12달러와 특급 배송 28달러, 200달러 이상 일반 배송 무료 기준과 가상 수령처 운영 시간을 안내합니다."
 }

@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Carry Display Portable USB-C Monitor for Laptop Desk Setups",
-    "zh": "随行显示器 便携 USB-C 显示器 适合笔记本桌面扩展",
-    "ja": "キャリーディスプレイ ノートPCデスク向けポータブルUSB-Cモニター",
-    "ko": "캐리 디스플레이 노트북 책상용 휴대용 USB-C 모니터"
+    "en": "Carry Portable Display",
+    "zh": "Carry 随行便携显示器",
+    "ja": "キャリー モバイルモニター",
+    "ko": "캐리 휴대용 모니터"
   },
   "slug": "xyron-carry-display",
   "description": {
-    "en": "Carry Display is a portable monitor with a built-in stand and a thin dark bezel. It turns Folio Laptop into a two-screen desk without a permanent mount.",
-    "zh": "随行显示器是带支架的便携屏，深色窄边框。不用固定支架，就能让对开笔记本变成双屏桌面。",
-    "ja": "キャリーディスプレイはスタンド付きの携帯モニターで、細い暗いベゼルです。固定せずにフォリオノートを二画面の机にします。",
-    "ko": "캐리 디스플레이는 스탠드가 있는 휴대용 모니터로, 얇은 어두운 베젤입니다. 고정 없이 폴리오 노트북을 두 화면 책상으로 만듭니다."
+    "en": "A folding rear stand supports the thin screen and folds flat against the back.",
+    "zh": "背面的折叠支架撑起薄屏，收起时贴合背板。",
+    "ja": "薄い画面を支える背面スタンドは、畳むと本体に沿って収まります。",
+    "ko": "얇은 화면을 받치는 스탠드는 접으면 뒷면에 밀착됩니다."
   },
   "hasVariants": false,
   "variants": [
@@ -28,10 +28,10 @@
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Carry Display Portable USB-C Monitor for Laptop Desk Setups</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Portable second screen</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-carry-display-01.jpg\" alt=\"Carry Display Portable USB-C Monitor for Laptop Desk Setups · 1\"></figure><figure><img src=\"xyron-carry-display-02.jpg\" alt=\"Carry Display Portable USB-C Monitor for Laptop Desk Setups · 2\"></figure><figure><img src=\"xyron-carry-display-03.jpg\" alt=\"Carry Display Portable USB-C Monitor for Laptop Desk Setups · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The stand folds against the back so the panel can travel in a sleeve. Ports sit along the lower edge.</p></section><section><h3>Everyday use</h3><p>Set it beside the laptop, or use it alone with Slate Tablet as a sample second screen.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark bezel, folding stand</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Display, USB-C cable, sleeve note</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">随行显示器 便携 USB-C 显示器 适合笔记本桌面扩展</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">便携第二块屏</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-carry-display-01.jpg\" alt=\"随行显示器 便携 USB-C 显示器 适合笔记本桌面扩展 · 1\"></figure><figure><img src=\"xyron-carry-display-02.jpg\" alt=\"随行显示器 便携 USB-C 显示器 适合笔记本桌面扩展 · 2\"></figure><figure><img src=\"xyron-carry-display-03.jpg\" alt=\"随行显示器 便携 USB-C 显示器 适合笔记本桌面扩展 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>支架可贴在背面，屏幕能放进内胆包。接口在下沿。</p></section><section><h3>使用场景</h3><p>可放在笔记本旁边，或单独与岩板平板组成样品双屏。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色边框，折叠支架</td></tr><tr><th scope=\"row\">连接</th><td>USB-C</td></tr><tr><th scope=\"row\">包装</th><td>显示器、USB-C 线、收纳说明</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">キャリーディスプレイ ノートPCデスク向けポータブルUSB-Cモニター</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">携帯用の二画面目</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-carry-display-01.jpg\" alt=\"キャリーディスプレイ ノートPCデスク向けポータブルUSB-Cモニター · 1\"></figure><figure><img src=\"xyron-carry-display-02.jpg\" alt=\"キャリーディスプレイ ノートPCデスク向けポータブルUSB-Cモニター · 2\"></figure><figure><img src=\"xyron-carry-display-03.jpg\" alt=\"キャリーディスプレイ ノートPCデスク向けポータブルUSB-Cモニター · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>スタンドは背面に畳め、スリーブに入れて持ち運べます。端子は下縁です。</p></section><section><h3>使用シーン</h3><p>ノートの横に置くか、スレートタブレットと単独の見本二画面にできます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いベゼル、折りたたみスタンド</td></tr><tr><th scope=\"row\">接続</th><td>USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>ディスプレイ、USB-C ケーブル、収納案内</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">캐리 디스플레이 노트북 책상용 휴대용 USB-C 모니터</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">휴대용 두 번째 화면</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-carry-display-01.jpg\" alt=\"캐리 디스플레이 노트북 책상용 휴대용 USB-C 모니터 · 1\"></figure><figure><img src=\"xyron-carry-display-02.jpg\" alt=\"캐리 디스플레이 노트북 책상용 휴대용 USB-C 모니터 · 2\"></figure><figure><img src=\"xyron-carry-display-03.jpg\" alt=\"캐리 디스플레이 노트북 책상용 휴대용 USB-C 모니터 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>스탠드는 뒷면에 접혀 슬리브에 넣고 다닐 수 있습니다. 단자는 아래쪽에 있습니다.</p></section><section><h3>사용 장면</h3><p>노트북 옆에 두거나 슬레이트 태블릿과 함께 샘플 두 번째 화면으로 쓸 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 베젤, 접이식 스탠드</td></tr><tr><th scope=\"row\">연결</th><td>USB-C</td></tr><tr><th scope=\"row\">구성</th><td>디스플레이, USB-C 케이블, 보관 안내</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Carry Portable Display</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Portable second screen</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-carry-display-01.jpg\" alt=\"Carry Portable Display · 1\"></figure><figure><img src=\"xyron-carry-display-02.jpg\" alt=\"Carry Portable Display · 2\"></figure><figure><img src=\"xyron-carry-display-03.jpg\" alt=\"Carry Portable Display · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>A folding rear stand supports the thin screen and folds flat against the back.</p></section><section><h3>Everyday use</h3><p>Stand it beside your laptop for reference pages, then fold it away when the table is needed for dinner.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark bezel, folding stand</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Display, USB-C cable, sleeve note</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/xyron-folio-laptop\">Folio Laptop</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Carry 随行便携显示器</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">便携第二块屏</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-carry-display-01.jpg\" alt=\"Carry 随行便携显示器 · 1\"></figure><figure><img src=\"xyron-carry-display-02.jpg\" alt=\"Carry 随行便携显示器 · 2\"></figure><figure><img src=\"xyron-carry-display-03.jpg\" alt=\"Carry 随行便携显示器 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>背面的折叠支架撑起薄屏，收起时贴合背板。</p></section><section><h3>使用场景</h3><p>把参考资料放在笔记本旁的第二块屏幕上，主屏专心写作。到了晚饭时间，折起支架就能收桌。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色边框，折叠支架</td></tr><tr><th scope=\"row\">连接</th><td>USB-C</td></tr><tr><th scope=\"row\">包装</th><td>显示器、USB-C 线、收纳说明</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/xyron-folio-laptop\">Folio 轻薄笔记本电脑</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">キャリー モバイルモニター</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">携帯用の二画面目</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-carry-display-01.jpg\" alt=\"キャリー モバイルモニター · 1\"></figure><figure><img src=\"xyron-carry-display-02.jpg\" alt=\"キャリー モバイルモニター · 2\"></figure><figure><img src=\"xyron-carry-display-03.jpg\" alt=\"キャリー モバイルモニター · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>薄い画面を支える背面スタンドは、畳むと本体に沿って収まります。</p></section><section><h3>使用シーン</h3><p>ノートパソコンの横で資料を開き、食事の時間には畳んでテーブルを空けられます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いベゼル、折りたたみスタンド</td></tr><tr><th scope=\"row\">接続</th><td>USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>ディスプレイ、USB-C ケーブル、収納案内</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/xyron-folio-laptop\">フォリオ ノートパソコン</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">캐리 휴대용 모니터</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">휴대용 두 번째 화면</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-carry-display-01.jpg\" alt=\"캐리 휴대용 모니터 · 1\"></figure><figure><img src=\"xyron-carry-display-02.jpg\" alt=\"캐리 휴대용 모니터 · 2\"></figure><figure><img src=\"xyron-carry-display-03.jpg\" alt=\"캐리 휴대용 모니터 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>얇은 화면을 받치는 스탠드는 접으면 뒷면에 밀착됩니다.</p></section><section><h3>사용 장면</h3><p>노트북 옆에 참고 자료를 띄워 두고 식사 시간이 되면 접어서 테이블을 비우세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 베젤, 접이식 스탠드</td></tr><tr><th scope=\"row\">연결</th><td>USB-C</td></tr><tr><th scope=\"row\">구성</th><td>디스플레이, USB-C 케이블, 보관 안내</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/xyron-folio-laptop\">폴리오 노트북</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "xyron",
   "categorySlug": "computing",
@@ -45,7 +45,7 @@
   "specifications": {
     "en": {
       "Brand": "Xyron",
-      "Product": "Carry Display Portable USB-C Monitor for Laptop Desk Setups",
+      "Product": "Carry Portable Display",
       "Finish": "Dark bezel, folding stand",
       "Key feature": "Portable second screen",
       "Connectivity": "USB-C",
@@ -53,7 +53,7 @@
     },
     "zh": {
       "品牌": "Xyron",
-      "品名": "随行显示器 便携 USB-C 显示器 适合笔记本桌面扩展",
+      "品名": "Carry 随行便携显示器",
       "外观": "深色边框，折叠支架",
       "主要特点": "便携第二块屏",
       "连接": "USB-C",
@@ -61,7 +61,7 @@
     },
     "ja": {
       "ブランド": "Xyron",
-      "品名": "キャリーディスプレイ ノートPCデスク向けポータブルUSB-Cモニター",
+      "品名": "キャリー モバイルモニター",
       "仕上げ": "暗いベゼル、折りたたみスタンド",
       "主な特徴": "携帯用の二画面目",
       "接続": "USB-C",
@@ -69,7 +69,7 @@
     },
     "ko": {
       "브랜드": "Xyron",
-      "품명": "캐리 디스플레이 노트북 책상용 휴대용 USB-C 모니터",
+      "품명": "캐리 휴대용 모니터",
       "마감": "짙은 베젤, 접이식 스탠드",
       "주요 특징": "휴대용 두 번째 화면",
       "연결": "USB-C",
@@ -84,15 +84,15 @@
     "height": "12"
   },
   "seoTitle": {
-    "en": "Xyron Carry · Portable USB-C monitor with stand | Zivo Devices",
-    "zh": "Xyron 随行显示器 · 自带支架的 USB-C 便携屏 | Zivo Devices",
-    "ja": "Xyron キャリーディスプレイ スタンド付きUSB-Cモニター | Zivo Devices",
-    "ko": "Xyron 캐리 디스플레이 스탠드형 USB-C 모니터 | Zivo Devices"
+    "en": "Xyron Carry Portable Display · Demo Store | ZivoCommerce",
+    "zh": "Xyron Carry 随行便携显示器 · 演示商城 | ZivoCommerce",
+    "ja": "Xyron キャリー モバイルモニター · デモストア | ZivoCommerce",
+    "ko": "Xyron 캐리 휴대용 모니터 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Open the built-in stand for a second screen beside your laptop. Narrow bezels help keep two documents close together on a shared desk.",
-    "zh": "展开支架就能在笔记本旁多放一块屏幕。窄边框方便并排对照两份文档，用完收起，无需在共用书桌上安装支臂。",
-    "ja": "スタンドを開けばノートPCの横にもう一画面。細いベゼルで資料を並べやすく、固定アームが不要です。",
-    "ko": "스탠드를 펼쳐 노트북 옆에 화면을 하나 더 두세요. 얇은 테두리 덕분에 두 문서를 나란히 보기 편합니다."
+    "en": "Xyron Carry Portable Display in the ZivoCommerce demo store. Portable second screen. Browse photos, specifications and box contents.",
+    "zh": "在 ZivoCommerce 演示商城查看 Xyron Carry 随行便携显示器。便携第二块屏，可浏览多角度图片、规格和包装清单。",
+    "ja": "ZivoCommerce デモストアでXyronのキャリー モバイルモニターを紹介。携帯用の二画面目。商品写真、仕様、付属品を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Xyron 캐리 휴대용 모니터 상품을 살펴보세요. 휴대용 두 번째 화면. 사진과 사양, 구성품을 확인하세요."
   }
 }

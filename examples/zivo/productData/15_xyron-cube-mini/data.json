@@ -1,18 +1,18 @@
 {
   "name": {
-    "en": "Cube Mini Compact Desktop Mini PC for a Small Workspace",
-    "zh": "立方迷你主机 紧凑桌面迷你主机 适合小工作位",
-    "ja": "キューブミニ 小さな作業スペース向けコンパクトデスクトップミニPC",
-    "ko": "큐브 미니 작은 작업 공간용 컴팩트 데스크톱 미니 PC"
+    "en": "Cube Mini PC",
+    "zh": "Cube 立方迷你主机",
+    "ja": "キューブ ミニPC",
+    "ko": "큐브 미니 PC"
   },
   "slug": "xyron-cube-mini",
   "description": {
-    "en": "Cube Mini is a compact desktop with a dark aluminum body and a small status light. It is the Xyron computer for a desk that does not need a laptop lid.",
-    "zh": "立方迷你主机是紧凑台式机，深色铝制机身，带小状态灯。适合不需要笔记本开合的桌面。",
-    "ja": "キューブミニは暗いアルミ筐体と小さなステータス灯の小型デスクトップです。ノートの蓋が不要な机向けの Xyron 機です。",
-    "ko": "큐브 미니는 짙은 알루미늄 바디와 작은 상태등의 소형 데스크톱입니다. 노트북 덮개가 필요 없는 책상을 위한 Xyron 컴퓨터입니다."
+    "en": "The vented aluminum case puts USB ports within reach on the front and display connections at the back.",
+    "zh": "带散热格栅的铝制机身把常用 USB 接口放在正面，显示器连线从背后走。",
+    "ja": "通気口のあるアルミ筐体の前面にUSB端子を、背面に映像端子を配置しました。",
+    "ko": "통풍구가 있는 알루미늄 본체 앞에는 USB 단자, 뒤에는 영상 단자를 배치했습니다."
   },
-  "hasVariants": false,
+  "hasVariants": true,
   "variants": [
     {
       "sku": "XY-CUBE",
@@ -21,17 +21,123 @@
       },
       "salePrice": {},
       "stock": 33,
-      "attributes": {},
+      "attributes": {
+        "en": {
+          "Memory": "16 GB",
+          "Storage": "512 GB"
+        },
+        "zh": {
+          "运行内存": "16 GB",
+          "存储容量": "512 GB"
+        },
+        "ja": {
+          "メモリ": "16 GB",
+          "ストレージ": "512 GB"
+        },
+        "ko": {
+          "메모리": "16 GB",
+          "저장 용량": "512 GB"
+        }
+      },
+      "images": [
+        "xyron-cube-mini-01.jpg"
+      ]
+    },
+    {
+      "sku": "XY-CUBE-16G-1TB",
+      "price": {
+        "USD": "749"
+      },
+      "salePrice": {},
+      "stock": 11,
+      "attributes": {
+        "en": {
+          "Memory": "16 GB",
+          "Storage": "1 TB"
+        },
+        "zh": {
+          "运行内存": "16 GB",
+          "存储容量": "1 TB"
+        },
+        "ja": {
+          "メモリ": "16 GB",
+          "ストレージ": "1 TB"
+        },
+        "ko": {
+          "메모리": "16 GB",
+          "저장 용량": "1 TB"
+        }
+      },
+      "images": [
+        "xyron-cube-mini-01.jpg"
+      ]
+    },
+    {
+      "sku": "XY-CUBE-32G-512GB",
+      "price": {
+        "USD": "849"
+      },
+      "salePrice": {},
+      "stock": 6,
+      "attributes": {
+        "en": {
+          "Memory": "32 GB",
+          "Storage": "512 GB"
+        },
+        "zh": {
+          "运行内存": "32 GB",
+          "存储容量": "512 GB"
+        },
+        "ja": {
+          "メモリ": "32 GB",
+          "ストレージ": "512 GB"
+        },
+        "ko": {
+          "메모리": "32 GB",
+          "저장 용량": "512 GB"
+        }
+      },
+      "images": [
+        "xyron-cube-mini-01.jpg"
+      ]
+    },
+    {
+      "sku": "XY-CUBE-32G-1TB",
+      "price": {
+        "USD": "949"
+      },
+      "salePrice": {
+        "USD": "899"
+      },
+      "stock": 2,
+      "attributes": {
+        "en": {
+          "Memory": "32 GB",
+          "Storage": "1 TB"
+        },
+        "zh": {
+          "运行内存": "32 GB",
+          "存储容量": "1 TB"
+        },
+        "ja": {
+          "メモリ": "32 GB",
+          "ストレージ": "1 TB"
+        },
+        "ko": {
+          "메모리": "32 GB",
+          "저장 용량": "1 TB"
+        }
+      },
       "images": [
         "xyron-cube-mini-01.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Cube Mini Compact Desktop Mini PC for a Small Workspace</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Small desktop with a status light</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-cube-mini-01.jpg\" alt=\"Cube Mini Compact Desktop Mini PC for a Small Workspace · 1\"></figure><figure><img src=\"xyron-cube-mini-02.jpg\" alt=\"Cube Mini Compact Desktop Mini PC for a Small Workspace · 2\"></figure><figure><img src=\"xyron-cube-mini-03.jpg\" alt=\"Cube Mini Compact Desktop Mini PC for a Small Workspace · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The cube sits under or beside Carry Display. Rear ports keep cables off the front of the desk.</p></section><section><h3>Everyday use</h3><p>Pair it with Rail Keyboard and Glide Mouse for a full sample workstation.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark aluminum cube</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi, Bluetooth, USB-C, HDMI</td></tr><tr><th scope=\"row\">In the box</th><td>Mini PC, power adapter</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">立方迷你主机 紧凑桌面迷你主机 适合小工作位</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">带状态灯的小型台式机</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-cube-mini-01.jpg\" alt=\"立方迷你主机 紧凑桌面迷你主机 适合小工作位 · 1\"></figure><figure><img src=\"xyron-cube-mini-02.jpg\" alt=\"立方迷你主机 紧凑桌面迷你主机 适合小工作位 · 2\"></figure><figure><img src=\"xyron-cube-mini-03.jpg\" alt=\"立方迷你主机 紧凑桌面迷你主机 适合小工作位 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>主机可放在随行显示器下方或旁边。接口在后面，桌面前沿保持干净。</p></section><section><h3>使用场景</h3><p>可与轨道键盘、滑行鼠标组成完整样品工作站。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色铝制立方机身</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi、蓝牙、USB-C、HDMI</td></tr><tr><th scope=\"row\">包装</th><td>迷你主机、电源适配器</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">キューブミニ 小さな作業スペース向けコンパクトデスクトップミニPC</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ステータス灯付き小型デスクトップ</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-cube-mini-01.jpg\" alt=\"キューブミニ 小さな作業スペース向けコンパクトデスクトップミニPC · 1\"></figure><figure><img src=\"xyron-cube-mini-02.jpg\" alt=\"キューブミニ 小さな作業スペース向けコンパクトデスクトップミニPC · 2\"></figure><figure><img src=\"xyron-cube-mini-03.jpg\" alt=\"キューブミニ 小さな作業スペース向けコンパクトデスクトップミニPC · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>キューブはキャリーディスプレイの下か横に置けます。端子は背面で、机の手前はすっきりします。</p></section><section><h3>使用シーン</h3><p>レールキーボードとグライドマウスで見本の作業机になります。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いアルミのキューブ</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi、Bluetooth、USB-C、HDMI</td></tr><tr><th scope=\"row\">同梱</th><td>ミニ PC、電源アダプター</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">큐브 미니 작은 작업 공간용 컴팩트 데스크톱 미니 PC</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">상태등이 있는 소형 데스크톱</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-cube-mini-01.jpg\" alt=\"큐브 미니 작은 작업 공간용 컴팩트 데스크톱 미니 PC · 1\"></figure><figure><img src=\"xyron-cube-mini-02.jpg\" alt=\"큐브 미니 작은 작업 공간용 컴팩트 데스크톱 미니 PC · 2\"></figure><figure><img src=\"xyron-cube-mini-03.jpg\" alt=\"큐브 미니 작은 작업 공간용 컴팩트 데스크톱 미니 PC · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>큐브는 캐리 디스플레이 아래나 옆에 둘 수 있습니다. 단자는 뒤에 있어 책상 앞이 단정합니다.</p></section><section><h3>사용 장면</h3><p>레일 키보드, 글라이드 마우스와 함께 샘플 작업 공간을 만들 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 알루미늄 큐브</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi, 블루투스, USB-C, HDMI</td></tr><tr><th scope=\"row\">구성</th><td>미니 PC, 전원 어댑터</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Cube Mini PC</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Small desktop with a status light</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-cube-mini-01.jpg\" alt=\"Cube Mini PC · 1\"></figure><figure><img src=\"xyron-cube-mini-02.jpg\" alt=\"Cube Mini PC · 2\"></figure><figure><img src=\"xyron-cube-mini-03.jpg\" alt=\"Cube Mini PC · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The vented aluminum case puts USB ports within reach on the front and display connections at the back.</p></section><section><h3>Everyday use</h3><p>Keep monitor cables behind the desk and leave the front free for a drive. Pair 16 or 32 GB of memory with up to 1 TB of storage.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark aluminum cube</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi, Bluetooth, USB-C, HDMI</td></tr><tr><th scope=\"row\">In the box</th><td>Mini PC, power adapter</td></tr><tr><th scope=\"row\">Memory</th><td>16 GB / 32 GB</td></tr><tr><th scope=\"row\">Storage</th><td>512 GB / 1 TB</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/pixen-module-keyboard\">Module Mechanical Keyboard</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Cube 立方迷你主机</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">带状态灯的小型台式机</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-cube-mini-01.jpg\" alt=\"Cube 立方迷你主机 · 1\"></figure><figure><img src=\"xyron-cube-mini-02.jpg\" alt=\"Cube 立方迷你主机 · 2\"></figure><figure><img src=\"xyron-cube-mini-03.jpg\" alt=\"Cube 立方迷你主机 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>带散热格栅的铝制机身把常用 USB 接口放在正面，显示器连线从背后走。</p></section><section><h3>使用场景</h3><p>桌前随手插拔移动硬盘，桌后集中收线。内存可选 16 GB 或 32 GB，存储容量最高 1 TB。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色铝制立方机身</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi、蓝牙、USB-C、HDMI</td></tr><tr><th scope=\"row\">包装</th><td>迷你主机、电源适配器</td></tr><tr><th scope=\"row\">运行内存</th><td>16 GB / 32 GB</td></tr><tr><th scope=\"row\">存储容量</th><td>512 GB / 1 TB</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/pixen-module-keyboard\">Module 模块机械键盘</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">キューブ ミニPC</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ステータス灯付き小型デスクトップ</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-cube-mini-01.jpg\" alt=\"キューブ ミニPC · 1\"></figure><figure><img src=\"xyron-cube-mini-02.jpg\" alt=\"キューブ ミニPC · 2\"></figure><figure><img src=\"xyron-cube-mini-03.jpg\" alt=\"キューブ ミニPC · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>通気口のあるアルミ筐体の前面にUSB端子を、背面に映像端子を配置しました。</p></section><section><h3>使用シーン</h3><p>配線を後ろにまとめれば手前でドライブを抜き差しできます。メモリは16 GBと32 GB、容量は最大1 TBです。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いアルミのキューブ</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi、Bluetooth、USB-C、HDMI</td></tr><tr><th scope=\"row\">同梱</th><td>ミニ PC、電源アダプター</td></tr><tr><th scope=\"row\">メモリ</th><td>16 GB / 32 GB</td></tr><tr><th scope=\"row\">ストレージ</th><td>512 GB / 1 TB</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/pixen-module-keyboard\">モジュール メカニカルキーボード</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">큐브 미니 PC</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">상태등이 있는 소형 데스크톱</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-cube-mini-01.jpg\" alt=\"큐브 미니 PC · 1\"></figure><figure><img src=\"xyron-cube-mini-02.jpg\" alt=\"큐브 미니 PC · 2\"></figure><figure><img src=\"xyron-cube-mini-03.jpg\" alt=\"큐브 미니 PC · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>통풍구가 있는 알루미늄 본체 앞에는 USB 단자, 뒤에는 영상 단자를 배치했습니다.</p></section><section><h3>사용 장면</h3><p>화면 케이블은 뒤로 정리하고 앞에는 외장 드라이브를 연결하세요. 메모리는 16 GB 또는 32 GB, 저장 공간은 최대 1 TB입니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 알루미늄 큐브</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi, 블루투스, USB-C, HDMI</td></tr><tr><th scope=\"row\">구성</th><td>미니 PC, 전원 어댑터</td></tr><tr><th scope=\"row\">메모리</th><td>16 GB / 32 GB</td></tr><tr><th scope=\"row\">저장 용량</th><td>512 GB / 1 TB</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/pixen-module-keyboard\">모듈 기계식 키보드</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "xyron",
   "categorySlug": "computing",
@@ -44,35 +150,43 @@
   "specifications": {
     "en": {
       "Brand": "Xyron",
-      "Product": "Cube Mini Compact Desktop Mini PC for a Small Workspace",
+      "Product": "Cube Mini PC",
       "Finish": "Dark aluminum cube",
       "Key feature": "Small desktop with a status light",
       "Connectivity": "Wi-Fi, Bluetooth, USB-C, HDMI",
-      "In the box": "Mini PC, power adapter"
+      "In the box": "Mini PC, power adapter",
+      "Memory": "16 GB / 32 GB",
+      "Storage": "512 GB / 1 TB"
     },
     "zh": {
       "品牌": "Xyron",
-      "品名": "立方迷你主机 紧凑桌面迷你主机 适合小工作位",
+      "品名": "Cube 立方迷你主机",
       "外观": "深色铝制立方机身",
       "主要特点": "带状态灯的小型台式机",
       "连接": "Wi-Fi、蓝牙、USB-C、HDMI",
-      "包装": "迷你主机、电源适配器"
+      "包装": "迷你主机、电源适配器",
+      "运行内存": "16 GB / 32 GB",
+      "存储容量": "512 GB / 1 TB"
     },
     "ja": {
       "ブランド": "Xyron",
-      "品名": "キューブミニ 小さな作業スペース向けコンパクトデスクトップミニPC",
+      "品名": "キューブ ミニPC",
       "仕上げ": "暗いアルミのキューブ",
       "主な特徴": "ステータス灯付き小型デスクトップ",
       "接続": "Wi-Fi、Bluetooth、USB-C、HDMI",
-      "同梱": "ミニ PC、電源アダプター"
+      "同梱": "ミニ PC、電源アダプター",
+      "メモリ": "16 GB / 32 GB",
+      "ストレージ": "512 GB / 1 TB"
     },
     "ko": {
       "브랜드": "Xyron",
-      "품명": "큐브 미니 작은 작업 공간용 컴팩트 데스크톱 미니 PC",
+      "품명": "큐브 미니 PC",
       "마감": "짙은 알루미늄 큐브",
       "주요 특징": "상태등이 있는 소형 데스크톱",
       "연결": "Wi-Fi, 블루투스, USB-C, HDMI",
-      "구성": "미니 PC, 전원 어댑터"
+      "구성": "미니 PC, 전원 어댑터",
+      "메모리": "16 GB / 32 GB",
+      "저장 용량": "512 GB / 1 TB"
     }
   },
   "currency": "USD",
@@ -83,15 +197,15 @@
     "height": "52"
   },
   "seoTitle": {
-    "en": "Xyron Cube Mini · Aluminum desktop PC | Zivo Devices",
-    "zh": "Xyron 立方迷你主机 · 铝制小型台式电脑 | Zivo Devices",
-    "ja": "Xyron キューブミニ アルミ製小型デスクトップPC | Zivo Devices",
-    "ko": "Xyron 큐브 미니 알루미늄 데스크톱 PC | Zivo Devices"
+    "en": "Xyron Cube Mini PC · Demo Store | ZivoCommerce",
+    "zh": "Xyron Cube 立方迷你主机 · 演示商城 | ZivoCommerce",
+    "ja": "Xyron キューブ ミニPC · デモストア | ZivoCommerce",
+    "ko": "Xyron 큐브 미니 PC · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Build a permanent workstation around a small aluminum computer. A single status light is visible below the monitor without taking up much space.",
-    "zh": "想给固定工位配一台电脑，可以看看这款深色铝制主机。机身小巧，放在显示器下方也能一眼看到状态灯。",
-    "ja": "据え置きの作業環境に合う小型パソコン。モニターの下に置いても、前面の小さなランプで状態がわかります。",
-    "ko": "고정 작업 공간에 어울리는 작은 알루미늄 본체입니다. 모니터 아래 놓아도 상태 표시등을 쉽게 확인할 수 있습니다."
+    "en": "Explore the Xyron Cube Mini PC in the ZivoCommerce demo store. Compare memory and storage options, prices and stock.",
+    "zh": "在 ZivoCommerce 演示商城体验 Xyron Cube 立方迷你主机 商品页。切换内存和存储组合，比较各规格的价格与库存。",
+    "ja": "ZivoCommerce デモストアでXyronのキューブ ミニPCを紹介。メモリと容量を選んで価格や在庫を比較できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Xyron 큐브 미니 PC 상품 페이지를 둘러보세요. 메모리와 저장 용량별 가격 및 재고를 비교하세요."
   }
 }

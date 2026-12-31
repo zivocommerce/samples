@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Mint Handheld Lightweight Handheld Console in a Soft Mint Finish",
-    "zh": "薄荷掌机 轻量掌上游戏机 柔和薄荷色外观",
-    "ja": "ミントハンドヘルド やわらかなミント仕上げの軽量携帯ゲーム機",
-    "ko": "민트 핸드헬드 부드러운 민트 마감의 가벼운 휴대용 게임기"
+    "en": "Mint Handheld Console",
+    "zh": "Mint 薄荷游戏掌机",
+    "ja": "ミント 携帯ゲーム機",
+    "ko": "민트 휴대용 게임기"
   },
   "slug": "nexvolt-mint-handheld",
   "description": {
-    "en": "Mint Handheld is a dark handheld with mint edge lighting, twin sticks, and a wide screen. It is the brighter-accent play device in the Nexvolt set.",
-    "zh": "薄荷掌机是深色掌机，边缘有薄荷色灯光，双摇杆，宽屏。它是 Nexvolt 套装里带亮色点缀的娱乐设备。",
-    "ja": "ミントハンドヘルドはミントの縁取りライト、ツインスティック、広い画面の暗い携帯機です。Nexvolt セットで明るいアクセントのプレイ機器です。",
-    "ko": "민트 핸드헬드는 민트 테두리 조명, 트윈 스틱, 넓은 화면의 어두운 기기입니다. Nexvolt 세트에서 밝은 포인트가 있는 플레이 기기입니다."
+    "en": "A mint light follows the dark shell around the corners, beside a pair of thumbsticks.",
+    "zh": "薄荷色灯带沿着深色外壳转过圆角，双摇杆分列在屏幕两侧。",
+    "ja": "暗いボディの角に沿ってミント色の光が走り、画面の左右にスティックが並びます。",
+    "ko": "어두운 본체 모서리를 따라 민트색 빛이 이어지고 화면 양쪽에 스틱이 있습니다."
   },
   "hasVariants": false,
   "variants": [
@@ -30,10 +30,10 @@
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Mint Handheld Lightweight Handheld Console in a Soft Mint Finish</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Handheld with twin sticks</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-mint-handheld-01.jpg\" alt=\"Mint Handheld Lightweight Handheld Console in a Soft Mint Finish · 1\"></figure><figure><img src=\"nexvolt-mint-handheld-02.jpg\" alt=\"Mint Handheld Lightweight Handheld Console in a Soft Mint Finish · 2\"></figure><figure><img src=\"nexvolt-mint-handheld-03.jpg\" alt=\"Mint Handheld Lightweight Handheld Console in a Soft Mint Finish · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The mint line runs around the shell so the dark body still reads at a glance. Controls sit on both sides of the screen.</p></section><section><h3>Everyday use</h3><p>Pair it with Pad Controller for sofa play, or take it alone as a travel console.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark shell with mint edge light</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi and Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Handheld, cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">薄荷掌机 轻量掌上游戏机 柔和薄荷色外观</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">双摇杆掌机</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-mint-handheld-01.jpg\" alt=\"薄荷掌机 轻量掌上游戏机 柔和薄荷色外观 · 1\"></figure><figure><img src=\"nexvolt-mint-handheld-02.jpg\" alt=\"薄荷掌机 轻量掌上游戏机 柔和薄荷色外观 · 2\"></figure><figure><img src=\"nexvolt-mint-handheld-03.jpg\" alt=\"薄荷掌机 轻量掌上游戏机 柔和薄荷色外观 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>薄荷色光线绕机身一圈，深色机身一眼能认出来。按键在屏幕两侧。</p></section><section><h3>使用场景</h3><p>沙发上玩可搭配掌上手柄，出行也可单独带走。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色外壳，薄荷色边灯</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi 与蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>掌机、线缆</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">ミントハンドヘルド やわらかなミント仕上げの軽量携帯ゲーム機</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ツインスティックの携帯機</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-mint-handheld-01.jpg\" alt=\"ミントハンドヘルド やわらかなミント仕上げの軽量携帯ゲーム機 · 1\"></figure><figure><img src=\"nexvolt-mint-handheld-02.jpg\" alt=\"ミントハンドヘルド やわらかなミント仕上げの軽量携帯ゲーム機 · 2\"></figure><figure><img src=\"nexvolt-mint-handheld-03.jpg\" alt=\"ミントハンドヘルド やわらかなミント仕上げの軽量携帯ゲーム機 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>ミントの線がシェルを巡り、暗い本体でも一目で分かります。操作は画面の両側です。</p></section><section><h3>使用シーン</h3><p>ソファではパッドコントローラーと、移動では単体で持てます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いシェル、ミントの縁ライト</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi と Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>携帯機、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">민트 핸드헬드 부드러운 민트 마감의 가벼운 휴대용 게임기</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">트윈 스틱 휴대용 게임기</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-mint-handheld-01.jpg\" alt=\"민트 핸드헬드 부드러운 민트 마감의 가벼운 휴대용 게임기 · 1\"></figure><figure><img src=\"nexvolt-mint-handheld-02.jpg\" alt=\"민트 핸드헬드 부드러운 민트 마감의 가벼운 휴대용 게임기 · 2\"></figure><figure><img src=\"nexvolt-mint-handheld-03.jpg\" alt=\"민트 핸드헬드 부드러운 민트 마감의 가벼운 휴대용 게임기 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>민트 선이 셸을 둘러 어두운 본체도 한눈에 들어옵니다. 조작부는 화면 양쪽에 있습니다.</p></section><section><h3>사용 장면</h3><p>소파에서는 패드 컨트롤러와, 이동 중에는 단독으로 가져갈 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>어두운 셸, 민트 테두리 조명</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi와 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>휴대용 게임기, 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Mint Handheld Console</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Handheld with twin sticks</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-mint-handheld-01.jpg\" alt=\"Mint Handheld Console · 1\"></figure><figure><img src=\"nexvolt-mint-handheld-02.jpg\" alt=\"Mint Handheld Console · 2\"></figure><figure><img src=\"nexvolt-mint-handheld-03.jpg\" alt=\"Mint Handheld Console · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>A mint light follows the dark shell around the corners, beside a pair of thumbsticks.</p></section><section><h3>Everyday use</h3><p>The slim shape slips into a day bag for a quick round while waiting for a train.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark shell with mint edge light</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi and Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Handheld, cable</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/nexvolt-pocket-handheld\">Pocket Handheld Console</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Mint 薄荷游戏掌机</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">双摇杆掌机</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-mint-handheld-01.jpg\" alt=\"Mint 薄荷游戏掌机 · 1\"></figure><figure><img src=\"nexvolt-mint-handheld-02.jpg\" alt=\"Mint 薄荷游戏掌机 · 2\"></figure><figure><img src=\"nexvolt-mint-handheld-03.jpg\" alt=\"Mint 薄荷游戏掌机 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>薄荷色灯带沿着深色外壳转过圆角，双摇杆分列在屏幕两侧。</p></section><section><h3>使用场景</h3><p>轻薄机身适合放进日常背包，候车时拿出来，刚好玩上一小局。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色外壳，薄荷色边灯</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi 与蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>掌机、线缆</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/nexvolt-pocket-handheld\">Pocket 口袋游戏掌机</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">ミント 携帯ゲーム機</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ツインスティックの携帯機</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-mint-handheld-01.jpg\" alt=\"ミント 携帯ゲーム機 · 1\"></figure><figure><img src=\"nexvolt-mint-handheld-02.jpg\" alt=\"ミント 携帯ゲーム機 · 2\"></figure><figure><img src=\"nexvolt-mint-handheld-03.jpg\" alt=\"ミント 携帯ゲーム機 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>暗いボディの角に沿ってミント色の光が走り、画面の左右にスティックが並びます。</p></section><section><h3>使用シーン</h3><p>薄型なので普段のバッグに収まり、電車を待つ間に一遊びできます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いシェル、ミントの縁ライト</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi と Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>携帯機、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/nexvolt-pocket-handheld\">ポケット 携帯ゲーム機</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">민트 휴대용 게임기</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">트윈 스틱 휴대용 게임기</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-mint-handheld-01.jpg\" alt=\"민트 휴대용 게임기 · 1\"></figure><figure><img src=\"nexvolt-mint-handheld-02.jpg\" alt=\"민트 휴대용 게임기 · 2\"></figure><figure><img src=\"nexvolt-mint-handheld-03.jpg\" alt=\"민트 휴대용 게임기 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>어두운 본체 모서리를 따라 민트색 빛이 이어지고 화면 양쪽에 스틱이 있습니다.</p></section><section><h3>사용 장면</h3><p>얇은 본체를 가방에 넣어 두었다가 기차를 기다리며 한 판 즐겨 보세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>어두운 셸, 민트 테두리 조명</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi와 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>휴대용 게임기, 케이블</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/nexvolt-pocket-handheld\">포켓 휴대용 게임기</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "nexvolt",
   "categorySlug": "play",
@@ -48,7 +48,7 @@
   "specifications": {
     "en": {
       "Brand": "Nexvolt",
-      "Product": "Mint Handheld Lightweight Handheld Console in a Soft Mint Finish",
+      "Product": "Mint Handheld Console",
       "Finish": "Dark shell with mint edge light",
       "Key feature": "Handheld with twin sticks",
       "Connectivity": "Wi-Fi and Bluetooth",
@@ -56,7 +56,7 @@
     },
     "zh": {
       "品牌": "Nexvolt",
-      "品名": "薄荷掌机 轻量掌上游戏机 柔和薄荷色外观",
+      "品名": "Mint 薄荷游戏掌机",
       "外观": "深色外壳，薄荷色边灯",
       "主要特点": "双摇杆掌机",
       "连接": "Wi-Fi 与蓝牙",
@@ -64,7 +64,7 @@
     },
     "ja": {
       "ブランド": "Nexvolt",
-      "品名": "ミントハンドヘルド やわらかなミント仕上げの軽量携帯ゲーム機",
+      "品名": "ミント 携帯ゲーム機",
       "仕上げ": "暗いシェル、ミントの縁ライト",
       "主な特徴": "ツインスティックの携帯機",
       "接続": "Wi-Fi と Bluetooth",
@@ -72,7 +72,7 @@
     },
     "ko": {
       "브랜드": "Nexvolt",
-      "품명": "민트 핸드헬드 부드러운 민트 마감의 가벼운 휴대용 게임기",
+      "품명": "민트 휴대용 게임기",
       "마감": "어두운 셸, 민트 테두리 조명",
       "주요 특징": "트윈 스틱 휴대용 게임기",
       "연결": "Wi-Fi와 블루투스",
@@ -87,15 +87,15 @@
     "height": "20"
   },
   "seoTitle": {
-    "en": "Nexvolt Mint · Twin-stick handheld console | Zivo Devices",
-    "zh": "Nexvolt 薄荷掌机 · 双摇杆宽屏游戏机 | Zivo Devices",
-    "ja": "Nexvolt ミントハンドヘルド 2本のスティック付き携帯ゲーム機 | Zivo Devices",
-    "ko": "Nexvolt 민트 핸드헬드 듀얼 스틱 게임기 | Zivo Devices"
+    "en": "Nexvolt Mint Handheld Console · Demo Store | ZivoCommerce",
+    "zh": "Nexvolt Mint 薄荷游戏掌机 · 演示商城 | ZivoCommerce",
+    "ja": "Nexvolt ミント 携帯ゲーム機 · デモストア | ZivoCommerce",
+    "ko": "Nexvolt 민트 휴대용 게임기 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Mint accents trace the edges of a wide-screen handheld. Twin sticks flank the display for two-thumb play on the go.",
-    "zh": "薄荷色沿机身边缘勾出亮线，两枚摇杆分列宽屏左右。双手握持时，拇指可以分别控制方向与视角。",
-    "ja": "ミント色の縁取りがワイド画面を引き立てます。画面の左右にスティックがあり、両方の親指で操作できます。",
-    "ko": "민트색 테두리가 넓은 화면을 감쌉니다. 좌우에 배치된 스틱을 양쪽 엄지로 조작할 수 있습니다."
+    "en": "Nexvolt Mint Handheld Console in the ZivoCommerce demo store. Handheld with twin sticks. Browse photos, specifications and box contents.",
+    "zh": "在 ZivoCommerce 演示商城查看 Nexvolt Mint 薄荷游戏掌机。双摇杆掌机，可浏览多角度图片、规格和包装清单。",
+    "ja": "ZivoCommerce デモストアでNexvoltのミント 携帯ゲーム機を紹介。ツインスティックの携帯機。商品写真、仕様、付属品を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Nexvolt 민트 휴대용 게임기 상품을 살펴보세요. 트윈 스틱 휴대용 게임기. 사진과 사양, 구성품을 확인하세요."
   }
 }

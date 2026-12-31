@@ -2,8 +2,8 @@
   "title": "A Quieter Connected Room",
   "slug": "a-quieter-connected-room",
   "language": "en",
-  "content": "<p>Zivo Devices is a demo catalog. This note looks at the Orbitec home shelf.</p><p><a href=\"/product/orbitec-glow-lamp\">Glow Lamp</a> gives the room a color ring without a bright ceiling light. <a href=\"/product/orbitec-nook-speaker\">Nook Speaker</a> sits beside it for quiet playback.</p><h2>Companions, not tools</h2><p><a href=\"/product/orbitec-buddy-robot\">Buddy Robot</a> is the desk character. <a href=\"/product/orbitec-night-pup\">Night Pup</a> and <a href=\"/product/orbitec-day-pup\">Day Pup</a> are the same dog in two finishes, so the shelf can show evening and daytime companions.</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"A Quieter Connected Room\"></figure>",
-  "excerpt": "Glow Lamp, Nook Speaker, and the Orbitec companion robots on one home shelf.",
+  "content": "<p>Switch off the ceiling light and open a book in your usual chair. Where does the shadow of your hand fall?</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"A Quieter Connected Room\"></figure><h2>Light on the page</h2><p>Place the <a href=\"/product/orbitec-glow-lamp\">Glow Lamp</a> just beyond your elbow and turn a few pages. If the rim reflects in the window, move it a handspan closer to the wall. Set the <a href=\"/product/orbitec-nook-speaker\">Nook Speaker</a> at the other end of the shelf and listen to a familiar song from your chair.</p><figure><img src=\"a-quieter-connected-room-detail.jpg\" alt=\"Glow Lamp\"></figure><h2>A little space on the shelf</h2><p>Make room for the <a href=\"/product/orbitec-buddy-robot\">Buddy Robot</a> beside the books you reach for most. The pale outline of the <a href=\"/product/orbitec-day-pup\">Day Pup</a> stands out against dark wood. On a lighter desk, the ears and tail of the <a href=\"/product/orbitec-night-pup\">Night Pup</a> are easier to pick out.</p><p class=\"zivo-note\">Check the arrangement after dark. A reflection you barely notice at noon can sit right in your line of sight at night.</p>",
+  "excerpt": "Switch off the ceiling light and open a book in your usual chair. Where does the shadow of your hand fall?",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-home.jpg",
   "tags": [
@@ -12,6 +12,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-16T08:00:00.000Z",
-  "seoTitle": "A shelf for light, music and a little robot | Zivo Devices",
-  "seoDescription": "See how a Glow lamp, a fabric-front Nook speaker and the Orbitec robots can share a shelf without filling every inch."
+  "seoTitle": "A shelf for light, music and a little robot · Demo Store | ZivoCommerce",
+  "seoDescription": "ZivoCommerce demo store. See how a Glow lamp, a fabric-front Nook speaker and the Orbitec robots can share a shelf without filling every inch."
 }

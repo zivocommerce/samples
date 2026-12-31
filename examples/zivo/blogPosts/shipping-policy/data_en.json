@@ -2,7 +2,7 @@
   "title": "Shipping Policy",
   "slug": "shipping-policy",
   "language": "en",
-  "content": "<p><em>Last updated: December 2026</em></p><h1>Shipping Policy</h1><p>The Zivo Devices demo store uses sample shipping so checkout can be reviewed. Standard sample delivery is $12, with free standard shipping on orders over $200. Express sample delivery is $28.</p><h2>Pickup</h2><p>A sample counter is listed at 100 Demo Street, Los Angeles. Hours are Monday to Saturday, 10:00–18:00. This address is fictional.</p><h2>What ships</h2><p>Every physical listing in the catalog, from Loop Ring to Fold Drone, uses the same sample template. See <a href=\"/post/orders-shipping\">Orders &amp; Shipping</a> for the short guide.</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"Shipping Policy\"></figure>",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>Shipping Policy</h1><p class=\"zivo-note\">Zivo Devices is a fictional store built with ZivoCommerce. Products and orders are for demonstration only. Nothing will be shipped.</p><p>The Zivo Devices demo store uses sample shipping so checkout can be reviewed. Standard sample delivery is $12, with free standard shipping on orders over $200. Express sample delivery is $28.</p><h2>Pickup</h2><p>A sample counter is listed at 100 Demo Street, Los Angeles. Hours are Monday to Saturday, 10:00–18:00. This address is fictional.</p><h2>What ships</h2><p>Every physical listing in the catalog, from Loop Ring to Fold Drone, uses the same sample template. See <a href=\"/post/orders-shipping\">Orders &amp; Shipping</a> for the short guide.</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"Shipping Policy\"></figure>",
   "excerpt": "Sample shipping rates and pickup notes for the demo catalog.",
   "categorySlug": "official",
   "coverImage": "zivo-block-desk.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "Shipping rates, free delivery and pickup | Zivo Devices",
-  "seoDescription": "Compare $12 standard and $28 express shipping, the $200 free standard shipping threshold and pickup hours at the fictional LA counter."
+  "seoTitle": "Shipping rates, free delivery and pickup · Demo Store | ZivoCommerce",
+  "seoDescription": "ZivoCommerce demo store. Compare $12 standard and $28 express shipping, the $200 free standard shipping threshold and pickup hours at the fictional LA counter."
 }

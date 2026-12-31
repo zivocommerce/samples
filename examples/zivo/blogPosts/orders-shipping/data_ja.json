@@ -2,7 +2,7 @@
   "title": "注文と配送",
   "slug": "orders-shipping",
   "language": "ja",
-  "content": "<p><em>最終更新：2026年12月</em></p><h1>注文と配送</h1><p>このデモの見本注文はカート、決済、注文履歴を通ります。通常配送は $12、速達は $28、注文が $200 を超えると通常配送は無料です。</p><ol><li>フォリオノートやペブルバッズなどをカートに入れる</li><li>見本の配送方法を確認する</li><li>注文履歴でデモ注文の見え方を確認する</li></ol><p>詳細な料金は <a href=\"/post/shipping-policy\">配送ポリシー</a> へ。</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"注文と配送\"></figure>",
+  "content": "<p><em>最終更新：2026年12月</em></p><h1>注文と配送</h1><p class=\"zivo-note\">Zivo Devices は ZivoCommerce で構築した架空のデモストアです。商品と注文は体験用で、販売や発送は行いません。</p><p>このデモの見本注文はカート、決済、注文履歴を通ります。通常配送は $12、速達は $28、注文が $200 を超えると通常配送は無料です。</p><ol><li>フォリオノートやペブルバッズなどをカートに入れる</li><li>見本の配送方法を確認する</li><li>注文履歴でデモ注文の見え方を確認する</li></ol><p>詳細な料金は <a href=\"/post/shipping-policy\">配送ポリシー</a> へ。</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"注文と配送\"></figure>",
   "excerpt": "デモストアの見本注文と配送の短い案内。",
   "categorySlug": "official",
   "coverImage": "zivo-block-desk.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "デモ注文の流れと履歴の確認方法 | Zivo Devices",
-  "seoDescription": "商品をカートに入れ、配送方法を選び、アカウントの注文履歴で内容を確認するまでを順に案内します。"
+  "seoTitle": "デモ注文の流れと履歴の確認方法 · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。商品をカートに入れ、配送方法を選び、アカウントの注文履歴で内容を確認するまでを順に案内します。"
 }

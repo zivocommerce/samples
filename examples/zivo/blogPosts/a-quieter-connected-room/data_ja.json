@@ -2,8 +2,8 @@
   "title": "より静かなつながる部屋",
   "slug": "a-quieter-connected-room",
   "language": "ja",
-  "content": "<p>Zivo Devices はデモカタログです。このメモは Orbitec のホーム棚を見ます。</p><p><a href=\"/product/orbitec-glow-lamp\">グローランプ</a>は明るい天井灯の代わりにカラーリングを置きます。<a href=\"/product/orbitec-nook-speaker\">ヌックスピーカー</a>はその横で静かに再生します。</p><h2>道具ではなくコンパニオン</h2><p><a href=\"/product/orbitec-buddy-robot\">バディロボット</a>は机のキャラクターです。<a href=\"/product/orbitec-night-pup\">ナイトパップ</a>と <a href=\"/product/orbitec-day-pup\">デイパップ</a>は同じ犬の二つの仕上げで、棚に夜と昼のコンパニオンを並べられます。</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"より静かなつながる部屋\"></figure>",
-  "excerpt": "グローランプ、ヌックスピーカー、Orbitec のコンパニオンロボットを一つのホーム棚に。",
+  "content": "<p>天井の照明を消して、いつもの椅子で本を開きます。手の影はどこに落ちるでしょうか。</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"より静かなつながる部屋\"></figure><h2>ページに光を届ける</h2><p><a href=\"/product/orbitec-glow-lamp\">グローランプ</a>を肘の外側に置いて、数ページめくります。光の輪が窓に映ったら、手の幅ほど壁に寄せます。棚の反対側に<a href=\"/product/orbitec-nook-speaker\">ヌックスピーカー</a>を置き、椅子に戻って好きな曲を一曲。</p><figure><img src=\"a-quieter-connected-room-detail.jpg\" alt=\"グローランプ\"></figure><h2>棚の余白を使う</h2><p>よく読む本の横に<a href=\"/product/orbitec-buddy-robot\">バディロボット</a>の場所を作ります。濃い木の棚には白い<a href=\"/product/orbitec-day-pup\">デイパップ</a>の輪郭が映えます。明るい机では<a href=\"/product/orbitec-night-pup\">ナイトパップ</a>の耳としっぽがくっきり見えます。</p><p class=\"zivo-note\">日が暮れたらもう一度椅子に座ってみましょう。昼間は気づかない反射が目に入ることがあります。</p>",
+  "excerpt": "天井の照明を消して、いつもの椅子で本を開きます。手の影はどこに落ちるでしょうか。",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-home.jpg",
   "tags": [
@@ -12,6 +12,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-16T08:00:00.000Z",
-  "seoTitle": "照明と音楽とロボットのある棚づくり | Zivo Devices",
-  "seoDescription": "ランプの光やスピーカーの布の質感を生かし、小さなロボットと並べても余白が残る棚を考えます。"
+  "seoTitle": "照明と音楽とロボットのある棚づくり · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。ランプの光やスピーカーの布の質感を生かし、小さなロボットと並べても余白が残る棚を考えます。"
 }

@@ -15,5 +15,68 @@
     "endOffsetDays": 180,
     "priority": 10,
     "isActive": true
+  },
+  {
+    "name": {
+      "en": "Desk essentials · 10% off",
+      "zh": "桌面配件九折",
+      "ja": "デスク用品 10%オフ",
+      "ko": "데스크 액세서리 10% 할인"
+    },
+    "slug": "desk-essentials",
+    "promotionType": "ITEM_PERCENTAGE",
+    "productSlugs": [
+      "pixen-module-keyboard",
+      "pixen-glide-mouse",
+      "pixen-rail-keyboard"
+    ],
+    "variantRules": {
+      "product:pixen-module-keyboard": {
+        "discountType": "PERCENTAGE",
+        "discountValue": 10
+      },
+      "product:pixen-glide-mouse": {
+        "discountType": "PERCENTAGE",
+        "discountValue": 10
+      },
+      "product:pixen-rail-keyboard": {
+        "discountType": "PERCENTAGE",
+        "discountValue": 10
+      }
+    },
+    "startOffsetDays": -1,
+    "endOffsetDays": 60,
+    "priority": 20,
+    "isActive": true,
+    "discountType": "ITEM_RULES"
+  },
+  {
+    "name": {
+      "en": "Game night · 15% off",
+      "zh": "游戏之夜享八五折",
+      "ja": "ゲームナイト 15%オフ",
+      "ko": "게임 나이트 15% 할인"
+    },
+    "slug": "evening-play",
+    "promotionType": "ITEM_PERCENTAGE",
+    "productSlugs": [
+      "nexvolt-pad-controller",
+      "nexvolt-beam-projector"
+    ],
+    "variantRules": {
+      "product:nexvolt-pad-controller": {
+        "discountType": "PERCENTAGE",
+        "discountValue": 15
+      },
+      "product:nexvolt-beam-projector": {
+        "discountType": "PERCENTAGE",
+        "discountValue": 15
+      }
+    },
+    "startOffsetDays": -1,
+    "endOffsetDays": 30,
+    "priority": 15,
+    "isActive": false,
+    "discountType": "ITEM_RULES"
   }
 ]

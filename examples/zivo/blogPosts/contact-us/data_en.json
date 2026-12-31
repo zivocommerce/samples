@@ -2,7 +2,7 @@
   "title": "Contact Us",
   "slug": "contact-us",
   "language": "en",
-  "content": "<p><em>Last updated: December 2026</em></p><h1>Contact Us</h1><p>For questions about the Zivo Devices demo catalog, write to <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a>. This mailbox is a sample address for the storefront.</p><h2>What to include</h2><ul><li>The page or product you were viewing, such as Arc Watch or Fold Drone</li><li>The language you were browsing</li><li>A screenshot if a layout or image looks wrong</li></ul><p>Policy pages: <a href=\"/post/shipping-policy\">Shipping</a>, <a href=\"/post/return-policy\">Returns</a>, <a href=\"/post/privacy-policy\">Privacy</a>.</p><figure><img src=\"zivo-carousel-watch.jpg\" alt=\"Contact Us\"></figure>",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>Contact Us</h1><p class=\"zivo-note\">Zivo Devices is a fictional store built with ZivoCommerce. Products and orders are for demonstration only. Nothing will be shipped.</p><p>For questions about the Zivo Devices demo catalog, write to <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a>. This mailbox is a sample address for the storefront.</p><h2>What to include</h2><ul><li>The page or product you were viewing, such as Arc Watch or Fold Drone</li><li>The language you were browsing</li><li>A screenshot if a layout or image looks wrong</li></ul><p>Policy pages: <a href=\"/post/shipping-policy\">Shipping</a>, <a href=\"/post/return-policy\">Returns</a>, <a href=\"/post/privacy-policy\">Privacy</a>.</p><figure><img src=\"zivo-carousel-watch.jpg\" alt=\"Contact Us\"></figure>",
   "excerpt": "Sample contact details for the Zivo Devices demo store.",
   "categorySlug": "official",
   "coverImage": "zivo-carousel-watch.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "Contact guide for catalog feedback | Zivo Devices",
-  "seoDescription": "Reporting a missing image or layout issue? See which page details, language and screenshots to include with a demo inquiry."
+  "seoTitle": "Contact guide for catalog feedback · Demo Store | ZivoCommerce",
+  "seoDescription": "ZivoCommerce demo store. Reporting a missing image or layout issue? See which page details, language and screenshots to include with a demo inquiry."
 }

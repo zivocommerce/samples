@@ -271,10 +271,10 @@
     "isActive": true,
     "locale": "en",
     "title": {
-      "en": "Browse the device catalog"
+      "en": "Explore the ZivoCommerce demo store"
     },
     "subtitle": {
-      "en": "Sample products for template display. Nothing is for sale."
+      "en": "Zivo Devices products and orders are for demonstration only. No sales or deliveries."
     },
     "buttonText": {
       "en": "See products"
@@ -289,10 +289,10 @@
     "isActive": true,
     "locale": "zh",
     "title": {
-      "zh": "浏览设备目录"
+      "zh": "体验 ZivoCommerce 演示商城"
     },
     "subtitle": {
-      "zh": "模板展示用样品。商品不出售。"
+      "zh": "Zivo Devices 的商品与订单仅供演示，不实际销售或发货。"
     },
     "buttonText": {
       "zh": "查看商品"
@@ -307,10 +307,10 @@
     "isActive": true,
     "locale": "ja",
     "title": {
-      "ja": "デバイスカタログを見る"
+      "ja": "ZivoCommerce デモストアを体験"
     },
     "subtitle": {
-      "ja": "テンプレート展示用サンプル。販売しません。"
+      "ja": "Zivo Devices の商品と注文は体験用です。販売や発送は行いません。"
     },
     "buttonText": {
       "ja": "商品を見る"
@@ -325,10 +325,10 @@
     "isActive": true,
     "locale": "ko",
     "title": {
-      "ko": "기기 카탈로그 보기"
+      "ko": "ZivoCommerce 데모 스토어 체험"
     },
     "subtitle": {
-      "ko": "템플릿 전시용 샘플. 판매하지 않습니다."
+      "ko": "Zivo Devices 상품과 주문은 체험용이며 실제 판매와 배송은 이루어지지 않습니다."
     },
     "buttonText": {
       "ko": "상품 보기"

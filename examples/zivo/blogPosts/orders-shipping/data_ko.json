@@ -2,7 +2,7 @@
   "title": "주문 및 배송",
   "slug": "orders-shipping",
   "language": "ko",
-  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>주문 및 배송</h1><p>이 데모의 샘플 주문은 장바구니, 결제, 주문 내역 페이지를 거칩니다. 일반 배송은 $12, 특급은 $28이며, 주문이 $200를 넘으면 일반 배송이 무료입니다.</p><ol><li>폴리오 노트북이나 페블 버즈 같은 기기를 장바구니에 담습니다</li><li>샘플 배송 옵션을 확인합니다</li><li>주문 내역에서 완료된 데모 주문이 어떻게 보이는지 확인합니다</li></ol><p>전체 요금은 <a href=\"/post/shipping-policy\">배송 정책</a>에 있습니다.</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"주문 및 배송\"></figure>",
+  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>주문 및 배송</h1><p class=\"zivo-note\">Zivo Devices는 ZivoCommerce로 만든 가상 쇼핑몰입니다. 상품과 주문은 체험용이며 실제 판매나 배송은 이루어지지 않습니다.</p><p>이 데모의 샘플 주문은 장바구니, 결제, 주문 내역 페이지를 거칩니다. 일반 배송은 $12, 특급은 $28이며, 주문이 $200를 넘으면 일반 배송이 무료입니다.</p><ol><li>폴리오 노트북이나 페블 버즈 같은 기기를 장바구니에 담습니다</li><li>샘플 배송 옵션을 확인합니다</li><li>주문 내역에서 완료된 데모 주문이 어떻게 보이는지 확인합니다</li></ol><p>전체 요금은 <a href=\"/post/shipping-policy\">배송 정책</a>에 있습니다.</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"주문 및 배송\"></figure>",
   "excerpt": "데모 스토어의 샘플 주문과 배송에 대한 짧은 안내.",
   "categorySlug": "official",
   "coverImage": "zivo-block-desk.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "데모 주문 절차와 내역 확인 방법 | Zivo Devices",
-  "seoDescription": "장바구니에 상품을 담고 배송 방법을 선택한 뒤 계정에서 주문 기록을 찾는 과정을 순서대로 안내합니다."
+  "seoTitle": "데모 주문 절차와 내역 확인 방법 · 데모 스토어 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 데모 스토어. 장바구니에 상품을 담고 배송 방법을 선택한 뒤 계정에서 주문 기록을 찾는 과정을 순서대로 안내합니다."
 }

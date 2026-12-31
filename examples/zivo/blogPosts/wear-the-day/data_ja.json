@@ -2,8 +2,8 @@
   "title": "一日を身につける",
   "slug": "wear-the-day",
   "language": "ja",
-  "content": "<p>Zivo Devices はデモカタログです。このメモは Vecaro のパーソナルセットを辿ります。</p><p><a href=\"/product/vecaro-slate-phone\">スレートフォン</a>が中心です。<a href=\"/product/vecaro-arc-watch\">アークウォッチ</a>が一日を手首に置き、手首を空けたいときは <a href=\"/product/vecaro-loop-ring\">ループリング</a>が手に残ります。</p><h2>同じ日のオーディオ</h2><p>移動は <a href=\"/product/vecaro-pebble-buds\">ペブルバッズ</a>。机の時間が長いときは <a href=\"/product/vecaro-halo-headphones\">ハローヘッドホン</a>に替えます。</p><figure><img src=\"zivo-journal-wear.jpg\" alt=\"一日を身につける\"></figure>",
-  "excerpt": "アークウォッチ、ループリング、スレートフォン。朝から夜までの静かなパーソナルセット。",
+  "content": "<p>バッグの中でスマホを探すうちにエレベーターが到着。そんな朝は手首でさっと時間を確認できると助かります。</p><figure><img src=\"zivo-journal-wear.jpg\" alt=\"一日を身につける\"></figure><h2>手首に残すもの</h2><p><a href=\"/product/vecaro-slate-phone\">スレートフォン</a>で昨日の通知を見返し、すぐに確認したかったものを選びます。<a href=\"/product/vecaro-arc-watch\">アークウォッチ</a>を着けてシャツの袖を留めてみましょう。長く文字を打つ日は、手首を空けて<a href=\"/product/vecaro-loop-ring\">ループリング</a>だけにするのも一案です。</p><figure><img src=\"wear-the-day-detail.jpg\" alt=\"アークウォッチ\"></figure><h2>電車から机へ</h2><p>駅に着いたら<a href=\"/product/vecaro-pebble-buds\">ペブルバッズ</a>をケースに戻し、いつものポケットにしまいます。机では<a href=\"/product/vecaro-halo-headphones\">ハローヘッドホン</a>に替えて、朝のアルバムの続きを聴きます。</p><p class=\"zivo-note\">玄関の浅いトレーに時計とリング、イヤホンケースを並べると、翌朝忘れ物に気づきやすくなります。</p>",
+  "excerpt": "バッグの中でスマホを探すうちにエレベーターが到着。そんな朝は手首でさっと時間を確認できると助かります。",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-wear.jpg",
   "tags": [
@@ -12,6 +12,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-02T08:00:00.000Z",
-  "seoTitle": "時計とリングとスマホを使い分ける一日 | Zivo Devices",
-  "seoDescription": "朝の通知から就寝まで、手首で済むこととスマホを取り出す場面をVecaroの3機種でたどります。"
+  "seoTitle": "時計とリングとスマホを使い分ける一日 · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。朝の通知から就寝まで、手首で済むこととスマホを取り出す場面をVecaroの3機種でたどります。"
 }

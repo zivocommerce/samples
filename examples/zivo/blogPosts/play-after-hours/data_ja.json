@@ -2,8 +2,8 @@
   "title": "仕事のあとのプレイ",
   "slug": "play-after-hours",
   "language": "ja",
-  "content": "<p>Zivo Devices はデモカタログです。このメモはプレイ棚で見本の夜を組みます。</p><p>まずは <a href=\"/product/nexvolt-mint-handheld\">ミントハンドヘルド</a>か <a href=\"/product/nexvolt-pocket-handheld\">ポケットハンドヘルド</a>。ソファのほうがよいときは <a href=\"/product/nexvolt-pad-controller\">パッドコントローラー</a>を足します。大きな画面なら <a href=\"/product/nexvolt-beam-projector\">ビームプロジェクター</a>を白い壁へ。</p><h2>部屋を閉じたいとき</h2><p><a href=\"/product/aeronix-room-headset\">ルームヘッドセット</a>はプロジェクター不要の短いセッション向けの Aeronix 機器です。</p><figure><img src=\"zivo-journal-play.jpg\" alt=\"仕事のあとのプレイ\"></figure>",
-  "excerpt": "携帯機、コントローラー、ヘッドセット、プロジェクターで組む見本の夜。",
+  "content": "<p>夕食後の二十分でひと勝負。ソファの隣の人も同じステージに挑戦したいでしょうか。</p><figure><img src=\"zivo-journal-play.jpg\" alt=\"仕事のあとのプレイ\"></figure><h2>自分のセーブデータから</h2><p><a href=\"/product/nexvolt-mint-handheld\">ミントハンドヘルド</a>を手に取って前回の続きへ。<a href=\"/product/nexvolt-pocket-handheld\">ポケットハンドヘルド</a>を持ち歩くなら、容量を選ぶ前によく遊ぶゲームのサイズを合計し、更新用の空きも残しておきます。</p><figure><img src=\"play-after-hours-detail.jpg\" alt=\"パッドコントローラー\"></figure><h2>お気に入りの面を友達に</h2><p>ソファの中央に<a href=\"/product/nexvolt-pad-controller\">パッドコントローラー</a>を置きます。<a href=\"/product/nexvolt-beam-projector\">ビームプロジェクター</a>で壁に映し、一番遠い席から小さな文字が読めるか確認。一面ごとに交代します。一人で視点を変えたいときには<a href=\"/product/aeronix-room-headset\">ルームヘッドセット</a>を試してみましょう。</p><p class=\"zivo-note\">最後に一番難しかった面と最高点をメモ。次に集まったら、そこから始められます。</p>",
+  "excerpt": "夕食後の二十分でひと勝負。ソファの隣の人も同じステージに挑戦したいでしょうか。",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-play.jpg",
   "tags": [
@@ -13,6 +13,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-09T08:00:00.000Z",
-  "seoTitle": "仕事帰りのゲームは手元で、それとも大画面で？ | Zivo Devices",
-  "seoDescription": "一人で短く遊ぶ夜と友達と観戦する夜。携帯ゲーム機やヘッドセット、プロジェクターの出番を考えます。"
+  "seoTitle": "仕事帰りのゲームは手元で、それとも大画面で？ · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。一人で短く遊ぶ夜と友達と観戦する夜。携帯ゲーム機やヘッドセット、プロジェクターの出番を考えます。"
 }

@@ -2,8 +2,8 @@
   "title": "더 조용한 연결된 방",
   "slug": "a-quieter-connected-room",
   "language": "ko",
-  "content": "<p>Zivo Devices는 데모 카탈로그입니다. 이 메모는 Orbitec 홈 선반을 봅니다.</p><p><a href=\"/product/orbitec-glow-lamp\">글로우 램프</a>는 밝은 천장등 대신 컬러 링을 둡니다. <a href=\"/product/orbitec-nook-speaker\">눅 스피커</a>는 그 옆에서 조용히 재생합니다.</p><h2>도구가 아니라 동반 기기</h2><p><a href=\"/product/orbitec-buddy-robot\">버디 로봇</a>은 책상 위 캐릭터입니다. <a href=\"/product/orbitec-night-pup\">나이트 펍</a>과 <a href=\"/product/orbitec-day-pup\">데이 펍</a>은 같은 강아지의 두 마감이라 선반에 저녁과 낮의 동반 기기를 함께 둘 수 있습니다.</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"더 조용한 연결된 방\"></figure>",
-  "excerpt": "글로우 램프, 눅 스피커, Orbitec 동반 로봇을 하나의 홈 선반에.",
+  "content": "<p>천장 조명을 끄고 늘 앉는 의자에서 책을 펼쳐 보세요. 손 그림자가 어디에 드리우나요?</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"더 조용한 연결된 방\"></figure><h2>책장 위로 떨어지는 빛</h2><p>팔꿈치 바깥에 <a href=\"/product/orbitec-glow-lamp\">글로우 램프</a>를 놓고 몇 장 넘겨 봅니다. 창에 빛의 테두리가 비치면 벽 쪽으로 한 뼘 옮기세요. 선반 반대편에는 <a href=\"/product/orbitec-nook-speaker\">눅 스피커</a>를 놓고 의자에 앉아 익숙한 노래를 들어 보세요.</p><figure><img src=\"a-quieter-connected-room-detail.jpg\" alt=\"글로우 램프\"></figure><h2>선반 한 칸 비우기</h2><p>자주 읽는 책 옆에 <a href=\"/product/orbitec-buddy-robot\">버디 로봇</a>을 놓습니다. 짙은 나무 선반에는 흰색 <a href=\"/product/orbitec-day-pup\">데이 펍</a>의 윤곽이 잘 보입니다. 밝은 책상에서는 <a href=\"/product/orbitec-night-pup\">나이트 펍</a>의 귀와 꼬리가 돋보입니다.</p><p class=\"zivo-note\">해가 진 뒤 같은 자리에 다시 앉아 보세요. 낮에는 지나쳤던 반사광이 눈에 들어올 수 있습니다.</p>",
+  "excerpt": "천장 조명을 끄고 늘 앉는 의자에서 책을 펼쳐 보세요. 손 그림자가 어디에 드리우나요?",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-home.jpg",
   "tags": [
@@ -12,6 +12,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-16T08:00:00.000Z",
-  "seoTitle": "조명과 음악, 로봇이 함께하는 선반 | Zivo Devices",
-  "seoDescription": "글로우 램프와 눅 스피커, 작은 로봇을 한 선반에 놓으면서도 여백을 남기는 배치를 살펴봅니다."
+  "seoTitle": "조명과 음악, 로봇이 함께하는 선반 · 데모 스토어 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 데모 스토어. 글로우 램프와 눅 스피커, 작은 로봇을 한 선반에 놓으면서도 여백을 남기는 배치를 살펴봅니다."
 }

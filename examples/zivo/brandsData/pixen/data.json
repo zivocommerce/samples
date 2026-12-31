@@ -20,15 +20,15 @@
   "sortOrder": 90,
   "isActive": true,
   "seoTitle": {
-    "en": "Pixen · Keyboards and recording gear | Zivo Devices",
-    "zh": "Pixen 机械键盘与桌面录音设备 | Zivo Devices",
-    "ja": "Pixen キーボードと収録機器 | Zivo Devices",
-    "ko": "Pixen 키보드와 녹음 장비 | Zivo Devices"
+    "en": "Pixen · Keyboards and recording gear · Demo Store | ZivoCommerce",
+    "zh": "Pixen 机械键盘与桌面录音设备 · 演示商城 | ZivoCommerce",
+    "ja": "Pixen キーボードと収録機器 · デモストア | ZivoCommerce",
+    "ko": "Pixen 키보드와 녹음 장비 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Deciding between Module and Rail? Compare keyboard layouts and pair your choice with a Glide mouse, Stem mic or Clip webcam.",
-    "zh": "模块键盘省空间，轨道键盘带旋钮。比较两种输入布局，再搭配滑行鼠标、立式麦克风和夹式摄像头。",
-    "ja": "モジュールとレールの配列を見比べて、マウスや卓上マイク、ウェブカメラも同じ机に合わせて選べます。",
-    "ko": "모듈과 레일 키보드의 배열을 비교하고 글라이드 마우스, 스템 마이크, 클립 웹캠을 함께 골라 보세요."
+    "en": "Explore Pixen, a fictional brand in the ZivoCommerce demo store. Compare two keyboards and add a mouse, microphone or webcam.",
+    "zh": "Pixen 是 ZivoCommerce 演示商城的虚构品牌。模块键盘省空间，轨道键盘带旋钮。比较两种输入布局，再搭配滑行鼠标、立式麦克风和夹式摄像头。",
+    "ja": "Pixen は ZivoCommerce デモストアの架空ブランドです。モジュールとレールの配列を見比べて、マウスや卓上マイク、ウェブカメラも同じ机に合わせて選べます。",
+    "ko": "Pixen 브랜드는 ZivoCommerce 데모 스토어를 위해 만든 가상 브랜드입니다. 모듈과 레일 키보드의 배열을 비교하고 글라이드 마우스, 스템 마이크, 클립 웹캠을 함께 골라 보세요."
   }
 }

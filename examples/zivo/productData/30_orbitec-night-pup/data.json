@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Night Pup Compact Companion Robot Dog for Quiet Evening Hours",
-    "zh": "夜色机器犬 紧凑陪伴机器犬 适合安静的晚间时光",
-    "ja": "ナイトパップ 静かな夜の時間向けコンパクトなコンパニオンロボット犬",
-    "ko": "나이트 펍 조용한 저녁 시간을 위한 컴팩트 반려 로봇 강아지"
+    "en": "Night Pup Robot Dog",
+    "zh": "Night Pup 夜色机器犬",
+    "ja": "ナイトパップ ロボット犬",
+    "ko": "나이트 펍 로봇 강아지"
   },
   "slug": "orbitec-night-pup",
   "description": {
-    "en": "Night Pup is a dark robot dog with cyan eyes and a cyan collar light. It is the evening companion in the Orbitec home set.",
-    "zh": "夜色机器犬是深色机器犬，青色眼睛和青色项圈灯。它是 Orbitec 家居套装里的晚间陪伴。",
-    "ja": "ナイトパップはシアンの目と首輪ライトの暗いロボット犬です。Orbitec ホームセットの夜のコンパニオンです。",
-    "ko": "나이트 펍은 시안 눈과 시안 목줄 조명이 있는 어두운 로봇 강아지입니다. Orbitec 홈 세트의 저녁 동반 기기입니다."
+    "en": "Cyan lines trace pointed ears above a dark metal body with visible joints.",
+    "zh": "青色细线沿着尖耳勾边，深色金属机身露出圆形关节。",
+    "ja": "尖った耳をシアンの光が縁取り、濃い色の金属ボディに丸い関節が見えます。",
+    "ko": "뾰족한 귀를 따라 청록색 선이 이어지고 어두운 금속 몸체에 둥근 관절이 보입니다."
   },
   "hasVariants": false,
   "variants": [
@@ -28,10 +28,10 @@
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Night Pup Compact Companion Robot Dog for Quiet Evening Hours</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Night companion robot</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-night-pup-01.jpg\" alt=\"Night Pup Compact Companion Robot Dog for Quiet Evening Hours · 1\"></figure><figure><img src=\"orbitec-night-pup-02.jpg\" alt=\"Night Pup Compact Companion Robot Dog for Quiet Evening Hours · 2\"></figure><figure><img src=\"orbitec-night-pup-03.jpg\" alt=\"Night Pup Compact Companion Robot Dog for Quiet Evening Hours · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The body is segmented like a toy animal, but the finish is metal-dark. The cyan lights are the only color.</p></section><section><h3>Everyday use</h3><p>Place it with Day Pup so the home shelf shows both a night and a day companion.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark metal robot dog, cyan lights</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">In the box</th><td>Robot pup, charging cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">夜色机器犬 紧凑陪伴机器犬 适合安静的晚间时光</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">夜间陪伴机器人</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-night-pup-01.jpg\" alt=\"夜色机器犬 紧凑陪伴机器犬 适合安静的晚间时光 · 1\"></figure><figure><img src=\"orbitec-night-pup-02.jpg\" alt=\"夜色机器犬 紧凑陪伴机器犬 适合安静的晚间时光 · 2\"></figure><figure><img src=\"orbitec-night-pup-03.jpg\" alt=\"夜色机器犬 紧凑陪伴机器犬 适合安静的晚间时光 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>机身分段，像玩具动物，但表面是深色金属感。青色灯光是唯一的颜色。</p></section><section><h3>使用场景</h3><p>可与日间机器犬一起放，让家居架同时有夜间和日间陪伴。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色金属机器犬，青色灯光</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">包装</th><td>机器犬、充电线</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">ナイトパップ 静かな夜の時間向けコンパクトなコンパニオンロボット犬</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">夜のコンパニオンロボット</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-night-pup-01.jpg\" alt=\"ナイトパップ 静かな夜の時間向けコンパクトなコンパニオンロボット犬 · 1\"></figure><figure><img src=\"orbitec-night-pup-02.jpg\" alt=\"ナイトパップ 静かな夜の時間向けコンパクトなコンパニオンロボット犬 · 2\"></figure><figure><img src=\"orbitec-night-pup-03.jpg\" alt=\"ナイトパップ 静かな夜の時間向けコンパクトなコンパニオンロボット犬 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>本体は玩具の動物のように分割されていますが、仕上げは暗い金属です。シアンの光だけが色です。</p></section><section><h3>使用シーン</h3><p>デイパップと並べ、ホーム棚に夜と昼のコンパニオンを両方見せます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い金属のロボット犬、シアン灯</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">同梱</th><td>ロボット犬、充電ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">나이트 펍 조용한 저녁 시간을 위한 컴팩트 반려 로봇 강아지</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">밤의 동반 로봇</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-night-pup-01.jpg\" alt=\"나이트 펍 조용한 저녁 시간을 위한 컴팩트 반려 로봇 강아지 · 1\"></figure><figure><img src=\"orbitec-night-pup-02.jpg\" alt=\"나이트 펍 조용한 저녁 시간을 위한 컴팩트 반려 로봇 강아지 · 2\"></figure><figure><img src=\"orbitec-night-pup-03.jpg\" alt=\"나이트 펍 조용한 저녁 시간을 위한 컴팩트 반려 로봇 강아지 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>본체는 장난감 동물처럼 나뉘어 있지만 마감은 어두운 메탈입니다. 시안 조명만 색입니다.</p></section><section><h3>사용 장면</h3><p>데이 펍과 함께 두어 홈 선반에 밤과 낮의 동반 기기를 모두 보여 줄 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 메탈 로봇 강아지, 시안 조명</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">구성</th><td>로봇 강아지, 충전 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Night Pup Robot Dog</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Night companion robot</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-night-pup-01.jpg\" alt=\"Night Pup Robot Dog · 1\"></figure><figure><img src=\"orbitec-night-pup-02.jpg\" alt=\"Night Pup Robot Dog · 2\"></figure><figure><img src=\"orbitec-night-pup-03.jpg\" alt=\"Night Pup Robot Dog · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Cyan lines trace pointed ears above a dark metal body with visible joints.</p></section><section><h3>Everyday use</h3><p>On a pale shelf, the outline of the ears and curled tail stands out from across the room.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark metal robot dog, cyan lights</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">In the box</th><td>Robot pup, charging cable</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/orbitec-day-pup\">Day Pup Robot Dog</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Night Pup 夜色机器犬</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">夜间陪伴机器人</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-night-pup-01.jpg\" alt=\"Night Pup 夜色机器犬 · 1\"></figure><figure><img src=\"orbitec-night-pup-02.jpg\" alt=\"Night Pup 夜色机器犬 · 2\"></figure><figure><img src=\"orbitec-night-pup-03.jpg\" alt=\"Night Pup 夜色机器犬 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>青色细线沿着尖耳勾边，深色金属机身露出圆形关节。</p></section><section><h3>使用场景</h3><p>放在浅木色的低架上，隔着客厅也能辨认出竖起的耳朵和微微翘起的尾巴。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色金属机器犬，青色灯光</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">包装</th><td>机器犬、充电线</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/orbitec-day-pup\">Day Pup 日间机器犬</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">ナイトパップ ロボット犬</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">夜のコンパニオンロボット</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-night-pup-01.jpg\" alt=\"ナイトパップ ロボット犬 · 1\"></figure><figure><img src=\"orbitec-night-pup-02.jpg\" alt=\"ナイトパップ ロボット犬 · 2\"></figure><figure><img src=\"orbitec-night-pup-03.jpg\" alt=\"ナイトパップ ロボット犬 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>尖った耳をシアンの光が縁取り、濃い色の金属ボディに丸い関節が見えます。</p></section><section><h3>使用シーン</h3><p>明るい木の棚に置くと、部屋の向こうからも耳と上向きのしっぽが際立ちます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い金属のロボット犬、シアン灯</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">同梱</th><td>ロボット犬、充電ケーブル</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/orbitec-day-pup\">デイパップ ロボット犬</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">나이트 펍 로봇 강아지</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">밤의 동반 로봇</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-night-pup-01.jpg\" alt=\"나이트 펍 로봇 강아지 · 1\"></figure><figure><img src=\"orbitec-night-pup-02.jpg\" alt=\"나이트 펍 로봇 강아지 · 2\"></figure><figure><img src=\"orbitec-night-pup-03.jpg\" alt=\"나이트 펍 로봇 강아지 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>뾰족한 귀를 따라 청록색 선이 이어지고 어두운 금속 몸체에 둥근 관절이 보입니다.</p></section><section><h3>사용 장면</h3><p>밝은 나무 선반에 놓으면 방 건너편에서도 귀와 살짝 올라간 꼬리가 돋보입니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 메탈 로봇 강아지, 시안 조명</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">구성</th><td>로봇 강아지, 충전 케이블</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/orbitec-day-pup\">데이 펍 로봇 강아지</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "orbitec",
   "categorySlug": "home",
@@ -44,7 +44,7 @@
   "specifications": {
     "en": {
       "Brand": "Orbitec",
-      "Product": "Night Pup Compact Companion Robot Dog for Quiet Evening Hours",
+      "Product": "Night Pup Robot Dog",
       "Finish": "Dark metal robot dog, cyan lights",
       "Key feature": "Night companion robot",
       "Connectivity": "Wi-Fi",
@@ -52,7 +52,7 @@
     },
     "zh": {
       "品牌": "Orbitec",
-      "品名": "夜色机器犬 紧凑陪伴机器犬 适合安静的晚间时光",
+      "品名": "Night Pup 夜色机器犬",
       "外观": "深色金属机器犬，青色灯光",
       "主要特点": "夜间陪伴机器人",
       "连接": "Wi-Fi",
@@ -60,7 +60,7 @@
     },
     "ja": {
       "ブランド": "Orbitec",
-      "品名": "ナイトパップ 静かな夜の時間向けコンパクトなコンパニオンロボット犬",
+      "品名": "ナイトパップ ロボット犬",
       "仕上げ": "暗い金属のロボット犬、シアン灯",
       "主な特徴": "夜のコンパニオンロボット",
       "接続": "Wi-Fi",
@@ -68,7 +68,7 @@
     },
     "ko": {
       "브랜드": "Orbitec",
-      "품명": "나이트 펍 조용한 저녁 시간을 위한 컴팩트 반려 로봇 강아지",
+      "품명": "나이트 펍 로봇 강아지",
       "마감": "짙은 메탈 로봇 강아지, 시안 조명",
       "주요 특징": "밤의 동반 로봇",
       "연결": "Wi-Fi",
@@ -83,15 +83,15 @@
     "height": "210"
   },
   "seoTitle": {
-    "en": "Orbitec Night Pup · Dark robot dog with lit collar | Zivo Devices",
-    "zh": "Orbitec 夜色机器犬 · 青色发光项圈 | Zivo Devices",
-    "ja": "Orbitec ナイトパップ 光る首輪のロボット犬 | Zivo Devices",
-    "ko": "Orbitec 나이트 펍 빛나는 목걸이의 로봇 강아지 | Zivo Devices"
+    "en": "Orbitec Night Pup Robot Dog · Demo Store | ZivoCommerce",
+    "zh": "Orbitec Night Pup 夜色机器犬 · 演示商城 | ZivoCommerce",
+    "ja": "Orbitec ナイトパップ ロボット犬 · デモストア | ZivoCommerce",
+    "ko": "Orbitec 나이트 펍 로봇 강아지 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Cyan eyes and a glowing collar stand out against a dark shell. Compare Night Pup with its lighter companion, Day Pup.",
-    "zh": "青色眼睛与发光项圈在深色外壳上格外醒目。和浅色的日间机器犬放在一起，看看两种配色在灯下的区别。",
-    "ja": "ダークカラーのボディにシアンの目と光る首輪が映えます。明るい色のデイパップとの違いを見比べられます。",
-    "ko": "짙은 몸체 위로 청록색 눈과 목걸이 조명이 돋보입니다. 밝은 데이 펍과 두 가지 색감을 비교해 보세요."
+    "en": "Orbitec Night Pup Robot Dog in the ZivoCommerce demo store. Night companion robot. Browse photos, specifications and box contents.",
+    "zh": "在 ZivoCommerce 演示商城查看 Orbitec Night Pup 夜色机器犬。夜间陪伴机器人，可浏览多角度图片、规格和包装清单。",
+    "ja": "ZivoCommerce デモストアでOrbitecのナイトパップ ロボット犬を紹介。夜のコンパニオンロボット。商品写真、仕様、付属品を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Orbitec 나이트 펍 로봇 강아지 상품을 살펴보세요. 밤의 동반 로봇. 사진과 사양, 구성품을 확인하세요."
   }
 }

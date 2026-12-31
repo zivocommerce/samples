@@ -2,7 +2,7 @@
   "title": "이용약관",
   "slug": "terms-of-service",
   "language": "ko",
-  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>이용약관</h1><p>Zivo Devices는 데모 카탈로그입니다. 둘러보면 상품, 가격, 브랜드명을 샘플 데이터로 다루는 데 동의하게 됩니다.</p><h2>스토어 이용</h2><ul><li>상품, 브랜드, 저널을 둘러볼 수 있습니다</li><li>이 카탈로그를 실제 전자 소매점으로 제시해서는 안 됩니다</li><li>샘플 결제가 켜져 있어도 이 기기들의 실제 판매가 되지 않습니다</li></ul><p><a href=\"/post/terms-and-conditions\">이용 조건</a>과 <a href=\"/post/privacy-policy\">개인정보 처리방침</a>도 보세요.</p><figure><img src=\"zivo-block-imaging.jpg\" alt=\"이용약관\"></figure>",
+  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>이용약관</h1><p class=\"zivo-note\">Zivo Devices는 ZivoCommerce로 만든 가상 쇼핑몰입니다. 상품과 주문은 체험용이며 실제 판매나 배송은 이루어지지 않습니다.</p><p>Zivo Devices는 데모 카탈로그입니다. 둘러보면 상품, 가격, 브랜드명을 샘플 데이터로 다루는 데 동의하게 됩니다.</p><h2>스토어 이용</h2><ul><li>상품, 브랜드, 저널을 둘러볼 수 있습니다</li><li>이 카탈로그를 실제 전자 소매점으로 제시해서는 안 됩니다</li><li>샘플 결제가 켜져 있어도 이 기기들의 실제 판매가 되지 않습니다</li></ul><p><a href=\"/post/terms-and-conditions\">이용 조건</a>과 <a href=\"/post/privacy-policy\">개인정보 처리방침</a>도 보세요.</p><figure><img src=\"zivo-block-imaging.jpg\" alt=\"이용약관\"></figure>",
   "excerpt": "Zivo Devices 데모 카탈로그 이용을 위한 샘플 약관.",
   "categorySlug": "official",
   "coverImage": "zivo-block-imaging.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "데모 스토어 이용약관과 열람 규칙 | Zivo Devices",
-  "seoDescription": "가상 브랜드와 상품, 글을 둘러볼 때 적용되는 규칙과 모의 결제가 실제 거래로 이어지지 않는 이유를 설명합니다."
+  "seoTitle": "데모 스토어 이용약관과 열람 규칙 · 데모 스토어 | ZivoCommerce",
+  "seoDescription": "ZivoCommerce 데모 스토어. 가상 브랜드와 상품, 글을 둘러볼 때 적용되는 규칙과 모의 결제가 실제 거래로 이어지지 않는 이유를 설명합니다."
 }

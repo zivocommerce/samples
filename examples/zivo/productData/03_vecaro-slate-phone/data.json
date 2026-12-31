@@ -1,18 +1,18 @@
 {
   "name": {
-    "en": "Slate Phone Graphite Handset with Edge-to-Edge Quiet Display",
-    "zh": "岩板手机 石墨色直板手机 全面安静风格屏幕",
-    "ja": "スレートフォン 全面の静かな画面を持つグラファイト端末",
-    "ko": "슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰"
+    "en": "Slate Dual-Camera Phone",
+    "zh": "Slate 岩板双摄手机",
+    "ja": "スレート デュアルカメラスマートフォン",
+    "ko": "슬레이트 듀얼 카메라 스마트폰"
   },
   "slug": "vecaro-slate-phone",
   "description": {
-    "en": "Slate Phone is a dark dual-camera phone with a flat glass face and a matte back. It is the everyday device in the Vecaro set, next to the watch, ring, and audio.",
-    "zh": "岩板手机是深色双摄手机，正面平板玻璃，背面哑光。它是 Vecaro 套装里的日常设备，可与手表、戒指和音频搭配。",
-    "ja": "スレートフォンは暗いデュアルカメラの電話で、平面ガラスとマットな背面です。Vecaro セットの日常機で、時計、リング、オーディオと並べられます。",
-    "ko": "슬레이트 폰은 어두운 듀얼 카메라 휴대폰으로, 평면 유리와 무광 후면입니다. Vecaro 세트의 일상 기기이며 워치, 링, 오디오와 함께 둘 수 있습니다."
+    "en": "Two rear lenses sit side by side on a matte back, with a flat glass display on the front.",
+    "zh": "双摄横向排列在哑光背板上，正面是一整块平面玻璃，前置镜头开孔小巧。",
+    "ja": "マットな背面に二つのレンズを横に並べ、前面にはフラットなガラスを使いました。",
+    "ko": "무광 뒷면에 두 렌즈를 나란히 배치하고 앞면은 평평한 유리로 마감했습니다."
   },
-  "hasVariants": false,
+  "hasVariants": true,
   "variants": [
     {
       "sku": "VC-PHONE",
@@ -21,17 +21,192 @@
       },
       "salePrice": {},
       "stock": 37,
-      "attributes": {},
+      "attributes": {
+        "en": {
+          "Finish": "Graphite",
+          "Storage": "256 GB"
+        },
+        "zh": {
+          "外观": "石墨灰",
+          "存储容量": "256 GB"
+        },
+        "ja": {
+          "仕上げ": "グラファイト",
+          "ストレージ": "256 GB"
+        },
+        "ko": {
+          "마감": "그래파이트",
+          "저장 용량": "256 GB"
+        }
+      },
       "images": [
-        "vecaro-slate-phone-01.jpg"
+        "vecaro-slate-phone-01.jpg",
+        "vecaro-slate-phone-02.jpg",
+        "vecaro-slate-phone-03.jpg",
+        "vecaro-slate-phone-06.jpg"
+      ]
+    },
+    {
+      "sku": "VC-PHONE-512GB",
+      "price": {
+        "USD": "799"
+      },
+      "salePrice": {
+        "USD": "749"
+      },
+      "stock": 9,
+      "attributes": {
+        "en": {
+          "Finish": "Graphite",
+          "Storage": "512 GB"
+        },
+        "zh": {
+          "外观": "石墨灰",
+          "存储容量": "512 GB"
+        },
+        "ja": {
+          "仕上げ": "グラファイト",
+          "ストレージ": "512 GB"
+        },
+        "ko": {
+          "마감": "그래파이트",
+          "저장 용량": "512 GB"
+        }
+      },
+      "images": [
+        "vecaro-slate-phone-01.jpg",
+        "vecaro-slate-phone-02.jpg",
+        "vecaro-slate-phone-03.jpg",
+        "vecaro-slate-phone-06.jpg"
+      ]
+    },
+    {
+      "sku": "VC-PHONE-1TB",
+      "price": {
+        "USD": "999"
+      },
+      "salePrice": {},
+      "stock": 5,
+      "attributes": {
+        "en": {
+          "Finish": "Graphite",
+          "Storage": "1 TB"
+        },
+        "zh": {
+          "外观": "石墨灰",
+          "存储容量": "1 TB"
+        },
+        "ja": {
+          "仕上げ": "グラファイト",
+          "ストレージ": "1 TB"
+        },
+        "ko": {
+          "마감": "그래파이트",
+          "저장 용량": "1 TB"
+        }
+      },
+      "images": [
+        "vecaro-slate-phone-01.jpg",
+        "vecaro-slate-phone-02.jpg",
+        "vecaro-slate-phone-03.jpg",
+        "vecaro-slate-phone-06.jpg"
+      ]
+    },
+    {
+      "sku": "VC-PHONE-GLACIER-SILVER",
+      "price": {
+        "USD": "699"
+      },
+      "salePrice": {},
+      "stock": 14,
+      "attributes": {
+        "en": {
+          "Finish": "Glacier Silver",
+          "Storage": "256 GB"
+        },
+        "zh": {
+          "外观": "冰川银",
+          "存储容量": "256 GB"
+        },
+        "ja": {
+          "仕上げ": "グレイシャーシルバー",
+          "ストレージ": "256 GB"
+        },
+        "ko": {
+          "마감": "글레이셔 실버",
+          "저장 용량": "256 GB"
+        }
+      },
+      "images": [
+        "vecaro-slate-phone-05.jpg"
+      ]
+    },
+    {
+      "sku": "VC-PHONE-GLACIER-SILVER-512GB",
+      "price": {
+        "USD": "799"
+      },
+      "salePrice": {
+        "USD": "749"
+      },
+      "stock": 2,
+      "attributes": {
+        "en": {
+          "Finish": "Glacier Silver",
+          "Storage": "512 GB"
+        },
+        "zh": {
+          "外观": "冰川银",
+          "存储容量": "512 GB"
+        },
+        "ja": {
+          "仕上げ": "グレイシャーシルバー",
+          "ストレージ": "512 GB"
+        },
+        "ko": {
+          "마감": "글레이셔 실버",
+          "저장 용량": "512 GB"
+        }
+      },
+      "images": [
+        "vecaro-slate-phone-05.jpg"
+      ]
+    },
+    {
+      "sku": "VC-PHONE-GLACIER-SILVER-1TB",
+      "price": {
+        "USD": "999"
+      },
+      "salePrice": {},
+      "stock": 0,
+      "attributes": {
+        "en": {
+          "Finish": "Glacier Silver",
+          "Storage": "1 TB"
+        },
+        "zh": {
+          "外观": "冰川银",
+          "存储容量": "1 TB"
+        },
+        "ja": {
+          "仕上げ": "グレイシャーシルバー",
+          "ストレージ": "1 TB"
+        },
+        "ko": {
+          "마감": "글레이셔 실버",
+          "저장 용량": "1 TB"
+        }
+      },
+      "images": [
+        "vecaro-slate-phone-05.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Slate Phone Graphite Handset with Edge-to-Edge Quiet Display</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Dual rear cameras, flat display</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"Slate Phone Graphite Handset with Edge-to-Edge Quiet Display · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"Slate Phone Graphite Handset with Edge-to-Edge Quiet Display · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"Slate Phone Graphite Handset with Edge-to-Edge Quiet Display · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The camera island sits in the upper corner as a dark oval. The front camera is a small punch-hole, so the display stays almost uninterrupted.</p></section><section><h3>Everyday use</h3><p>The gallery shows the front, the back, and a paired view of two phones. Use it as the hub for the rest of the personal-device shelf.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Matte graphite glass and metal</td></tr><tr><th scope=\"row\">Connectivity</th><td>5G sample radio, Wi-Fi, Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Phone, cable, sample SIM tray tool</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">岩板手机 石墨色直板手机 全面安静风格屏幕</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">后置双摄，平面屏幕</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"岩板手机 石墨色直板手机 全面安静风格屏幕 · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"岩板手机 石墨色直板手机 全面安静风格屏幕 · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"岩板手机 石墨色直板手机 全面安静风格屏幕 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>相机模组是上角的深色椭圆。前置是小挖孔，屏幕几乎完整。</p></section><section><h3>使用场景</h3><p>图库展示正面、背面和双机并排。可作为个人设备架上的中心设备。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>哑光石墨玻璃与金属</td></tr><tr><th scope=\"row\">连接</th><td>样品 5G、Wi-Fi、蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>手机、线缆、样品取卡针</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">スレートフォン 全面の静かな画面を持つグラファイト端末</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">背面デュアルカメラ、平面ディスプレイ</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"スレートフォン 全面の静かな画面を持つグラファイト端末 · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"スレートフォン 全面の静かな画面を持つグラファイト端末 · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"スレートフォン 全面の静かな画面を持つグラファイト端末 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>カメラは上隅の暗い楕円です。前面は小さなパンチホールで、画面はほぼ途切れません。</p></section><section><h3>使用シーン</h3><p>ギャラリーは正面、背面、2台並びを見せます。パーソナル機器棚の中心として使えます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>マットなグラファイトガラスと金属</td></tr><tr><th scope=\"row\">接続</th><td>サンプル 5G、Wi-Fi、Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>電話、ケーブル、サンプル SIM ピン</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">후면 듀얼 카메라, 평면 디스플레이</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰 · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰 · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>카메라는 위쪽 모서리의 어두운 타원입니다. 전면은 작은 펀치홀이라 화면이 거의 끊기지 않습니다.</p></section><section><h3>사용 장면</h3><p>갤러리는 앞면, 뒷면, 두 대 나란히 둔 모습을 보여 줍니다. 개인 기기 선반의 중심으로 쓸 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>무광 그래파이트 유리와 메탈</td></tr><tr><th scope=\"row\">연결</th><td>샘플 5G, Wi-Fi, 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>휴대폰, 케이블, 샘플 유심 핀</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Slate Dual-Camera Phone</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Dual rear cameras, flat display</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"Slate Dual-Camera Phone · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"Slate Dual-Camera Phone · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"Slate Dual-Camera Phone · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Two rear lenses sit side by side on a matte back, with a flat glass display on the front.</p></section><section><h3>Everyday use</h3><p>Choose 256 GB for everyday apps, or step up to 512 GB or 1 TB to keep more video on hand.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Graphite / Glacier Silver</td></tr><tr><th scope=\"row\">Connectivity</th><td>5G, Wi-Fi, Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Phone, cable, SIM eject tool</td></tr><tr><th scope=\"row\">Storage</th><td>256 GB / 512 GB / 1 TB</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/vecaro-pebble-buds\">Pebble Wireless Earbuds</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Slate 岩板双摄手机</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">后置双摄，平面屏幕</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"Slate 岩板双摄手机 · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"Slate 岩板双摄手机 · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"Slate 岩板双摄手机 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>双摄横向排列在哑光背板上，正面是一整块平面玻璃，前置镜头开孔小巧。</p></section><section><h3>使用场景</h3><p>日常应用可选 256 GB。常把旅行视频留在手机里，可以考虑 512 GB 或 1 TB。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>石墨灰 / 冰川银</td></tr><tr><th scope=\"row\">连接</th><td>5G、Wi-Fi、蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>手机、线缆、取卡针</td></tr><tr><th scope=\"row\">存储容量</th><td>256 GB / 512 GB / 1 TB</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/vecaro-pebble-buds\">Pebble 卵石无线耳机</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">スレート デュアルカメラスマートフォン</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">背面デュアルカメラ、平面ディスプレイ</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"スレート デュアルカメラスマートフォン · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"スレート デュアルカメラスマートフォン · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"スレート デュアルカメラスマートフォン · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>マットな背面に二つのレンズを横に並べ、前面にはフラットなガラスを使いました。</p></section><section><h3>使用シーン</h3><p>普段のアプリには256 GB。旅の動画を手元に残すなら512 GBや1 TBも選べます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>グラファイト / グレイシャーシルバー</td></tr><tr><th scope=\"row\">接続</th><td>5G、Wi-Fi、Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>スマートフォン、ケーブル、SIMピン</td></tr><tr><th scope=\"row\">ストレージ</th><td>256 GB / 512 GB / 1 TB</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/vecaro-pebble-buds\">ペブル ワイヤレスイヤホン</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">슬레이트 듀얼 카메라 스마트폰</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">후면 듀얼 카메라, 평면 디스플레이</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"슬레이트 듀얼 카메라 스마트폰 · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"슬레이트 듀얼 카메라 스마트폰 · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"슬레이트 듀얼 카메라 스마트폰 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>무광 뒷면에 두 렌즈를 나란히 배치하고 앞면은 평평한 유리로 마감했습니다.</p></section><section><h3>사용 장면</h3><p>일상 앱 위주라면 256 GB, 여행 영상을 오래 보관한다면 512 GB나 1 TB를 고려해 보세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>그래파이트 / 글레이셔 실버</td></tr><tr><th scope=\"row\">연결</th><td>5G, Wi-Fi, 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>휴대폰, 케이블, 유심 핀</td></tr><tr><th scope=\"row\">저장 용량</th><td>256 GB / 512 GB / 1 TB</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/vecaro-pebble-buds\">페블 무선 이어버드</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "vecaro",
   "categorySlug": "personal",
@@ -46,35 +221,39 @@
   "specifications": {
     "en": {
       "Brand": "Vecaro",
-      "Product": "Slate Phone Graphite Handset with Edge-to-Edge Quiet Display",
-      "Finish": "Matte graphite glass and metal",
+      "Product": "Slate Dual-Camera Phone",
+      "Finish": "Graphite / Glacier Silver",
       "Key feature": "Dual rear cameras, flat display",
-      "Connectivity": "5G sample radio, Wi-Fi, Bluetooth",
-      "In the box": "Phone, cable, sample SIM tray tool"
+      "Connectivity": "5G, Wi-Fi, Bluetooth",
+      "In the box": "Phone, cable, SIM eject tool",
+      "Storage": "256 GB / 512 GB / 1 TB"
     },
     "zh": {
       "品牌": "Vecaro",
-      "品名": "岩板手机 石墨色直板手机 全面安静风格屏幕",
-      "外观": "哑光石墨玻璃与金属",
+      "品名": "Slate 岩板双摄手机",
+      "外观": "石墨灰 / 冰川银",
       "主要特点": "后置双摄，平面屏幕",
-      "连接": "样品 5G、Wi-Fi、蓝牙",
-      "包装": "手机、线缆、样品取卡针"
+      "连接": "5G、Wi-Fi、蓝牙",
+      "包装": "手机、线缆、取卡针",
+      "存储容量": "256 GB / 512 GB / 1 TB"
     },
     "ja": {
       "ブランド": "Vecaro",
-      "品名": "スレートフォン 全面の静かな画面を持つグラファイト端末",
-      "仕上げ": "マットなグラファイトガラスと金属",
+      "品名": "スレート デュアルカメラスマートフォン",
+      "仕上げ": "グラファイト / グレイシャーシルバー",
       "主な特徴": "背面デュアルカメラ、平面ディスプレイ",
-      "接続": "サンプル 5G、Wi-Fi、Bluetooth",
-      "同梱": "電話、ケーブル、サンプル SIM ピン"
+      "接続": "5G、Wi-Fi、Bluetooth",
+      "同梱": "スマートフォン、ケーブル、SIMピン",
+      "ストレージ": "256 GB / 512 GB / 1 TB"
     },
     "ko": {
       "브랜드": "Vecaro",
-      "품명": "슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰",
-      "마감": "무광 그래파이트 유리와 메탈",
+      "품명": "슬레이트 듀얼 카메라 스마트폰",
+      "마감": "그래파이트 / 글레이셔 실버",
       "주요 특징": "후면 듀얼 카메라, 평면 디스플레이",
-      "연결": "샘플 5G, Wi-Fi, 블루투스",
-      "구성": "휴대폰, 케이블, 샘플 유심 핀"
+      "연결": "5G, Wi-Fi, 블루투스",
+      "구성": "휴대폰, 케이블, 유심 핀",
+      "저장 용량": "256 GB / 512 GB / 1 TB"
     }
   },
   "currency": "USD",
@@ -85,15 +264,15 @@
     "height": "8"
   },
   "seoTitle": {
-    "en": "Vecaro Slate Phone · Graphite dual-camera phone | Zivo Devices",
-    "zh": "Vecaro 岩板手机 · 石墨色双摄手机 | Zivo Devices",
-    "ja": "Vecaro スレートフォン 背面デュアルカメラ搭載 | Zivo Devices",
-    "ko": "Vecaro 슬레이트 폰 듀얼 카메라 스마트폰 | Zivo Devices"
+    "en": "Vecaro Slate Dual-Camera Phone · Demo Store | ZivoCommerce",
+    "zh": "Vecaro Slate 岩板双摄手机 · 演示商城 | ZivoCommerce",
+    "ja": "Vecaro スレート デュアルカメラスマートフォン · デモストア | ZivoCommerce",
+    "ko": "Vecaro 슬레이트 듀얼 카메라 스마트폰 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Flat glass meets a matte graphite back on the Slate Phone. See the twin rear cameras and how the phone pairs visually with the Arc Watch.",
-    "zh": "正面是平整玻璃，翻到背面则是哑光石墨色与并排的双摄镜头。搭配同色系的弧面手表，看看两件随身设备的细节呼应。",
-    "ja": "フラットなガラス面とマットな背面の質感を写真で比較。背面には2つのカメラを備え、同系色の腕時計にもなじみます。",
-    "ko": "평평한 유리 앞면과 무광 그래파이트 뒷면의 질감을 살펴보세요. 후면에는 카메라 두 개를 배치했습니다."
+    "en": "Explore the Vecaro Slate Dual-Camera Phone in the ZivoCommerce demo store. Compare storage options and check the price and stock of each version.",
+    "zh": "在 ZivoCommerce 演示商城体验 Vecaro Slate 岩板双摄手机 商品页。比较不同容量的售价和库存，体验规格切换。",
+    "ja": "ZivoCommerce デモストアでVecaroのスレート デュアルカメラスマートフォンを紹介。容量別に価格と在庫を比較できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Vecaro 슬레이트 듀얼 카메라 스마트폰 상품 페이지를 둘러보세요. 저장 용량별 가격과 재고를 비교하세요."
   }
 }

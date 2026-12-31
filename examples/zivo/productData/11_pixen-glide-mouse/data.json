@@ -1,18 +1,18 @@
 {
   "name": {
-    "en": "Glide Mouse Lightweight Wireless Mouse with Quiet Everyday Clicks",
-    "zh": "滑行鼠标 轻量无线鼠标 日常点击安静顺滑",
-    "ja": "グライドマウス 静かなクリックの軽量ワイヤレスマウス",
-    "ko": "글라이드 마우스 조용한 클릭의 가벼운 무선 마우스"
+    "en": "Glide Wireless Mouse",
+    "zh": "Glide 滑行无线鼠标",
+    "ja": "グライド ワイヤレスマウス",
+    "ko": "글라이드 무선 마우스"
   },
   "slug": "pixen-glide-mouse",
   "description": {
-    "en": "Glide Mouse is a low wireless mouse in dark gray, shaped to sit quietly beside a keyboard. It is the Pixen pointer for a small desk.",
-    "zh": "滑行鼠标是深灰色低矮无线鼠标，安静地待在键盘旁边。它是 Pixen 给小桌面准备的指针设备。",
-    "ja": "グライドマウスはダークグレーの低いワイヤレスマウスで、キーボードの横に静かに置けます。小さな机向けの Pixen ポインターです。",
-    "ko": "글라이드 마우스는 다크 그레이의 낮은 무선 마우스로, 키보드 옆에 조용히 둘 수 있습니다. 작은 책상을 위한 Pixen 포인터입니다."
+    "en": "A shallow arch leads to a metal scroll wheel, with two buttons tucked along the side.",
+    "zh": "低弧度外壳向金属滚轮自然收拢，两枚侧键靠近拇指。",
+    "ja": "緩やかな曲面に金属のホイールを配し、親指の位置に二つのボタンを置きました。",
+    "ko": "완만한 곡선을 따라 금속 휠이 자리하고 엄지 쪽에 버튼 두 개가 있습니다."
   },
-  "hasVariants": false,
+  "hasVariants": true,
   "variants": [
     {
       "sku": "PX-MOUSE",
@@ -21,17 +21,57 @@
       },
       "salePrice": {},
       "stock": 23,
-      "attributes": {},
+      "attributes": {
+        "en": {
+          "Finish": "Graphite"
+        },
+        "zh": {
+          "外观": "石墨灰"
+        },
+        "ja": {
+          "仕上げ": "グラファイト"
+        },
+        "ko": {
+          "마감": "그래파이트"
+        }
+      },
       "images": [
-        "pixen-glide-mouse-01.jpg"
+        "pixen-glide-mouse-01.jpg",
+        "pixen-glide-mouse-02.jpg",
+        "pixen-glide-mouse-03.jpg"
+      ]
+    },
+    {
+      "sku": "PX-MOUSE-PORCELAIN-WHITE",
+      "price": {
+        "USD": "59"
+      },
+      "salePrice": {},
+      "stock": 23,
+      "attributes": {
+        "en": {
+          "Finish": "Porcelain White"
+        },
+        "zh": {
+          "外观": "瓷白"
+        },
+        "ja": {
+          "仕上げ": "ポーセリンホワイト"
+        },
+        "ko": {
+          "마감": "포슬린 화이트"
+        }
+      },
+      "images": [
+        "pixen-glide-mouse-05.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Glide Mouse Lightweight Wireless Mouse with Quiet Everyday Clicks</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Low wireless pointer</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-glide-mouse-01.jpg\" alt=\"Glide Mouse Lightweight Wireless Mouse with Quiet Everyday Clicks · 1\"></figure><figure><img src=\"pixen-glide-mouse-02.jpg\" alt=\"Glide Mouse Lightweight Wireless Mouse with Quiet Everyday Clicks · 2\"></figure><figure><img src=\"pixen-glide-mouse-03.jpg\" alt=\"Glide Mouse Lightweight Wireless Mouse with Quiet Everyday Clicks · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The shell is smooth and low, with a quiet click and a centered wheel. Two views in the gallery show the top and the side.</p></section><section><h3>Everyday use</h3><p>Use it with either Pixen keyboard. It does not need a large pad.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark gray matte shell</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth and USB receiver</td></tr><tr><th scope=\"row\">In the box</th><td>Mouse, receiver, cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">滑行鼠标 轻量无线鼠标 日常点击安静顺滑</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">低矮无线鼠标</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-glide-mouse-01.jpg\" alt=\"滑行鼠标 轻量无线鼠标 日常点击安静顺滑 · 1\"></figure><figure><img src=\"pixen-glide-mouse-02.jpg\" alt=\"滑行鼠标 轻量无线鼠标 日常点击安静顺滑 · 2\"></figure><figure><img src=\"pixen-glide-mouse-03.jpg\" alt=\"滑行鼠标 轻量无线鼠标 日常点击安静顺滑 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>外壳光滑低矮，按键安静，滚轮居中。图库用两个视角展示顶部和侧面。</p></section><section><h3>使用场景</h3><p>可搭配任意一款 Pixen 键盘，不需要很大的鼠标垫。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深灰哑光外壳</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙与 USB 接收器</td></tr><tr><th scope=\"row\">包装</th><td>鼠标、接收器、线缆</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">グライドマウス 静かなクリックの軽量ワイヤレスマウス</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">低いワイヤレスポインター</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-glide-mouse-01.jpg\" alt=\"グライドマウス 静かなクリックの軽量ワイヤレスマウス · 1\"></figure><figure><img src=\"pixen-glide-mouse-02.jpg\" alt=\"グライドマウス 静かなクリックの軽量ワイヤレスマウス · 2\"></figure><figure><img src=\"pixen-glide-mouse-03.jpg\" alt=\"グライドマウス 静かなクリックの軽量ワイヤレスマウス · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>シェルは滑らかで低く、クリックは静か、ホイールは中央です。ギャラリーは上面と側面を見せます。</p></section><section><h3>使用シーン</h3><p>どちらの Pixen キーボードとも使え、大きなパッドは不要です。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>ダークグレーのマットシェル</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth と USB レシーバー</td></tr><tr><th scope=\"row\">同梱</th><td>マウス、レシーバー、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">글라이드 마우스 조용한 클릭의 가벼운 무선 마우스</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">낮은 무선 포인터</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-glide-mouse-01.jpg\" alt=\"글라이드 마우스 조용한 클릭의 가벼운 무선 마우스 · 1\"></figure><figure><img src=\"pixen-glide-mouse-02.jpg\" alt=\"글라이드 마우스 조용한 클릭의 가벼운 무선 마우스 · 2\"></figure><figure><img src=\"pixen-glide-mouse-03.jpg\" alt=\"글라이드 마우스 조용한 클릭의 가벼운 무선 마우스 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>셸은 매끈하고 낮으며 클릭은 조용하고 휠은 가운데에 있습니다. 갤러리는 윗면과 옆면을 보여 줍니다.</p></section><section><h3>사용 장면</h3><p>어느 Pixen 키보드와도 쓸 수 있고 큰 패드가 필요 없습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>다크 그레이 무광 셸</td></tr><tr><th scope=\"row\">연결</th><td>블루투스와 USB 수신기</td></tr><tr><th scope=\"row\">구성</th><td>마우스, 수신기, 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Glide Wireless Mouse</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Low wireless pointer</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-glide-mouse-01.jpg\" alt=\"Glide Wireless Mouse · 1\"></figure><figure><img src=\"pixen-glide-mouse-02.jpg\" alt=\"Glide Wireless Mouse · 2\"></figure><figure><img src=\"pixen-glide-mouse-03.jpg\" alt=\"Glide Wireless Mouse · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>A shallow arch leads to a metal scroll wheel, with two buttons tucked along the side.</p></section><section><h3>Everyday use</h3><p>Pair over Bluetooth to keep a laptop port free or use the included USB receiver at your desk.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Graphite / Porcelain White</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth and USB receiver</td></tr><tr><th scope=\"row\">In the box</th><td>Mouse, receiver, cable</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/pixen-rail-keyboard\">Rail Low-Profile Keyboard</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Glide 滑行无线鼠标</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">低矮无线鼠标</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-glide-mouse-01.jpg\" alt=\"Glide 滑行无线鼠标 · 1\"></figure><figure><img src=\"pixen-glide-mouse-02.jpg\" alt=\"Glide 滑行无线鼠标 · 2\"></figure><figure><img src=\"pixen-glide-mouse-03.jpg\" alt=\"Glide 滑行无线鼠标 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>低弧度外壳向金属滚轮自然收拢，两枚侧键靠近拇指。</p></section><section><h3>使用场景</h3><p>出门时用蓝牙给笔记本留出接口，回到固定工位也可以使用随附的 USB 接收器。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>石墨灰 / 瓷白</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙与 USB 接收器</td></tr><tr><th scope=\"row\">包装</th><td>鼠标、接收器、线缆</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/pixen-rail-keyboard\">Rail 轨道薄型键盘</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">グライド ワイヤレスマウス</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">低いワイヤレスポインター</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-glide-mouse-01.jpg\" alt=\"グライド ワイヤレスマウス · 1\"></figure><figure><img src=\"pixen-glide-mouse-02.jpg\" alt=\"グライド ワイヤレスマウス · 2\"></figure><figure><img src=\"pixen-glide-mouse-03.jpg\" alt=\"グライド ワイヤレスマウス · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>緩やかな曲面に金属のホイールを配し、親指の位置に二つのボタンを置きました。</p></section><section><h3>使用シーン</h3><p>外出先ではBluetoothで端子を空け、机では付属のUSBレシーバーも使えます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>グラファイト / ポーセリンホワイト</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth と USB レシーバー</td></tr><tr><th scope=\"row\">同梱</th><td>マウス、レシーバー、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/pixen-rail-keyboard\">レール 薄型キーボード</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">글라이드 무선 마우스</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">낮은 무선 포인터</span></p><div class=\"zivo-gallery\"><figure><img src=\"pixen-glide-mouse-01.jpg\" alt=\"글라이드 무선 마우스 · 1\"></figure><figure><img src=\"pixen-glide-mouse-02.jpg\" alt=\"글라이드 무선 마우스 · 2\"></figure><figure><img src=\"pixen-glide-mouse-03.jpg\" alt=\"글라이드 무선 마우스 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>완만한 곡선을 따라 금속 휠이 자리하고 엄지 쪽에 버튼 두 개가 있습니다.</p></section><section><h3>사용 장면</h3><p>외출할 때는 블루투스로 노트북 단자를 비워 두고 책상에서는 동봉된 USB 수신기를 사용하세요.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>그래파이트 / 포슬린 화이트</td></tr><tr><th scope=\"row\">연결</th><td>블루투스와 USB 수신기</td></tr><tr><th scope=\"row\">구성</th><td>마우스, 수신기, 케이블</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/pixen-rail-keyboard\">레일 슬림 키보드</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "pixen",
   "categorySlug": "computing",
@@ -45,32 +85,32 @@
   "specifications": {
     "en": {
       "Brand": "Pixen",
-      "Product": "Glide Mouse Lightweight Wireless Mouse with Quiet Everyday Clicks",
-      "Finish": "Dark gray matte shell",
+      "Product": "Glide Wireless Mouse",
+      "Finish": "Graphite / Porcelain White",
       "Key feature": "Low wireless pointer",
       "Connectivity": "Bluetooth and USB receiver",
       "In the box": "Mouse, receiver, cable"
     },
     "zh": {
       "品牌": "Pixen",
-      "品名": "滑行鼠标 轻量无线鼠标 日常点击安静顺滑",
-      "外观": "深灰哑光外壳",
+      "品名": "Glide 滑行无线鼠标",
+      "外观": "石墨灰 / 瓷白",
       "主要特点": "低矮无线鼠标",
       "连接": "蓝牙与 USB 接收器",
       "包装": "鼠标、接收器、线缆"
     },
     "ja": {
       "ブランド": "Pixen",
-      "品名": "グライドマウス 静かなクリックの軽量ワイヤレスマウス",
-      "仕上げ": "ダークグレーのマットシェル",
+      "品名": "グライド ワイヤレスマウス",
+      "仕上げ": "グラファイト / ポーセリンホワイト",
       "主な特徴": "低いワイヤレスポインター",
       "接続": "Bluetooth と USB レシーバー",
       "同梱": "マウス、レシーバー、ケーブル"
     },
     "ko": {
       "브랜드": "Pixen",
-      "품명": "글라이드 마우스 조용한 클릭의 가벼운 무선 마우스",
-      "마감": "다크 그레이 무광 셸",
+      "품명": "글라이드 무선 마우스",
+      "마감": "그래파이트 / 포슬린 화이트",
       "주요 특징": "낮은 무선 포인터",
       "연결": "블루투스와 USB 수신기",
       "구성": "마우스, 수신기, 케이블"
@@ -84,15 +124,15 @@
     "height": "38"
   },
   "seoTitle": {
-    "en": "Pixen Glide · Quiet wireless mouse | Zivo Devices",
-    "zh": "Pixen 滑行鼠标 · 轻量静音无线鼠标 | Zivo Devices",
-    "ja": "Pixen グライドマウス 軽量静音ワイヤレス | Zivo Devices",
-    "ko": "Pixen 글라이드 마우스 저소음 무선 마우스 | Zivo Devices"
+    "en": "Pixen Glide Wireless Mouse · Demo Store | ZivoCommerce",
+    "zh": "Pixen Glide 滑行无线鼠标 · 演示商城 | ZivoCommerce",
+    "ja": "Pixen グライド ワイヤレスマウス · デモストア | ZivoCommerce",
+    "ko": "Pixen 글라이드 무선 마우스 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "Low curves and quiet clicks suit a shared workspace. The lightweight wireless body moves easily in the space beside a compact keyboard.",
-    "zh": "在共用工作区里，轻声点击更少打扰旁人。低矮的深灰色机身贴近桌面，搭配短键盘也能灵活移动。",
-    "ja": "静かなクリック音で共有デスクにも向く一台。背の低い軽量ボディはキーボード脇の限られた場所でも扱いやすい形です。",
-    "ko": "공용 책상에서 클릭 소리가 신경 쓰일 때 쓰기 좋은 마우스입니다. 낮고 가벼운 본체가 키보드 옆 좁은 공간에서도 잘 움직입니다."
+    "en": "Explore the Pixen Glide Wireless Mouse in the ZivoCommerce demo store. Switch colors to compare product photos and check availability.",
+    "zh": "在 ZivoCommerce 演示商城体验 Pixen Glide 滑行无线鼠标 商品页。切换配色，查看对应的商品图片与库存。",
+    "ja": "ZivoCommerce デモストアでPixenのグライド ワイヤレスマウスを紹介。色を切り替えて商品写真と在庫を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Pixen 글라이드 무선 마우스 상품 페이지를 둘러보세요. 색상별 사진과 재고를 확인하세요."
   }
 }

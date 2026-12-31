@@ -1,16 +1,16 @@
 {
   "name": {
-    "en": "Glow Lamp Soft Ambient Lamp for a Quiet Evening Room",
-    "zh": "氛围灯 柔和氛围灯 适合安静的晚间房间",
-    "ja": "グローランプ 静かな夜の部屋向けやわらかい間接照明ランプ",
-    "ko": "글로우 램프 조용한 저녁 방을 위한 부드러운 분위기 조명"
+    "en": "Glow Ambient Lamp",
+    "zh": "Glow 柔光氛围灯",
+    "ja": "グロー 間接照明",
+    "ko": "글로우 무드등"
   },
   "slug": "orbitec-glow-lamp",
   "description": {
-    "en": "Glow Lamp is a small home lamp with a white body and a color light ring under the top. It is the Orbitec light for a bedside or a quiet shelf.",
-    "zh": "氛围灯是白色小家居灯，顶部下方有一圈彩色光环。适合床头或安静的架子。",
-    "ja": "グローランプは白い本体と天面下のカラー光リングがある小さな家庭用ランプです。ベッドサイドや静かな棚向けです。",
-    "ko": "글로우 램프는 흰 바디와 윗면 아래 컬러 라이트 링이 있는 작은 가정용 조명입니다. 침대 옆이나 조용한 선반용입니다."
+    "en": "A narrow band of color circles the top of a softly lit white body.",
+    "zh": "白色灯身透出柔和的光，顶部一圈彩色光带沿圆角延伸。",
+    "ja": "白い本体から柔らかな光が透け、上部を細い色の帯が囲みます。",
+    "ko": "흰색 몸체에서 은은한 빛이 새어 나오고 위쪽에는 가는 색 띠가 둘러져 있습니다."
   },
   "hasVariants": false,
   "variants": [
@@ -23,15 +23,16 @@
       "stock": 41,
       "attributes": {},
       "images": [
-        "orbitec-glow-lamp-01.jpg"
+        "orbitec-glow-lamp-01.jpg",
+        "orbitec-glow-lamp-05.jpg"
       ]
     }
   ],
   "detailContent": {
-    "en": "<div><h2 class=\"zivo-text-center\">Glow Lamp Soft Ambient Lamp for a Quiet Evening Room</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Ambient lamp with a color ring</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-glow-lamp-01.jpg\" alt=\"Glow Lamp Soft Ambient Lamp for a Quiet Evening Room · 1\"></figure><figure><img src=\"orbitec-glow-lamp-02.jpg\" alt=\"Glow Lamp Soft Ambient Lamp for a Quiet Evening Room · 2\"></figure><figure><img src=\"orbitec-glow-lamp-03.jpg\" alt=\"Glow Lamp Soft Ambient Lamp for a Quiet Evening Room · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The lamp is a soft rounded block. A single front button keeps the control quiet. The color ring is the only bright accent.</p></section><section><h3>Everyday use</h3><p>Place it with Nook Speaker when the home shelf needs both light and sound.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>White housing, color light ring</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">In the box</th><td>Lamp, power cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
-    "zh": "<div><h2 class=\"zivo-text-center\">氛围灯 柔和氛围灯 适合安静的晚间房间</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">带彩色光环的氛围灯</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-glow-lamp-01.jpg\" alt=\"氛围灯 柔和氛围灯 适合安静的晚间房间 · 1\"></figure><figure><img src=\"orbitec-glow-lamp-02.jpg\" alt=\"氛围灯 柔和氛围灯 适合安静的晚间房间 · 2\"></figure><figure><img src=\"orbitec-glow-lamp-03.jpg\" alt=\"氛围灯 柔和氛围灯 适合安静的晚间房间 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>灯是柔和的圆角方块。正面只有一个按键，控制很安静。彩色光环是唯一的亮点。</p></section><section><h3>使用场景</h3><p>家居架需要光和声音时，可与角落音箱一起放。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>白色机身，彩色光环</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">包装</th><td>灯、电源线</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
-    "ja": "<div><h2 class=\"zivo-text-center\">グローランプ 静かな夜の部屋向けやわらかい間接照明ランプ</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">カラーリング付きアンビエントランプ</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-glow-lamp-01.jpg\" alt=\"グローランプ 静かな夜の部屋向けやわらかい間接照明ランプ · 1\"></figure><figure><img src=\"orbitec-glow-lamp-02.jpg\" alt=\"グローランプ 静かな夜の部屋向けやわらかい間接照明ランプ · 2\"></figure><figure><img src=\"orbitec-glow-lamp-03.jpg\" alt=\"グローランプ 静かな夜の部屋向けやわらかい間接照明ランプ · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>ランプは柔らかい角丸の塊です。正面のボタンは一つで、操作は静かです。カラーリングだけが明るいアクセントです。</p></section><section><h3>使用シーン</h3><p>家の棚に光と音が必要なときはヌックスピーカーと並べます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>白い筐体、カラー光リング</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">同梱</th><td>ランプ、電源ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
-    "ko": "<div><h2 class=\"zivo-text-center\">글로우 램프 조용한 저녁 방을 위한 부드러운 분위기 조명</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">컬러 링이 있는 앰비언트 램프</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-glow-lamp-01.jpg\" alt=\"글로우 램프 조용한 저녁 방을 위한 부드러운 분위기 조명 · 1\"></figure><figure><img src=\"orbitec-glow-lamp-02.jpg\" alt=\"글로우 램프 조용한 저녁 방을 위한 부드러운 분위기 조명 · 2\"></figure><figure><img src=\"orbitec-glow-lamp-03.jpg\" alt=\"글로우 램프 조용한 저녁 방을 위한 부드러운 분위기 조명 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>램프는 부드러운 둥근 블록입니다. 앞면 버튼은 하나라 조작이 조용합니다. 컬러 링만 밝은 포인트입니다.</p></section><section><h3>사용 장면</h3><p>집 선반에 빛과 소리가 필요하면 눅 스피커와 함께 둡니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>흰 하우징, 컬러 라이트 링</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">구성</th><td>램프, 전원 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+    "en": "<div><h2 class=\"zivo-text-center\">Glow Ambient Lamp</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Ambient lamp with a color ring</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-glow-lamp-01.jpg\" alt=\"Glow Ambient Lamp · 1\"></figure><figure><img src=\"orbitec-glow-lamp-02.jpg\" alt=\"Glow Ambient Lamp · 2\"></figure><figure><img src=\"orbitec-glow-lamp-03.jpg\" alt=\"Glow Ambient Lamp · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>A narrow band of color circles the top of a softly lit white body.</p></section><section><h3>Everyday use</h3><p>Set it beside a book on the nightstand where the glow can also reach the wall.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>White housing, color light ring</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">In the box</th><td>Lamp, power cable</td></tr></tbody></table><p class=\"zivo-note\">Explore next · <a href=\"/product/orbitec-nook-speaker\">Nook Wi-Fi Speaker</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">Glow 柔光氛围灯</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">带彩色光环的氛围灯</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-glow-lamp-01.jpg\" alt=\"Glow 柔光氛围灯 · 1\"></figure><figure><img src=\"orbitec-glow-lamp-02.jpg\" alt=\"Glow 柔光氛围灯 · 2\"></figure><figure><img src=\"orbitec-glow-lamp-03.jpg\" alt=\"Glow 柔光氛围灯 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>白色灯身透出柔和的光，顶部一圈彩色光带沿圆角延伸。</p></section><section><h3>使用场景</h3><p>在床头柜上给灯留出靠墙的位置，光线会落在墙面和手边的书封上。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>白色机身，彩色光环</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">包装</th><td>灯、电源线</td></tr></tbody></table><p class=\"zivo-note\">继续浏览 · <a href=\"/product/orbitec-nook-speaker\">Nook 角落无线音箱</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">グロー 間接照明</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">カラーリング付きアンビエントランプ</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-glow-lamp-01.jpg\" alt=\"グロー 間接照明 · 1\"></figure><figure><img src=\"orbitec-glow-lamp-02.jpg\" alt=\"グロー 間接照明 · 2\"></figure><figure><img src=\"orbitec-glow-lamp-03.jpg\" alt=\"グロー 間接照明 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>白い本体から柔らかな光が透け、上部を細い色の帯が囲みます。</p></section><section><h3>使用シーン</h3><p>ベッド脇の壁に近い場所に置けば、壁と本の表紙に明かりが広がります。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>白い筐体、カラー光リング</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">同梱</th><td>ランプ、電源ケーブル</td></tr></tbody></table><p class=\"zivo-note\">関連製品 · <a href=\"/product/orbitec-nook-speaker\">ヌック ワイヤレススピーカー</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">글로우 무드등</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">컬러 링이 있는 앰비언트 램프</span></p><div class=\"zivo-gallery\"><figure><img src=\"orbitec-glow-lamp-01.jpg\" alt=\"글로우 무드등 · 1\"></figure><figure><img src=\"orbitec-glow-lamp-02.jpg\" alt=\"글로우 무드등 · 2\"></figure><figure><img src=\"orbitec-glow-lamp-03.jpg\" alt=\"글로우 무드등 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>흰색 몸체에서 은은한 빛이 새어 나오고 위쪽에는 가는 색 띠가 둘러져 있습니다.</p></section><section><h3>사용 장면</h3><p>침대 옆 협탁에서 벽 가까이에 놓으면 벽과 책 표지에 빛이 번집니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>흰 하우징, 컬러 라이트 링</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi</td></tr><tr><th scope=\"row\">구성</th><td>램프, 전원 케이블</td></tr></tbody></table><p class=\"zivo-note\">관련 제품 · <a href=\"/product/orbitec-nook-speaker\">눅 무선 스피커</a></p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
   },
   "brandSlug": "orbitec",
   "categorySlug": "home",
@@ -44,7 +45,7 @@
   "specifications": {
     "en": {
       "Brand": "Orbitec",
-      "Product": "Glow Lamp Soft Ambient Lamp for a Quiet Evening Room",
+      "Product": "Glow Ambient Lamp",
       "Finish": "White housing, color light ring",
       "Key feature": "Ambient lamp with a color ring",
       "Connectivity": "Wi-Fi",
@@ -52,7 +53,7 @@
     },
     "zh": {
       "品牌": "Orbitec",
-      "品名": "氛围灯 柔和氛围灯 适合安静的晚间房间",
+      "品名": "Glow 柔光氛围灯",
       "外观": "白色机身，彩色光环",
       "主要特点": "带彩色光环的氛围灯",
       "连接": "Wi-Fi",
@@ -60,7 +61,7 @@
     },
     "ja": {
       "ブランド": "Orbitec",
-      "品名": "グローランプ 静かな夜の部屋向けやわらかい間接照明ランプ",
+      "品名": "グロー 間接照明",
       "仕上げ": "白い筐体、カラー光リング",
       "主な特徴": "カラーリング付きアンビエントランプ",
       "接続": "Wi-Fi",
@@ -68,7 +69,7 @@
     },
     "ko": {
       "브랜드": "Orbitec",
-      "품명": "글로우 램프 조용한 저녁 방을 위한 부드러운 분위기 조명",
+      "품명": "글로우 무드등",
       "마감": "흰 하우징, 컬러 라이트 링",
       "주요 특징": "컬러 링이 있는 앰비언트 램프",
       "연결": "Wi-Fi",
@@ -83,15 +84,15 @@
     "height": "168"
   },
   "seoTitle": {
-    "en": "Orbitec Glow · Bedside lamp with color ring | Zivo Devices",
-    "zh": "Orbitec 氛围灯 · 环形彩光床头灯 | Zivo Devices",
-    "ja": "Orbitec グローランプ 光の輪が浮かぶベッドサイド照明 | Zivo Devices",
-    "ko": "Orbitec 글로우 램프 원형 컬러 무드등 | Zivo Devices"
+    "en": "Orbitec Glow Ambient Lamp · Demo Store | ZivoCommerce",
+    "zh": "Orbitec Glow 柔光氛围灯 · 演示商城 | ZivoCommerce",
+    "ja": "Orbitec グロー 間接照明 · デモストア | ZivoCommerce",
+    "ko": "Orbitec 글로우 무드등 · 데모 스토어 | ZivoCommerce"
   },
   "seoDescription": {
-    "en": "A thin ring of color sits just below the white lamp top. Place it on a shelf or nightstand for a soft accent after dark.",
-    "zh": "白色灯顶下方藏着一圈彩光。夜里放在床头柜上，或摆进书架空格里，给房间的一角添一点柔和的颜色。",
-    "ja": "白いシェードのすぐ下に色のついた光の輪が浮かびます。本棚や枕元に柔らかな彩りを添える小さな照明です。",
-    "ko": "흰색 상단 아래로 가느다란 빛의 고리가 보입니다. 침대 옆이나 책장 한 칸에 두고 은은한 색감을 더해 보세요."
+    "en": "Orbitec Glow Ambient Lamp in the ZivoCommerce demo store. Ambient lamp with a color ring. Browse photos, specifications and box contents.",
+    "zh": "在 ZivoCommerce 演示商城查看 Orbitec Glow 柔光氛围灯。带彩色光环的氛围灯，可浏览多角度图片、规格和包装清单。",
+    "ja": "ZivoCommerce デモストアでOrbitecのグロー 間接照明を紹介。カラーリング付きアンビエントランプ。商品写真、仕様、付属品を確認できます。",
+    "ko": "ZivoCommerce 데모 스토어에서 Orbitec 글로우 무드등 상품을 살펴보세요. 컬러 링이 있는 앰비언트 램프. 사진과 사양, 구성품을 확인하세요."
   }
 }

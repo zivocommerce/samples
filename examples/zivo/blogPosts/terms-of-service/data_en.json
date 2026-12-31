@@ -2,7 +2,7 @@
   "title": "Terms of Service",
   "slug": "terms-of-service",
   "language": "en",
-  "content": "<p><em>Last updated: December 2026</em></p><h1>Terms of Service</h1><p>Zivo Devices is a demonstration catalog. By browsing, you agree to treat the listings, prices, and brand names as sample data.</p><h2>Use of the store</h2><ul><li>You may browse products, brands, and the journal</li><li>You may not present this catalog as a real electronics retailer</li><li>Sample checkout, if enabled, does not create a real sale of these devices</li></ul><p>See also <a href=\"/post/terms-and-conditions\">Terms and Conditions</a> and <a href=\"/post/privacy-policy\">Privacy Policy</a>.</p><figure><img src=\"zivo-block-imaging.jpg\" alt=\"Terms of Service\"></figure>",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>Terms of Service</h1><p class=\"zivo-note\">Zivo Devices is a fictional store built with ZivoCommerce. Products and orders are for demonstration only. Nothing will be shipped.</p><p>Zivo Devices is a demonstration catalog. By browsing, you agree to treat the listings, prices, and brand names as sample data.</p><h2>Use of the store</h2><ul><li>You may browse products, brands, and the journal</li><li>You may not present this catalog as a real electronics retailer</li><li>Sample checkout, if enabled, does not create a real sale of these devices</li></ul><p>See also <a href=\"/post/terms-and-conditions\">Terms and Conditions</a> and <a href=\"/post/privacy-policy\">Privacy Policy</a>.</p><figure><img src=\"zivo-block-imaging.jpg\" alt=\"Terms of Service\"></figure>",
   "excerpt": "Sample terms for browsing the Zivo Devices demo catalog.",
   "categorySlug": "official",
   "coverImage": "zivo-block-imaging.jpg",
@@ -11,6 +11,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-12-01T08:00:00.000Z",
-  "seoTitle": "Terms of use for browsing the demo store | Zivo Devices",
-  "seoDescription": "Review the rules for browsing fictional brands, products and articles, and why completing the demo checkout does not create a sale."
+  "seoTitle": "Terms of use for browsing the demo store · Demo Store | ZivoCommerce",
+  "seoDescription": "ZivoCommerce demo store. Review the rules for browsing fictional brands, products and articles, and why completing the demo checkout does not create a sale."
 }

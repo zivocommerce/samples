@@ -16,7 +16,7 @@ Allowed page keys: home, products, categories, brands, tags, blog, search, cart,
 
 | Field | Type or choices | Presence | Meaning |
 | --- | --- | --- | --- |
-| `pages.*.*.title` | string | Optional | Page title. The demo uses {siteName}. |
+| `pages.*.*.title` | string | Optional | Page title. The demo identifies ZivoCommerce explicitly. Use `{siteName}` to insert the configured store name. |
 | `pages.*.*.description` | string | Optional | Meta description. |
 
 ## Source check

@@ -2,8 +2,8 @@
   "title": "小さな部屋の机",
   "slug": "desk-for-a-small-room",
   "language": "ja",
-  "content": "<p>Zivo Devices はデモカタログです。このメモはジャーナルページが見本の机セットをどう語れるかを示します。</p><p>小さな部屋に深い作業机は不要です。<a href=\"/product/xyron-folio-laptop\">フォリオノート</a>は一日が始まるまで閉じて壁に立てられます。二画面が必要なときは <a href=\"/product/xyron-carry-display\">キャリーディスプレイ</a> を自立させ、作業後に畳みます。</p><h2>入力機器は静かに</h2><p><a href=\"/product/pixen-rail-keyboard\">レールキーボード</a>と <a href=\"/product/pixen-glide-mouse\">グライドマウス</a>は低く、机にノートを置く余地が残ります。通話があるときだけ <a href=\"/product/pixen-clip-webcam\">クリップウェブカム</a>と <a href=\"/product/pixen-stem-mic\">ステムマイク</a>を足します。</p><figure><img src=\"zivo-journal-desk.jpg\" alt=\"小さな部屋の机\"></figure><p>見本レイアウトの要点は余白です。コンピューター一台、追加画面一枚、面から降ろせる道具。</p>",
-  "excerpt": "フォリオノート、キャリーディスプレイ、Pixen キーボードが短い机を部屋を圧迫せずに分け合う方法。",
+  "content": "<p>小さな机を整えるときは、まず紙のノートを開きます。そこを空けておくと、二枚目の画面を置ける場所が見えてきます。</p><figure><img src=\"zivo-journal-desk.jpg\" alt=\"小さな部屋の机\"></figure><h2>毎日使うものから並べる</h2><p>正面に<a href=\"/product/xyron-folio-laptop\">フォリオノート</a>、利き手と反対側に<a href=\"/product/xyron-carry-display\">キャリーディスプレイ</a>を斜めに置きます。横の画面に資料を開き、機器を動かさずに二行ほどメモしてみましょう。</p><figure><img src=\"desk-for-a-small-room-detail.jpg\" alt=\"フォリオノート\"></figure><h2>通話が終わったら</h2><p><a href=\"/product/pixen-rail-keyboard\">レールキーボード</a>を少し奥に寄せ、<a href=\"/product/pixen-glide-mouse\">グライドマウス</a>を動かす幅を確保します。会議のときだけ<a href=\"/product/pixen-clip-webcam\">クリップウェブカム</a>を取り付け、手が当たらない位置に<a href=\"/product/pixen-stem-mic\">ステムマイク</a>を置きます。通話後は二つまとめて浅いトレーへ。</p><p class=\"zivo-note\">一日の終わりに、一つ動かすだけで食事の場所を作れるか試してみてください。</p>",
+  "excerpt": "小さな机を整えるときは、まず紙のノートを開きます。そこを空けておくと、二枚目の画面を置ける場所が見えてきます。",
   "categorySlug": "notes",
   "coverImage": "zivo-journal-desk.jpg",
   "tags": [
@@ -13,6 +13,6 @@
   ],
   "isPublished": true,
   "publishedAt": "2026-11-04T08:00:00.000Z",
-  "seoTitle": "小さな机に2画面を置く工夫 | Zivo Devices",
-  "seoDescription": "ノートPCと携帯モニターを並べ、マウスやメモの場所を残すためのキーボード配置を考えます。"
+  "seoTitle": "小さな机に2画面を置く工夫 · デモストア | ZivoCommerce",
+  "seoDescription": "ZivoCommerce デモストア。ノートPCと携帯モニターを並べ、マウスやメモの場所を残すためのキーボード配置を考えます。"
 }
