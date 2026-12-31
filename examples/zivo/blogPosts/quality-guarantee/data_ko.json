@@ -1,0 +1,16 @@
+{
+  "title": "품질 보증",
+  "slug": "quality-guarantee",
+  "language": "ko",
+  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>품질 보증</h1><p>이 데모의 각 상품은 해당 페이지의 제품 사진과 샘플 사양을 사용합니다. 보증 문구는 스토어가 품질 페이지를 보여 주기 위한 것이며, 실제 하드웨어의 유효 보증이 아닙니다.</p><h2>샘플 페이지가 약속하는 것</h2><ul><li>갤러리가 헤일로 헤드폰이나 글로우 램프처럼 이름 붙은 기기와 일치합니다</li><li>마감 옵션이 있으면 같은 상품 페이지에 남습니다</li><li>데모 배송이 손상되면 반품 경로는 문의에서 시작합니다</li></ul><figure><img src=\"zivo-block-imaging.jpg\" alt=\"품질 보증\"></figure>",
+  "excerpt": "데모 기기 카탈로그의 샘플 품질 안내.",
+  "categorySlug": "official",
+  "coverImage": "zivo-block-imaging.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "제품 사진과 색상, 품질 보증 범위 | Zivo Devices",
+  "seoDescription": "제품명에 따른 사진과 색상 표시, 파손 문의 절차를 예시로 설명합니다. 실제 하드웨어 보증은 제공하지 않습니다."
+}

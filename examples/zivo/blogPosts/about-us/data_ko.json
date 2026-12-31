@@ -1,0 +1,16 @@
+{
+  "title": "소개",
+  "slug": "about-us",
+  "language": "ko",
+  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>Zivo Devices 소개</h1><p>Zivo Devices는 완전한 카탈로그를 보여 주기 위한 전자 샘플 스토어입니다. 여섯 개의 가상 브랜드가 선반을 채웁니다. Vecaro는 개인 기기, Pixen은 크리에이터 책상, Xyron은 컴퓨터, Aeronix는 야외와 촬영, Nexvolt는 휴대용 게임기와 프로젝터, Orbitec는 홈 선반입니다.</p><h2>이 카탈로그는 무엇인가</h2><p>서른한 개 상품은 전시용입니다. 사진, 가격, 사양은 상품 페이지, 필터, 브랜드 페이지에 실제 분량을 주기 위해 있습니다. 이 가게에는 실제 판매가 없습니다.</p><h2>가게 구성</h2><ul><li>개인 기기: 워치, 링, 휴대폰</li><li>오디오: 헤드폰, 이어버드, 스피커, 데스크 마이크</li><li>컴퓨팅: 노트북, 태블릿, 디스플레이, 미니 PC, 저장장치, 충전기</li><li>이미징: 웹캠, 스틸 카메라, 액션 카메라, 바이저 카메라</li><li>플레이: 헤드셋, 드론, 컨트롤러, 휴대용 게임기, 프로젝터</li><li>홈: 램프, 스피커, 동반 로봇</li></ul><p>같은 기기의 짧은 메모는 <a href=\"/blog\">저널</a>, 연락은 <a href=\"/post/contact-us\">문의</a>로 보내 주세요.</p><figure><img src=\"zivo-carousel-laptop.jpg\" alt=\"소개\"></figure>",
+  "excerpt": "여섯 가상 브랜드와 서른한 전시 기기가 있는 전자 샘플 카탈로그.",
+  "categorySlug": "official",
+  "coverImage": "zivo-carousel-laptop.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "데모 스토어와 가상의 여섯 브랜드 소개 | Zivo Devices",
+  "seoDescription": "31가지 기기의 사진과 가격, 사양으로 제품 목록과 필터를 보여 주는 방식과 실제 판매가 없는 데모의 목적을 소개합니다."
+}

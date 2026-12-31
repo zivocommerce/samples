@@ -1,0 +1,17 @@
+{
+  "title": "Wear the Day",
+  "slug": "wear-the-day",
+  "language": "en",
+  "content": "<p>Zivo Devices is a demo catalog. This note walks through the Vecaro personal set.</p><p><a href=\"/product/vecaro-slate-phone\">Slate Phone</a> is the hub. <a href=\"/product/vecaro-arc-watch\">Arc Watch</a> keeps the day on the wrist, and <a href=\"/product/vecaro-loop-ring\">Loop Ring</a> stays on the hand when the wrist should stay free.</p><h2>Audio for the same day</h2><p><a href=\"/product/vecaro-pebble-buds\">Pebble Buds</a> cover a commute. <a href=\"/product/vecaro-halo-headphones\">Halo Headphones</a> take over when the desk session is longer.</p><figure><img src=\"zivo-journal-wear.jpg\" alt=\"Wear the Day\"></figure>",
+  "excerpt": "Arc Watch, Loop Ring, and Slate Phone as a quiet personal set from morning to night.",
+  "categorySlug": "notes",
+  "coverImage": "zivo-journal-wear.jpg",
+  "tags": [
+    "wearable",
+    "vecaro"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-02T08:00:00.000Z",
+  "seoTitle": "A day with a smartwatch, ring and phone | Zivo Devices",
+  "seoDescription": "Follow Arc Watch, Loop Ring and Slate Phone from the first notification to bedtime and see which tasks move off the phone."
+}

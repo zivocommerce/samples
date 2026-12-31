@@ -1,0 +1,17 @@
+{
+  "title": "より静かなつながる部屋",
+  "slug": "a-quieter-connected-room",
+  "language": "ja",
+  "content": "<p>Zivo Devices はデモカタログです。このメモは Orbitec のホーム棚を見ます。</p><p><a href=\"/product/orbitec-glow-lamp\">グローランプ</a>は明るい天井灯の代わりにカラーリングを置きます。<a href=\"/product/orbitec-nook-speaker\">ヌックスピーカー</a>はその横で静かに再生します。</p><h2>道具ではなくコンパニオン</h2><p><a href=\"/product/orbitec-buddy-robot\">バディロボット</a>は机のキャラクターです。<a href=\"/product/orbitec-night-pup\">ナイトパップ</a>と <a href=\"/product/orbitec-day-pup\">デイパップ</a>は同じ犬の二つの仕上げで、棚に夜と昼のコンパニオンを並べられます。</p><figure><img src=\"zivo-journal-home.jpg\" alt=\"より静かなつながる部屋\"></figure>",
+  "excerpt": "グローランプ、ヌックスピーカー、Orbitec のコンパニオンロボットを一つのホーム棚に。",
+  "categorySlug": "notes",
+  "coverImage": "zivo-journal-home.jpg",
+  "tags": [
+    "home",
+    "orbitec"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-16T08:00:00.000Z",
+  "seoTitle": "照明と音楽とロボットのある棚づくり | Zivo Devices",
+  "seoDescription": "ランプの光やスピーカーの布の質感を生かし、小さなロボットと並べても余白が残る棚を考えます。"
+}

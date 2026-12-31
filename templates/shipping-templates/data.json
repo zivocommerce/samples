@@ -1,0 +1,28 @@
+{
+  "templates": [
+    {
+      "name": "Sample standard shipping",
+      "type": "fixed",
+      "isActive": false,
+      "skus": [
+        "SAMPLE-MOUSE"
+      ],
+      "config": {
+        "default": {
+          "options": [
+            {
+              "name": "Standard",
+              "basePrice": 5,
+              "perItemPrice": 0,
+              "estimatedDays": 5,
+              "freeShippingQty": null,
+              "freeShippingAmount": null
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "pickupEnabled": false,
+  "pickupPoints": []
+}

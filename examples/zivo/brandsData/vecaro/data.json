@@ -1,0 +1,34 @@
+{
+  "name": {
+    "en": "Vecaro",
+    "zh": "Vecaro",
+    "ja": "Vecaro",
+    "ko": "Vecaro"
+  },
+  "slug": "vecaro",
+  "logo": "vecaro-logo.png",
+  "description": {
+    "en": "Vecaro designs the things you put on in the morning and set beside the bed at night. Slip on the Arc Watch and Loop Ring, then tuck the Slate Phone into a pocket. Pack the Pebble Buds for the train and save the Halo Headphones for a whole album at home. A muted graphite finish ties the collection together.",
+    "zh": "Vecaro 从早晨出门前戴上的小物做起。腕上的 Arc Watch、指间的 Loop Ring 和口袋里的 Slate Phone，是每天随身的三件套。搭车时带上小巧的 Pebble Buds，回家后换上 Halo Headphones，安静地听完一整张专辑。低调的石墨色贯穿整个系列。",
+    "ja": "朝に身につけ、夜はベッドの脇に置くもの。Vecaro はそんな道具を手がけています。腕には Arc Watch、指には Loop Ring、ポケットには Slate Phone。電車では Pebble Buds を、家でアルバムを通して聴くときは Halo Headphones を。落ち着いたグラファイトの色合いが共通しています。",
+    "ko": "Vecaro는 아침에 몸에 걸치고 밤에는 침대 곁에 내려놓는 물건을 만듭니다. 손목에는 Arc Watch, 손가락에는 Loop Ring, 주머니에는 Slate Phone이 자리합니다. 전철에서는 Pebble Buds로, 집에서 앨범 한 장을 들을 때는 Halo Headphones로 음악을 즐겨 보세요. 차분한 흑연빛이 제품 전체를 잇습니다."
+  },
+  "website": "",
+  "categoryNames": [
+    "Personal devices"
+  ],
+  "sortOrder": 100,
+  "isActive": true,
+  "seoTitle": {
+    "en": "Vecaro · Wearables and personal audio | Zivo Devices",
+    "zh": "Vecaro 智能穿戴与随身音频 | Zivo Devices",
+    "ja": "Vecaro ウェアラブルとイヤホン | Zivo Devices",
+    "ko": "Vecaro 웨어러블과 개인용 오디오 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Compare Arc Watch and Loop Ring for daily wear, then choose between the pocket-sized Pebble Buds and over-ear Halo headphones.",
+    "zh": "从腕上的 Arc 到指间的 Loop，比较两种佩戴方式。通勤听歌还可以在 Pebble 无线耳塞与 Halo 包耳式耳机之间选择。",
+    "ja": "腕時計と指輪の使い分けや、通勤に持ち出すイヤホンと耳を包むヘッドホンの違いを見比べられます。",
+    "ko": "아크 워치와 루프 링의 착용 방식을 비교하고 페블 이어버드와 헤일로 헤드폰 중 취향에 맞는 기기를 찾아보세요."
+  }
+}

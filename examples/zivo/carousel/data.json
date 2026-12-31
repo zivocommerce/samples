@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "zivo-computing",
+    "image": "zivo-carousel-computing.jpg",
+    "url": "/category/computing",
+    "position": "HOME",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "en",
+    "eyebrow": {
+      "en": "Computing"
+    },
+    "title": {
+      "en": "A desk that stays clear"
+    },
+    "subtitle": {
+      "en": "Tablets, keyboards, mice, and chargers for a small workspace. Keep the surface open, and give each tool a quiet place of its own."
+    },
+    "buttonText": {
+      "en": "Shop now"
+    }
+  },
+  {
+    "slug": "zivo-computing",
+    "image": "zivo-carousel-computing.jpg",
+    "url": "/category/computing",
+    "position": "HOME",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "zh",
+    "eyebrow": {
+      "zh": "电脑办公"
+    },
+    "title": {
+      "zh": "保持清爽的桌面"
+    },
+    "subtitle": {
+      "zh": "平板、键盘、鼠标和充电器，适合不大的工作角。桌面留白，每件工具都有自己的位置。"
+    },
+    "buttonText": {
+      "zh": "去看看"
+    }
+  },
+  {
+    "slug": "zivo-computing",
+    "image": "zivo-carousel-computing.jpg",
+    "url": "/category/computing",
+    "position": "HOME",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "ja",
+    "eyebrow": {
+      "ja": "パソコン"
+    },
+    "title": {
+      "ja": "すっきりした机"
+    },
+    "subtitle": {
+      "ja": "タブレット、キーボード、マウス、充電器。小さな作業スペース向け。天板は空けて、道具ごとに静かな置き場所を。"
+    },
+    "buttonText": {
+      "ja": "見てみる"
+    }
+  },
+  {
+    "slug": "zivo-computing",
+    "image": "zivo-carousel-computing.jpg",
+    "url": "/category/computing",
+    "position": "HOME",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "ko",
+    "eyebrow": {
+      "ko": "컴퓨팅"
+    },
+    "title": {
+      "ko": "단정한 책상"
+    },
+    "subtitle": {
+      "ko": "태블릿, 키보드, 마우스, 충전기. 작은 작업 공간용. 상판은 비워 두고, 도구마다 조용한 자리를 둡니다."
+    },
+    "buttonText": {
+      "ko": "보러 가기"
+    }
+  },
+  {
+    "slug": "zivo-audio",
+    "image": "zivo-carousel-audio.jpg",
+    "url": "/category/audio",
+    "position": "HOME",
+    "sortOrder": 1,
+    "isActive": true,
+    "locale": "en",
+    "eyebrow": {
+      "en": "Audio"
+    },
+    "title": {
+      "en": "Listen closer"
+    },
+    "subtitle": {
+      "en": "Headphones, speakers, earbuds, and a desk microphone. Sound that stays near you, without filling the whole room."
+    },
+    "buttonText": {
+      "en": "Shop now"
+    }
+  },
+  {
+    "slug": "zivo-audio",
+    "image": "zivo-carousel-audio.jpg",
+    "url": "/category/audio",
+    "position": "HOME",
+    "sortOrder": 1,
+    "isActive": true,
+    "locale": "zh",
+    "eyebrow": {
+      "zh": "音频"
+    },
+    "title": {
+      "zh": "听得更近"
+    },
+    "subtitle": {
+      "zh": "耳机、音箱、耳塞和桌面麦克风。声音靠近一些，不必充满整个房间。"
+    },
+    "buttonText": {
+      "zh": "去看看"
+    }
+  },
+  {
+    "slug": "zivo-audio",
+    "image": "zivo-carousel-audio.jpg",
+    "url": "/category/audio",
+    "position": "HOME",
+    "sortOrder": 1,
+    "isActive": true,
+    "locale": "ja",
+    "eyebrow": {
+      "ja": "オーディオ"
+    },
+    "title": {
+      "ja": "もっと近く聴く"
+    },
+    "subtitle": {
+      "ja": "ヘッドホン、スピーカー、イヤホン、デスクマイク。部屋全体を満たさず、音を近くに置く。"
+    },
+    "buttonText": {
+      "ja": "見てみる"
+    }
+  },
+  {
+    "slug": "zivo-audio",
+    "image": "zivo-carousel-audio.jpg",
+    "url": "/category/audio",
+    "position": "HOME",
+    "sortOrder": 1,
+    "isActive": true,
+    "locale": "ko",
+    "eyebrow": {
+      "ko": "오디오"
+    },
+    "title": {
+      "ko": "더 가까이 듣기"
+    },
+    "subtitle": {
+      "ko": "헤드폰, 스피커, 이어버드, 데스크 마이크. 방 전체를 채우지 않고, 소리를 가까이 둡니다."
+    },
+    "buttonText": {
+      "ko": "보러 가기"
+    }
+  },
+  {
+    "slug": "zivo-play",
+    "image": "zivo-carousel-play.jpg",
+    "url": "/category/play",
+    "position": "HOME",
+    "sortOrder": 2,
+    "isActive": true,
+    "locale": "en",
+    "eyebrow": {
+      "en": "Play"
+    },
+    "title": {
+      "en": "Play after hours"
+    },
+    "subtitle": {
+      "en": "A headset, a handheld, a drone, and a projector for the evening. Put the day down, and keep the room easy."
+    },
+    "buttonText": {
+      "en": "Shop now"
+    }
+  },
+  {
+    "slug": "zivo-play",
+    "image": "zivo-carousel-play.jpg",
+    "url": "/category/play",
+    "position": "HOME",
+    "sortOrder": 2,
+    "isActive": true,
+    "locale": "zh",
+    "eyebrow": {
+      "zh": "娱乐"
+    },
+    "title": {
+      "zh": "下班后的娱乐"
+    },
+    "subtitle": {
+      "zh": "头显、掌机、无人机和投影仪，留给晚上。把白天放下，房间仍然轻松。"
+    },
+    "buttonText": {
+      "zh": "去看看"
+    }
+  },
+  {
+    "slug": "zivo-play",
+    "image": "zivo-carousel-play.jpg",
+    "url": "/category/play",
+    "position": "HOME",
+    "sortOrder": 2,
+    "isActive": true,
+    "locale": "ja",
+    "eyebrow": {
+      "ja": "プレイ"
+    },
+    "title": {
+      "ja": "仕事のあとのプレイ"
+    },
+    "subtitle": {
+      "ja": "ヘッドセット、携帯ゲーム機、ドローン、プロジェクター。一日を置いて、部屋は軽いまま。"
+    },
+    "buttonText": {
+      "ja": "見てみる"
+    }
+  },
+  {
+    "slug": "zivo-play",
+    "image": "zivo-carousel-play.jpg",
+    "url": "/category/play",
+    "position": "HOME",
+    "sortOrder": 2,
+    "isActive": true,
+    "locale": "ko",
+    "eyebrow": {
+      "ko": "플레이"
+    },
+    "title": {
+      "ko": "퇴근 후의 플레이"
+    },
+    "subtitle": {
+      "ko": "헤드셋, 휴대용 게임기, 드론, 프로젝터. 하루를 내려놓고, 방은 가볍게 둡니다."
+    },
+    "buttonText": {
+      "ko": "보러 가기"
+    }
+  },
+  {
+    "slug": "zivo-home",
+    "image": "zivo-carousel-home.jpg",
+    "url": "/category/home",
+    "position": "HOME",
+    "sortOrder": 3,
+    "isActive": true,
+    "locale": "en",
+    "eyebrow": {
+      "en": "Home"
+    },
+    "title": {
+      "en": "A quieter room"
+    },
+    "subtitle": {
+      "en": "Lamps, speakers, and companion robots for a connected home. Soft light, low sound, and a shelf that stays calm."
+    },
+    "buttonText": {
+      "en": "Shop now"
+    }
+  },
+  {
+    "slug": "zivo-home",
+    "image": "zivo-carousel-home.jpg",
+    "url": "/category/home",
+    "position": "HOME",
+    "sortOrder": 3,
+    "isActive": true,
+    "locale": "zh",
+    "eyebrow": {
+      "zh": "家居"
+    },
+    "title": {
+      "zh": "更安静的房间"
+    },
+    "subtitle": {
+      "zh": "灯、音箱和陪伴机器人，给连在一起的家。光线柔一点，声音低一点，架子也保持安静。"
+    },
+    "buttonText": {
+      "zh": "去看看"
+    }
+  },
+  {
+    "slug": "zivo-home",
+    "image": "zivo-carousel-home.jpg",
+    "url": "/category/home",
+    "position": "HOME",
+    "sortOrder": 3,
+    "isActive": true,
+    "locale": "ja",
+    "eyebrow": {
+      "ja": "ホーム"
+    },
+    "title": {
+      "ja": "より静かな部屋"
+    },
+    "subtitle": {
+      "ja": "ランプ、スピーカー、コンパニオンロボット。光はやわらかく、音は小さく、棚は落ち着いたまま。"
+    },
+    "buttonText": {
+      "ja": "見てみる"
+    }
+  },
+  {
+    "slug": "zivo-home",
+    "image": "zivo-carousel-home.jpg",
+    "url": "/category/home",
+    "position": "HOME",
+    "sortOrder": 3,
+    "isActive": true,
+    "locale": "ko",
+    "eyebrow": {
+      "ko": "홈"
+    },
+    "title": {
+      "ko": "더 조용한 방"
+    },
+    "subtitle": {
+      "ko": "조명, 스피커, 반려 로봇. 빛은 부드럽게, 소리는 낮게, 선반은 차분하게."
+    },
+    "buttonText": {
+      "ko": "보러 가기"
+    }
+  }
+]

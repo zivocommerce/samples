@@ -1,0 +1,98 @@
+{
+  "name": {
+    "en": "Visor Camera Head-Mounted Camera for Hands-Free Daily Recording",
+    "zh": "头戴相机 头戴式相机 适合解放双手的日常记录",
+    "ja": "バイザーカメラ 手を使わず日常を残せるヘッドマウントカメラ",
+    "ko": "바이저 카메라 손을 쓰지 않고 일상을 기록하는 헤드 마운트 카메라"
+  },
+  "slug": "aeronix-visor-camera",
+  "description": {
+    "en": "Visor Camera is a head-worn camera with a dark visor band and a forward lens. It is for a first-person sample clip, a workshop, or a ride.",
+    "zh": "头戴相机是带深色头箍和前向镜头的头戴设备。适合第一视角样品短片、工作室或骑行。",
+    "ja": "バイザーカメラは暗いバイザーバンドと前向きレンズの頭部カメラです。一人称の見本クリップ、作業場、ライド向けです。",
+    "ko": "바이저 카메라는 어두운 바이저 밴드와 전방 렌즈의 헤드 카메라입니다. 1인칭 샘플 클립, 작업실, 라이딩용입니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "AX-VISOR",
+      "price": {
+        "USD": "329"
+      },
+      "salePrice": {},
+      "stock": 13,
+      "attributes": {},
+      "images": [
+        "aeronix-visor-camera-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Visor Camera Head-Mounted Camera for Hands-Free Daily Recording</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Hands-free sample camera</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-visor-camera-01.jpg\" alt=\"Visor Camera Head-Mounted Camera for Hands-Free Daily Recording · 1\"></figure><figure><img src=\"aeronix-visor-camera-02.jpg\" alt=\"Visor Camera Head-Mounted Camera for Hands-Free Daily Recording · 2\"></figure><figure><img src=\"aeronix-visor-camera-03.jpg\" alt=\"Visor Camera Head-Mounted Camera for Hands-Free Daily Recording · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The band keeps the lens at eye line without a handheld grip. The gallery shows the visor from the front and the side.</p></section><section><h3>Everyday use</h3><p>Use it when the journal needs a first-person view that Field Camera cannot hold.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark visor band</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi and USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Visor camera, cable, band pad</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">头戴相机 头戴式相机 适合解放双手的日常记录</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">免手持样品相机</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-visor-camera-01.jpg\" alt=\"头戴相机 头戴式相机 适合解放双手的日常记录 · 1\"></figure><figure><img src=\"aeronix-visor-camera-02.jpg\" alt=\"头戴相机 头戴式相机 适合解放双手的日常记录 · 2\"></figure><figure><img src=\"aeronix-visor-camera-03.jpg\" alt=\"头戴相机 头戴式相机 适合解放双手的日常记录 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>头箍把镜头保持在视线高度，不用手持。图库展示头戴正面和侧面。</p></section><section><h3>使用场景</h3><p>日志需要随行相机拿不住的第一视角时使用。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色头戴带</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi 与 USB-C</td></tr><tr><th scope=\"row\">包装</th><td>头戴相机、线缆、头箍垫</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">バイザーカメラ 手を使わず日常を残せるヘッドマウントカメラ</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ハンズフリーの見本カメラ</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-visor-camera-01.jpg\" alt=\"バイザーカメラ 手を使わず日常を残せるヘッドマウントカメラ · 1\"></figure><figure><img src=\"aeronix-visor-camera-02.jpg\" alt=\"バイザーカメラ 手を使わず日常を残せるヘッドマウントカメラ · 2\"></figure><figure><img src=\"aeronix-visor-camera-03.jpg\" alt=\"バイザーカメラ 手を使わず日常を残せるヘッドマウントカメラ · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>バンドがレンズを目の高さに保ち、手持ちは不要です。ギャラリーは正面と側面を見せます。</p></section><section><h3>使用シーン</h3><p>フィールドカメラでは持てない一人称がジャーナルに必要なときに使います。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いバイザーバンド</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi と USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>バイザーカメラ、ケーブル、バンドパッド</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">바이저 카메라 손을 쓰지 않고 일상을 기록하는 헤드 마운트 카메라</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">핸즈프리 샘플 카메라</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-visor-camera-01.jpg\" alt=\"바이저 카메라 손을 쓰지 않고 일상을 기록하는 헤드 마운트 카메라 · 1\"></figure><figure><img src=\"aeronix-visor-camera-02.jpg\" alt=\"바이저 카메라 손을 쓰지 않고 일상을 기록하는 헤드 마운트 카메라 · 2\"></figure><figure><img src=\"aeronix-visor-camera-03.jpg\" alt=\"바이저 카메라 손을 쓰지 않고 일상을 기록하는 헤드 마운트 카메라 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>밴드가 렌즈를 눈높이에 두고 손으로 들 필요가 없습니다. 갤러리는 앞면과 옆면을 보여 줍니다.</p></section><section><h3>사용 장면</h3><p>필드 카메라가 들 수 없는 1인칭이 저널에 필요할 때 사용합니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 바이저 밴드</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi와 USB-C</td></tr><tr><th scope=\"row\">구성</th><td>바이저 카메라, 케이블, 밴드 패드</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "aeronix",
+  "categorySlug": "imaging",
+  "tagSlugs": [
+    "travel",
+    "outdoor"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 190,
+  "specifications": {
+    "en": {
+      "Brand": "Aeronix",
+      "Product": "Visor Camera Head-Mounted Camera for Hands-Free Daily Recording",
+      "Finish": "Dark visor band",
+      "Key feature": "Hands-free sample camera",
+      "Connectivity": "Wi-Fi and USB-C",
+      "In the box": "Visor camera, cable, band pad"
+    },
+    "zh": {
+      "品牌": "Aeronix",
+      "品名": "头戴相机 头戴式相机 适合解放双手的日常记录",
+      "外观": "深色头戴带",
+      "主要特点": "免手持样品相机",
+      "连接": "Wi-Fi 与 USB-C",
+      "包装": "头戴相机、线缆、头箍垫"
+    },
+    "ja": {
+      "ブランド": "Aeronix",
+      "品名": "バイザーカメラ 手を使わず日常を残せるヘッドマウントカメラ",
+      "仕上げ": "暗いバイザーバンド",
+      "主な特徴": "ハンズフリーの見本カメラ",
+      "接続": "Wi-Fi と USB-C",
+      "同梱": "バイザーカメラ、ケーブル、バンドパッド"
+    },
+    "ko": {
+      "브랜드": "Aeronix",
+      "품명": "바이저 카메라 손을 쓰지 않고 일상을 기록하는 헤드 마운트 카메라",
+      "마감": "짙은 바이저 밴드",
+      "주요 특징": "핸즈프리 샘플 카메라",
+      "연결": "Wi-Fi와 USB-C",
+      "구성": "바이저 카메라, 케이블, 밴드 패드"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.19,
+  "dimensions": {
+    "length": "160",
+    "width": "180",
+    "height": "70"
+  },
+  "seoTitle": {
+    "en": "Aeronix Visor · Hands-free POV camera | Zivo Devices",
+    "zh": "Aeronix 头戴相机 · 第一视角拍摄 | Zivo Devices",
+    "ja": "Aeronix バイザーカメラ 一人称視点の撮影用 | Zivo Devices",
+    "ko": "Aeronix 바이저 카메라 1인칭 촬영용 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "The forward-facing lens sits on a headband, keeping both hands free to show a workshop technique from your own point of view.",
+    "zh": "镜头随头带固定在额前，双手可以继续操作工具。拍手作教程时，让观众从你的视角看清每个步骤。",
+    "ja": "ヘッドバンドの正面にレンズを配置。両手で道具を使いながら、自分の目線で作業の手順を記録できます。",
+    "ko": "헤드밴드 앞쪽 렌즈가 시선을 따라갑니다. 두 손으로 도구를 쓰면서 작업 과정을 내 시점으로 촬영하세요."
+  }
+}

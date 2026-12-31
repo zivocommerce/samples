@@ -1,0 +1,355 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / productData",
+  "type": "object",
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Stable key. Keep it unique within this collection."
+    },
+    "name": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "minProperties": 0,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "required": [
+        "en"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "description": "Localized names keyed by language. Include English for the sample checker."
+    },
+    "description": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "minProperties": 0,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "description": "Localized description."
+    },
+    "sortOrder": {
+      "type": "integer",
+      "description": "Display order.",
+      "default": 0
+    },
+    "seoTitle": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "minProperties": 0,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "description": "Localized search titles."
+    },
+    "seoDescription": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "minProperties": 0,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "description": "Localized search summaries."
+    },
+    "detailContent": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "minProperties": 0,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "description": "Localized product HTML. Use local filenames in img/ or detail/. The editor policy applies: no inline styles or custom id attributes."
+    },
+    "brandSlug": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Existing brand slug."
+    },
+    "categorySlug": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Existing product category slug."
+    },
+    "tagSlugs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "description": "Existing tag slugs."
+    },
+    "shippingTemplateName": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Exact existing shipping template name. An unknown name resolves to no ID."
+    },
+    "fulfillmentType": {
+      "type": "string",
+      "enum": [
+        "PHYSICAL",
+        "DIGITAL",
+        "EXTERNAL"
+      ],
+      "description": "Delivery method.",
+      "default": "PHYSICAL"
+    },
+    "hasVariants": {
+      "type": "boolean",
+      "description": "Show variant selection.",
+      "default": false
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sku": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Unique variant SKU. Also used by shipping assignments."
+          },
+          "price": {
+            "type": "object",
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^[0-9]+(?:\\.[0-9]+)?$"
+                }
+              ]
+            },
+            "minProperties": 1,
+            "propertyNames": {
+              "pattern": "^[A-Z]{3}$"
+            },
+            "description": "Nonnegative prices by three-letter currency. Include the product currency."
+          },
+          "salePrice": {
+            "type": "object",
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "string",
+                  "pattern": "^[0-9]+(?:\\.[0-9]+)?$"
+                }
+              ]
+            },
+            "minProperties": 0,
+            "propertyNames": {
+              "pattern": "^[A-Z]{3}$"
+            },
+            "description": "An empty map means no offer. A positive amount in the product currency creates a fixed-price offer in the default campaign."
+          },
+          "stock": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Inventory count.",
+            "default": 0
+          },
+          "soldIndividually": {
+            "type": "boolean",
+            "description": "Limit individual purchases.",
+            "default": false
+          },
+          "attributes": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              },
+              "minProperties": 0,
+              "propertyNames": {
+                "pattern": "\\S"
+              }
+            },
+            "minProperties": 0,
+            "propertyNames": {
+              "pattern": "\\S"
+            },
+            "description": "Language to attribute label/value pairs, e.g. {\"en\":{\"Finish\":\"Black\"}}.",
+            "default": {}
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "description": "Ordered filenames from img/, variants/ or variant/."
+          },
+          "externalLink": {
+            "type": "string",
+            "pattern": "^(?:https?://)?[^\\s:/?#]+(?::[0-9]+)?(?:[/?#]\\S*)?$",
+            "description": "Required for every EXTERNAL SKU. A bare host is normalized to HTTPS."
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "sku",
+          "price"
+        ]
+      },
+      "minItems": 1,
+      "description": "Include a SKU even for a single-option product."
+    },
+    "isPublished": {
+      "type": "boolean",
+      "description": "Product visibility.",
+      "default": false
+    },
+    "saleStartAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Sale start timestamp with timezone."
+    },
+    "specifications": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        }
+      },
+      "minProperties": 0,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "description": "Language to specification label/value pairs."
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$",
+      "description": "Three-letter currency code.",
+      "default": "USD"
+    },
+    "weight": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Nonnegative shipping weight."
+    },
+    "dimensions": {
+      "type": "object",
+      "properties": {
+        "length": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "string",
+              "pattern": "^[0-9]+(?:\\.[0-9]+)?$"
+            }
+          ],
+          "description": "Nonnegative length in the store’s units."
+        },
+        "width": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "string",
+              "pattern": "^[0-9]+(?:\\.[0-9]+)?$"
+            }
+          ],
+          "description": "Nonnegative width in the store’s units."
+        },
+        "height": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "string",
+              "pattern": "^[0-9]+(?:\\.[0-9]+)?$"
+            }
+          ],
+          "description": "Nonnegative height in the store’s units."
+        },
+        "depth": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "string",
+              "pattern": "^[0-9]+(?:\\.[0-9]+)?$"
+            }
+          ],
+          "description": "Nonnegative depth in the store’s units."
+        }
+      },
+      "additionalProperties": false,
+      "description": "Use length, width and height. Depth is accepted for older files. The product editor reads length, width and height."
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "fulfillmentType": {
+            "enum": [
+              "EXTERNAL"
+            ]
+          }
+        },
+        "required": [
+          "fulfillmentType"
+        ]
+      },
+      "then": {
+        "properties": {
+          "variants": {
+            "items": {
+              "required": [
+                "externalLink"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "required": [
+    "slug",
+    "name",
+    "variants"
+  ]
+}

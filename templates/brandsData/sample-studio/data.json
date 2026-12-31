@@ -1,0 +1,14 @@
+{
+  "name": {
+    "en": "Sample Studio"
+  },
+  "slug": "sample-studio",
+  "description": {
+    "en": "Designs for small desks."
+  },
+  "categoryNames": [
+    "Desk brands"
+  ],
+  "sortOrder": 10,
+  "isActive": true
+}

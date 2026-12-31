@@ -1,0 +1,16 @@
+{
+  "title": "이용 조건",
+  "slug": "terms-and-conditions",
+  "language": "ko",
+  "content": "<p><em>최근 업데이트: 2026년 12월</em></p><h1>이용 조건</h1><p>이 샘플 조건은 이용약관 옆에 있습니다. 결제가 켜져 있을 때 데모 주문을 어떻게 읽는지 설명합니다. USD 가격, 샘플 배송, 전시 상품으로 남는 목록입니다.</p><h2>가격과 재고</h2><p>아크 워치의 샘플 할인가처럼 세일 가격은 카탈로그 표시 값입니다. 재고 숫자는 상품 페이지용 샘플 재고입니다.</p><p>이용 규칙은 <a href=\"/post/terms-of-service\">이용약관</a>, 샘플 반품 기간은 <a href=\"/post/return-policy\">반품 정책</a>을 보세요.</p><figure><img src=\"zivo-carousel-laptop.jpg\" alt=\"이용 조건\"></figure>",
+  "excerpt": "Zivo Devices 데모 카탈로그의 샘플 주문 조건.",
+  "categorySlug": "official",
+  "coverImage": "zivo-carousel-laptop.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "주문 조건과 가격 및 재고 안내 | Zivo Devices",
+  "seoDescription": "달러 표시 가격과 할인, 재고 수량이 모의 주문에서 어떤 의미인지 설명하고 반품 정책을 안내합니다."
+}

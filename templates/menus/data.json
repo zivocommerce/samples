@@ -1,0 +1,24 @@
+{
+  "itemsByLanguage": {
+    "en": [
+      {
+        "id": "home",
+        "label": "Home",
+        "children": [],
+        "link": {
+          "type": "home"
+        },
+        "imageKey": null
+      },
+      {
+        "id": "products",
+        "label": "Products",
+        "children": [],
+        "link": {
+          "type": "products"
+        },
+        "imageKey": null
+      }
+    ]
+  }
+}

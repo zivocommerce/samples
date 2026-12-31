@@ -1,0 +1,99 @@
+{
+  "name": {
+    "en": "Fold Drone Compact Folding Drone with a Pocket-Size Travel Body",
+    "zh": "折叠无人机 紧凑折叠无人机 机身可收纳便于出行",
+    "ja": "フォールドドローン 持ち運びに便利なポケットサイズ折りたたみドローン",
+    "ko": "폴드 드론 주머니 크기로 접히는 휴대용 접이식 드론"
+  },
+  "slug": "aeronix-fold-drone",
+  "description": {
+    "en": "Fold Drone is a compact quadcopter with folding arms, a gimbal camera, and small status lights. It is the Aeronix flying camera for an open outdoor sample scene.",
+    "zh": "折叠无人机是紧凑四轴，机臂可折，带云台相机和小状态灯。它是 Aeronix 用于开阔户外样品场景的飞行相机。",
+    "ja": "フォールドドローンは折りたたみアーム、ジンバルカメラ、小さなステータス灯の小型クアッドです。開けた屋外の見本シーン向けの Aeronix 飛行カメラです。",
+    "ko": "폴드 드론은 접이식 암, 짐벌 카메라, 작은 상태등이 있는 소형 쿼드콥터입니다. 열린 야외 샘플 장면을 위한 Aeronix 비행 카메라입니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "AX-DRONE",
+      "price": {
+        "USD": "529"
+      },
+      "salePrice": {},
+      "stock": 38,
+      "attributes": {},
+      "images": [
+        "aeronix-fold-drone-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Fold Drone Compact Folding Drone with a Pocket-Size Travel Body</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Foldable drone with a gimbal camera</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-fold-drone-01.jpg\" alt=\"Fold Drone Compact Folding Drone with a Pocket-Size Travel Body · 1\"></figure><figure><img src=\"aeronix-fold-drone-02.jpg\" alt=\"Fold Drone Compact Folding Drone with a Pocket-Size Travel Body · 2\"></figure><figure><img src=\"aeronix-fold-drone-03.jpg\" alt=\"Fold Drone Compact Folding Drone with a Pocket-Size Travel Body · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>Arms fold along the body so the drone reads as a travel object, not a studio rig. The camera hangs under the nose on a small gimbal.</p></section><section><h3>Everyday use</h3><p>Fly it in the catalog story with Trail Camera when the day needs both ground and air views.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark folding airframe</td></tr><tr><th scope=\"row\">Connectivity</th><td>Radio link and Wi-Fi sample</td></tr><tr><th scope=\"row\">In the box</th><td>Drone, battery, spare props</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">折叠无人机 紧凑折叠无人机 机身可收纳便于出行</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">折叠无人机，带云台相机</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-fold-drone-01.jpg\" alt=\"折叠无人机 紧凑折叠无人机 机身可收纳便于出行 · 1\"></figure><figure><img src=\"aeronix-fold-drone-02.jpg\" alt=\"折叠无人机 紧凑折叠无人机 机身可收纳便于出行 · 2\"></figure><figure><img src=\"aeronix-fold-drone-03.jpg\" alt=\"折叠无人机 紧凑折叠无人机 机身可收纳便于出行 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>机臂沿机身折叠，看起来像出行物件，不是棚拍支架。相机挂在机头下方的小云台上。</p></section><section><h3>使用场景</h3><p>一天需要地面和空中视角时，可与运动相机一起写进目录故事。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色折叠机身</td></tr><tr><th scope=\"row\">连接</th><td>样品遥控链路与 Wi-Fi</td></tr><tr><th scope=\"row\">包装</th><td>无人机、电池、备用桨</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">フォールドドローン 持ち運びに便利なポケットサイズ折りたたみドローン</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ジンバルカメラ付き折りたたみドローン</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-fold-drone-01.jpg\" alt=\"フォールドドローン 持ち運びに便利なポケットサイズ折りたたみドローン · 1\"></figure><figure><img src=\"aeronix-fold-drone-02.jpg\" alt=\"フォールドドローン 持ち運びに便利なポケットサイズ折りたたみドローン · 2\"></figure><figure><img src=\"aeronix-fold-drone-03.jpg\" alt=\"フォールドドローン 持ち運びに便利なポケットサイズ折りたたみドローン · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>アームは本体に沿って畳め、スタジオリグではなく旅の道具に見えます。カメラは機首下の小さなジンバルにあります。</p></section><section><h3>使用シーン</h3><p>地上と空の両方が必要な日はトレイルカメラと一緒にカタログの話に出せます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い折りたたみ機体</td></tr><tr><th scope=\"row\">接続</th><td>見本の無線リンクと Wi-Fi</td></tr><tr><th scope=\"row\">同梱</th><td>ドローン、バッテリー、予備プロペラ</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">폴드 드론 주머니 크기로 접히는 휴대용 접이식 드론</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">짐벌 카메라가 있는 접이식 드론</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-fold-drone-01.jpg\" alt=\"폴드 드론 주머니 크기로 접히는 휴대용 접이식 드론 · 1\"></figure><figure><img src=\"aeronix-fold-drone-02.jpg\" alt=\"폴드 드론 주머니 크기로 접히는 휴대용 접이식 드론 · 2\"></figure><figure><img src=\"aeronix-fold-drone-03.jpg\" alt=\"폴드 드론 주머니 크기로 접히는 휴대용 접이식 드론 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>암은 바디를 따라 접혀 스튜디오 리그가 아니라 여행 물건처럼 보입니다. 카메라는 기수 아래 작은 짐벌에 있습니다.</p></section><section><h3>사용 장면</h3><p>땅과 하늘 시야가 모두 필요한 날에는 트레일 카메라와 함께 카탈로그 이야기에 넣을 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 접이식 기체</td></tr><tr><th scope=\"row\">연결</th><td>샘플 무선 링크와 Wi-Fi</td></tr><tr><th scope=\"row\">구성</th><td>드론, 배터리, 여분 프로펠러</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "aeronix",
+  "categorySlug": "play",
+  "tagSlugs": [
+    "travel",
+    "outdoor",
+    "new"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 310,
+  "specifications": {
+    "en": {
+      "Brand": "Aeronix",
+      "Product": "Fold Drone Compact Folding Drone with a Pocket-Size Travel Body",
+      "Finish": "Dark folding airframe",
+      "Key feature": "Foldable drone with a gimbal camera",
+      "Connectivity": "Radio link and Wi-Fi sample",
+      "In the box": "Drone, battery, spare props"
+    },
+    "zh": {
+      "品牌": "Aeronix",
+      "品名": "折叠无人机 紧凑折叠无人机 机身可收纳便于出行",
+      "外观": "深色折叠机身",
+      "主要特点": "折叠无人机，带云台相机",
+      "连接": "样品遥控链路与 Wi-Fi",
+      "包装": "无人机、电池、备用桨"
+    },
+    "ja": {
+      "ブランド": "Aeronix",
+      "品名": "フォールドドローン 持ち運びに便利なポケットサイズ折りたたみドローン",
+      "仕上げ": "暗い折りたたみ機体",
+      "主な特徴": "ジンバルカメラ付き折りたたみドローン",
+      "接続": "見本の無線リンクと Wi-Fi",
+      "同梱": "ドローン、バッテリー、予備プロペラ"
+    },
+    "ko": {
+      "브랜드": "Aeronix",
+      "품명": "폴드 드론 주머니 크기로 접히는 휴대용 접이식 드론",
+      "마감": "짙은 접이식 기체",
+      "주요 특징": "짐벌 카메라가 있는 접이식 드론",
+      "연결": "샘플 무선 링크와 Wi-Fi",
+      "구성": "드론, 배터리, 여분 프로펠러"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.249,
+  "dimensions": {
+    "length": "140",
+    "width": "180",
+    "height": "58"
+  },
+  "seoTitle": {
+    "en": "Aeronix Fold · Folding camera drone | Zivo Devices",
+    "zh": "Aeronix 折叠无人机 · 四轴云台航拍 | Zivo Devices",
+    "ja": "Aeronix フォールドドローン ジンバルカメラ付き | Zivo Devices",
+    "ko": "Aeronix 폴드 드론 짐벌 카메라 탑재 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Unfold four arms to film the landscape from above with a gimbal camera. Fold them back against the body for the trip home.",
+    "zh": "展开四条机臂，用云台相机从空中回望走过的路线。拍摄结束后把机臂折回机身两侧，方便装包返程。",
+    "ja": "4本のアームを開き、ジンバルカメラで空から景色を撮影。帰りはアームを折りたたんでバッグに収納できます。",
+    "ko": "네 개의 암을 펼쳐 지나온 길을 짐벌 카메라로 내려다보세요. 촬영을 마치면 암을 접어 가방에 넣을 수 있습니다."
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "slug": "sample-desk-slide",
+    "image": "zivo-carousel-computing.jpg",
+    "position": "HOME",
+    "locale": "en",
+    "title": {
+      "en": "Desk essentials"
+    },
+    "url": "/products",
+    "isActive": false
+  }
+]

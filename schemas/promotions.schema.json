@@ -1,0 +1,272 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / promotions",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "required": [
+          "en"
+        ],
+        "properties": {
+          "en": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "description": "Localized names keyed by language. Include English for the sample checker."
+      },
+      "slug": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+        "maxLength": 120,
+        "not": {
+          "const": "special-offers"
+        },
+        "description": "Unique item offer slug. special-offers is reserved."
+      },
+      "promotionType": {
+        "type": "string",
+        "enum": [
+          "ITEM_PERCENTAGE",
+          "ORDER_THRESHOLD"
+        ],
+        "description": "Choose a rule campaign or an order discount."
+      },
+      "discountType": {
+        "type": "string",
+        "enum": [
+          "FIXED_AMOUNT",
+          "PERCENTAGE"
+        ],
+        "description": "Threshold mode defaults to PERCENTAGE."
+      },
+      "discountValue": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "Threshold discount. Percentage cannot exceed 100."
+      },
+      "minOrderAmount": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "Positive qualifying order amount."
+      },
+      "variantRules": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "discountType": {
+              "type": "string",
+              "enum": [
+                "PERCENTAGE",
+                "FIXED_PRICE",
+                "FIXED_AMOUNT"
+              ],
+              "description": "Per-target calculation."
+            },
+            "discountValue": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Positive value. Percentages must be below 100."
+            }
+          },
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "discountType": {
+                    "enum": [
+                      "PERCENTAGE"
+                    ]
+                  }
+                },
+                "required": [
+                  "discountType"
+                ]
+              },
+              "then": {
+                "properties": {
+                  "discountValue": {
+                    "exclusiveMaximum": 100
+                  }
+                }
+              }
+            }
+          ],
+          "required": [
+            "discountType",
+            "discountValue"
+          ]
+        },
+        "minProperties": 1,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "description": "Map keyed by product:<slug> or an existing variant ID, not a SKU."
+      },
+      "productSlugs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "minItems": 0,
+        "description": "Required for item offers. Empty means storewide for threshold offers."
+      },
+      "startDate": {
+        "type": "string",
+        "format": "date-time",
+        "description": "Explicit start. Provide both dates together."
+      },
+      "endDate": {
+        "type": "string",
+        "format": "date-time",
+        "description": "Explicit end, later than start."
+      },
+      "startOffsetDays": {
+        "type": "number",
+        "description": "Days from import if dates are omitted.",
+        "default": -1
+      },
+      "endOffsetDays": {
+        "type": "number",
+        "description": "Days from import if dates are omitted.",
+        "default": 180
+      },
+      "priority": {
+        "type": "integer",
+        "description": "Campaign priority.",
+        "default": 0
+      },
+      "isActive": {
+        "type": "boolean",
+        "description": "Enable the record on creation.",
+        "default": true
+      }
+    },
+    "additionalProperties": false,
+    "dependencies": {
+      "startDate": [
+        "endDate"
+      ],
+      "endDate": [
+        "startDate"
+      ]
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "promotionType": {
+              "enum": [
+                "ITEM_PERCENTAGE"
+              ]
+            }
+          },
+          "required": [
+            "promotionType"
+          ]
+        },
+        "then": {
+          "required": [
+            "slug",
+            "variantRules",
+            "productSlugs"
+          ],
+          "properties": {
+            "productSlugs": {
+              "minItems": 1
+            }
+          },
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "discountType"
+                ]
+              },
+              {
+                "required": [
+                  "discountValue"
+                ]
+              },
+              {
+                "required": [
+                  "minOrderAmount"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "promotionType": {
+              "enum": [
+                "ORDER_THRESHOLD"
+              ]
+            }
+          },
+          "required": [
+            "promotionType"
+          ]
+        },
+        "then": {
+          "required": [
+            "discountValue",
+            "minOrderAmount"
+          ],
+          "not": {
+            "anyOf": [
+              {
+                "required": [
+                  "slug"
+                ]
+              },
+              {
+                "required": [
+                  "variantRules"
+                ]
+              }
+            ]
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "discountType": {
+                    "const": "PERCENTAGE"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "discountValue": {
+                    "maximum": 100
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "required": [
+      "name",
+      "promotionType"
+    ]
+  },
+  "minItems": 1
+}

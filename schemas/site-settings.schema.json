@@ -1,0 +1,85 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / site-settings",
+  "type": "object",
+  "properties": {
+    "site": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Fallback store name. Blank uses app defaults."
+        },
+        "url": {
+          "type": "string",
+          "description": "Public store URL. Blank uses app defaults. Trailing slashes are removed."
+        },
+        "names": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "minProperties": 0,
+          "propertyNames": {
+            "pattern": "\\S"
+          },
+          "description": "Localized store names. Missing maps become empty."
+        },
+        "tagline": {
+          "type": "string",
+          "description": "Only a nonblank tagline is written."
+        },
+        "cacheVersion": {
+          "type": "string",
+          "description": "Optional nonblank cache version string."
+        },
+        "emailFromName": {
+          "type": "string",
+          "description": "Legacy sender label. Not saved by this importer."
+        },
+        "emailFromAddress": {
+          "type": "string",
+          "description": "Legacy sender address. Not saved by this importer."
+        }
+      },
+      "additionalProperties": false,
+      "description": "Store identity and copy."
+    },
+    "assets": {
+      "type": "object",
+      "properties": {
+        "logo": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Main logo filename under img/. Missing values use theme assets."
+        },
+        "logoWhite": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Light logo filename under img/. Missing values use theme assets."
+        },
+        "favicon": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Site icon filename under img/. Missing values use theme assets."
+        }
+      },
+      "additionalProperties": false,
+      "description": "Brand images."
+    },
+    "email": {
+      "type": "object",
+      "properties": {
+        "imapEnabled": {
+          "type": "boolean",
+          "description": "Only true enables polling. Supplying an empty email object disables it.",
+          "default": false
+        }
+      },
+      "additionalProperties": false,
+      "description": "Mailbox switch. Omit this object to leave it unchanged."
+    }
+  },
+  "additionalProperties": false,
+  "minProperties": 1
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Play After Hours",
+  "slug": "play-after-hours",
+  "language": "en",
+  "content": "<p>Zivo Devices is a demo catalog. This note sets a sample evening with the play shelf.</p><p>Start with <a href=\"/product/nexvolt-mint-handheld\">Mint Handheld</a> or <a href=\"/product/nexvolt-pocket-handheld\">Pocket Handheld</a>. Add <a href=\"/product/nexvolt-pad-controller\">Pad Controller</a> when the game is better on a sofa. For a larger picture, <a href=\"/product/nexvolt-beam-projector\">Beam Projector</a> uses a blank wall.</p><h2>When the room should close in</h2><p><a href=\"/product/aeronix-room-headset\">Room Headset</a> is the Aeronix piece for a short session that does not need the projector.</p><figure><img src=\"zivo-journal-play.jpg\" alt=\"Play After Hours\"></figure>",
+  "excerpt": "Handhelds, a controller, a headset, and a projector for a sample evening at home.",
+  "categorySlug": "notes",
+  "coverImage": "zivo-journal-play.jpg",
+  "tags": [
+    "gaming",
+    "nexvolt",
+    "aeronix"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-09T08:00:00.000Z",
+  "seoTitle": "After work, a handheld or a big screen? | Zivo Devices",
+  "seoDescription": "From a quick solo round to a game everyone can watch, see when to reach for a handheld, headset, controller or projector."
+}

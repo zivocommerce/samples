@@ -1,0 +1,10 @@
+[
+  {
+    "name": {
+      "en": "Office"
+    },
+    "slug": "sample-office",
+    "color": "#384650",
+    "isActive": true
+  }
+]

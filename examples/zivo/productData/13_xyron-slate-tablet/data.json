@@ -1,0 +1,99 @@
+{
+  "name": {
+    "en": "Slate Tablet Lightweight Tablet with a Matte Graphite Back",
+    "zh": "岩板平板 轻量平板 哑光石墨色背板",
+    "ja": "スレートタブレット マットなグラファイト背面の軽量タブレット",
+    "ko": "슬레이트 태블릿 무광 그래파이트 후면의 가벼운 태블릿"
+  },
+  "slug": "xyron-slate-tablet",
+  "description": {
+    "en": "Slate Tablet is a dark tablet shown in a four-view gallery. It is the Xyron screen for reading, sketching, and a second display beside the laptop.",
+    "zh": "岩板平板是深色平板，图库用四视图展示。它是 Xyron 用来阅读、速写，以及放在笔记本旁边的第二块屏。",
+    "ja": "スレートタブレットは暗いタブレットで、ギャラリーは四方向です。読書、スケッチ、ノート横の二画面向けの Xyron 画面です。",
+    "ko": "슬레이트 태블릿은 어두운 태블릿이며 갤러리는 네 방향입니다. 읽기, 스케치, 노트북 옆 두 번째 화면을 위한 Xyron 화면입니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "XY-TAB",
+      "price": {
+        "USD": "449"
+      },
+      "salePrice": {
+        "USD": "399"
+      },
+      "stock": 34,
+      "attributes": {},
+      "images": [
+        "xyron-slate-tablet-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Slate Tablet Lightweight Tablet with a Matte Graphite Back</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Thin tablet, four-view gallery</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-slate-tablet-01.jpg\" alt=\"Slate Tablet Lightweight Tablet with a Matte Graphite Back · 1\"></figure><figure><img src=\"xyron-slate-tablet-02.jpg\" alt=\"Slate Tablet Lightweight Tablet with a Matte Graphite Back · 2\"></figure><figure><img src=\"xyron-slate-tablet-03.jpg\" alt=\"Slate Tablet Lightweight Tablet with a Matte Graphite Back · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The body is a single dark slab with a thin bezel. The gallery shows front, back, and paired angles.</p></section><section><h3>Everyday use</h3><p>Use it as a travel screen when Folio Laptop stays on the desk.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark glass and aluminum</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi and Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Tablet, USB-C cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">岩板平板 轻量平板 哑光石墨色背板</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">轻薄平板，四视图图库</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-slate-tablet-01.jpg\" alt=\"岩板平板 轻量平板 哑光石墨色背板 · 1\"></figure><figure><img src=\"xyron-slate-tablet-02.jpg\" alt=\"岩板平板 轻量平板 哑光石墨色背板 · 2\"></figure><figure><img src=\"xyron-slate-tablet-03.jpg\" alt=\"岩板平板 轻量平板 哑光石墨色背板 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>机身是一整块深色平板，边框很窄。图库展示正面、背面和组合角度。</p></section><section><h3>使用场景</h3><p>对开笔记本留在桌上时，可把它当作出行屏幕。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色玻璃与铝</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi 与蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>平板、USB-C 线</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">スレートタブレット マットなグラファイト背面の軽量タブレット</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">薄いタブレット、四面ギャラリー</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-slate-tablet-01.jpg\" alt=\"スレートタブレット マットなグラファイト背面の軽量タブレット · 1\"></figure><figure><img src=\"xyron-slate-tablet-02.jpg\" alt=\"スレートタブレット マットなグラファイト背面の軽量タブレット · 2\"></figure><figure><img src=\"xyron-slate-tablet-03.jpg\" alt=\"スレートタブレット マットなグラファイト背面の軽量タブレット · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>本体は一枚の暗い板で、ベゼルは細いです。ギャラリーは正面、背面、組み合わせを見せます。</p></section><section><h3>使用シーン</h3><p>フォリオノートを机に残すときは移動用画面として使えます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いガラスとアルミ</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi と Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>タブレット、USB-C ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">슬레이트 태블릿 무광 그래파이트 후면의 가벼운 태블릿</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">얇은 태블릿, 네 방향 갤러리</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-slate-tablet-01.jpg\" alt=\"슬레이트 태블릿 무광 그래파이트 후면의 가벼운 태블릿 · 1\"></figure><figure><img src=\"xyron-slate-tablet-02.jpg\" alt=\"슬레이트 태블릿 무광 그래파이트 후면의 가벼운 태블릿 · 2\"></figure><figure><img src=\"xyron-slate-tablet-03.jpg\" alt=\"슬레이트 태블릿 무광 그래파이트 후면의 가벼운 태블릿 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>본체는 하나의 어두운 판이고 베젤은 얇습니다. 갤러리는 앞면, 뒷면, 조합 각도를 보여 줍니다.</p></section><section><h3>사용 장면</h3><p>폴리오 노트북을 책상에 둘 때는 이동용 화면으로 쓸 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 유리와 알루미늄</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi와 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>태블릿, USB-C 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "xyron",
+  "categorySlug": "computing",
+  "tagSlugs": [
+    "travel"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 100,
+  "specifications": {
+    "en": {
+      "Brand": "Xyron",
+      "Product": "Slate Tablet Lightweight Tablet with a Matte Graphite Back",
+      "Finish": "Dark glass and aluminum",
+      "Key feature": "Thin tablet, four-view gallery",
+      "Connectivity": "Wi-Fi and Bluetooth",
+      "In the box": "Tablet, USB-C cable"
+    },
+    "zh": {
+      "品牌": "Xyron",
+      "品名": "岩板平板 轻量平板 哑光石墨色背板",
+      "外观": "深色玻璃与铝",
+      "主要特点": "轻薄平板，四视图图库",
+      "连接": "Wi-Fi 与蓝牙",
+      "包装": "平板、USB-C 线"
+    },
+    "ja": {
+      "ブランド": "Xyron",
+      "品名": "スレートタブレット マットなグラファイト背面の軽量タブレット",
+      "仕上げ": "暗いガラスとアルミ",
+      "主な特徴": "薄いタブレット、四面ギャラリー",
+      "接続": "Wi-Fi と Bluetooth",
+      "同梱": "タブレット、USB-C ケーブル"
+    },
+    "ko": {
+      "브랜드": "Xyron",
+      "품명": "슬레이트 태블릿 무광 그래파이트 후면의 가벼운 태블릿",
+      "마감": "짙은 유리와 알루미늄",
+      "주요 특징": "얇은 태블릿, 네 방향 갤러리",
+      "연결": "Wi-Fi와 블루투스",
+      "구성": "태블릿, USB-C 케이블"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.49,
+  "dimensions": {
+    "length": "248",
+    "width": "178",
+    "height": "6"
+  },
+  "seoTitle": {
+    "en": "Xyron Slate · Lightweight tablet for reading | Zivo Devices",
+    "zh": "Xyron 岩板平板 · 轻量阅读与速写平板 | Zivo Devices",
+    "ja": "Xyron スレートタブレット 読書とスケッチに | Zivo Devices",
+    "ko": "Xyron 슬레이트 태블릿 독서와 스케치용 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Keep a reference open beside your laptop, then take the same tablet to the sofa for a sketch or a few pages of reading.",
+    "zh": "办公时把参考资料放在笔记本旁边，休息时拿到沙发上读几页书、画张草图。图库还能看到石墨色背板的哑光质感。",
+    "ja": "パソコンの横で資料を開き、休憩にはソファで読書やスケッチを。背面は落ち着いたマット仕上げです。",
+    "ko": "노트북 옆에서 참고 자료를 열어 두고 쉬는 시간에는 소파로 가져가 책을 읽거나 스케치해 보세요."
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / shipping-templates",
+  "type": "object",
+  "properties": {
+    "templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Template name used for matching."
+          },
+          "description": {
+            "type": "string",
+            "description": "Shipping method notes."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "fixed",
+              "quantity_based",
+              "weight"
+            ],
+            "description": "Calculation method.",
+            "default": "fixed"
+          },
+          "isActive": {
+            "type": "boolean",
+            "description": "Enable the record on creation.",
+            "default": true
+          },
+          "skus": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "description": "Existing variant SKUs. Whitespace and duplicates are removed."
+          },
+          "config": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "options": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "pattern": "\\S",
+                        "description": "Carrier or service name. Missing names fall back to the first carrier."
+                      },
+                      "basePrice": {
+                        "type": "number",
+                        "minimum": 0,
+                        "description": "Base fee."
+                      },
+                      "perItemPrice": {
+                        "type": "number",
+                        "minimum": 0,
+                        "description": "Incremental item fee."
+                      },
+                      "estimatedDays": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "description": "Delivery estimate in days. Known carriers can supply a default."
+                      },
+                      "freeShippingQty": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "minimum": 0,
+                        "description": "Quantity threshold or null."
+                      },
+                      "freeShippingAmount": {
+                        "type": [
+                          "number",
+                          "null"
+                        ],
+                        "minimum": 0,
+                        "description": "Order amount threshold or null."
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "basePrice",
+                      "perItemPrice"
+                    ]
+                  },
+                  "minItems": 1,
+                  "description": "Available services for this region."
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "options"
+              ]
+            },
+            "minProperties": 1,
+            "propertyNames": {
+              "pattern": "\\S"
+            },
+            "description": "Country code or default to region. Required for new templates."
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "config"
+        ]
+      },
+      "minItems": 0,
+      "description": "Use [] for pickup only."
+    },
+    "pickupEnabled": {
+      "type": "boolean",
+      "description": "Only true changes the global switch. False does not disable existing pickup."
+    },
+    "pickupPoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Location name."
+          },
+          "code": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Optional duplicate key."
+          },
+          "phone": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Contact number."
+          },
+          "country": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Country code, uppercased."
+          },
+          "province": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Province or state."
+          },
+          "city": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "City."
+          },
+          "district": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "District."
+          },
+          "addressLine1": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Street address."
+          },
+          "addressLine2": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Additional address."
+          },
+          "postalCode": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Postal code including leading zeros."
+          },
+          "businessHours": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Opening times."
+          },
+          "instructions": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Collection instructions."
+          },
+          "isActive": {
+            "type": "boolean",
+            "description": "Enable the record on creation.",
+            "default": true
+          },
+          "sortOrder": {
+            "type": "integer",
+            "description": "Defaults to the zero-based position."
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "country",
+          "addressLine1"
+        ]
+      },
+      "minItems": 0,
+      "description": "Pickup locations. Duplicate code or name/address/country combinations are skipped."
+    }
+  },
+  "additionalProperties": false,
+  "anyOf": [
+    {
+      "properties": {
+        "templates": {
+          "minItems": 1
+        }
+      }
+    },
+    {
+      "required": [
+        "pickupPoints"
+      ],
+      "properties": {
+        "pickupPoints": {
+          "minItems": 1
+        }
+      }
+    }
+  ],
+  "required": [
+    "templates"
+  ]
+}

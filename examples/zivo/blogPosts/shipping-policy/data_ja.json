@@ -1,0 +1,16 @@
+{
+  "title": "配送ポリシー",
+  "slug": "shipping-policy",
+  "language": "ja",
+  "content": "<p><em>最終更新：2026年12月</em></p><h1>配送ポリシー</h1><p>Zivo Devices デモストアは決済確認のため見本配送を使います。通常の見本配送は $12、注文が $200 を超えると通常配送は無料です。速達の見本配送は $28 です。</p><h2>受け取り</h2><p>見本カウンターはロサンゼルスの 100 Demo Street です。時間は月曜から土曜、10:00–18:00。住所は架空です。</p><h2>配送対象</h2><p>ループリングからフォールドドローンまで、カタログの物理商品は同じ見本テンプレートを使います。短い案内は <a href=\"/post/orders-shipping\">注文と配送</a> へ。</p><figure><img src=\"zivo-block-desk.jpg\" alt=\"配送ポリシー\"></figure>",
+  "excerpt": "デモカタログの見本送料と受け取り案内。",
+  "categorySlug": "official",
+  "coverImage": "zivo-block-desk.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "配送料・送料無料の条件と店頭受取 | Zivo Devices",
+  "seoDescription": "通常配送12ドル、速達28ドル、200ドル以上で通常配送無料となる例と、架空の受取窓口の営業時間を案内します。"
+}

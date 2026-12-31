@@ -1,0 +1,64 @@
+[
+  {
+    "name": {
+      "en": "Official",
+      "zh": "官方",
+      "ja": "公式",
+      "ko": "공식"
+    },
+    "slug": "official",
+    "fullPath": "/blog/official",
+    "description": {
+      "en": "Get to know Zivo Devices and find the right place to ask a question. Before ordering, read how shipping and returns work. If you have a question about a product, the contact guide explains what to include in your message. You’ll also find our privacy policy and terms of service here.",
+      "zh": "在这里了解 Zivo Devices，也可以找到联系店铺的方式。下单前，先看看配送流程和退货条件。咨询商品时，联系指南会告诉你留言时该附上哪些信息。隐私政策和服务条款也收录在这里。",
+      "ja": "Zivo Devices の紹介とお問い合わせ先をまとめました。ご注文前には配送の流れや返品の条件をご確認ください。商品についてのご相談は、お問い合わせの際に必要な情報をご案内しています。プライバシーポリシーと利用規約もこちらからご覧いただけます。",
+      "ko": "Zivo Devices 소개와 문의 방법을 한곳에 모았습니다. 주문 전에는 배송 절차와 반품 조건을 확인해 보세요. 제품이 궁금하다면 문의 안내에서 메시지에 어떤 정보를 적어야 하는지 알아볼 수 있습니다. 개인정보 처리방침과 이용약관도 여기에서 확인하세요."
+    },
+    "image": "zivo-blog-official.jpg",
+    "sortOrder": 200,
+    "isActive": true,
+    "seoTitle": {
+      "en": "Official store guides and policies | Zivo Devices",
+      "zh": "官方指南、联系方式与店铺政策 | Zivo Devices",
+      "ja": "公式ストアガイドと各種規約 | Zivo Devices",
+      "ko": "공식 스토어 안내와 이용 정책 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "Find contact details, follow a demo order from cart to delivery options and check the store’s return, privacy and service terms.",
+      "zh": "从联系店铺到查询模拟订单，这里汇集配送、自提、退货和质量说明，也可查阅隐私政策与服务条款。",
+      "ja": "お問い合わせ先やデモ注文の手順、配送と返品の条件、個人情報の取り扱いを案内します。",
+      "ko": "문의 방법과 데모 주문 절차부터 배송, 반품 조건 및 개인정보 처리 안내까지 한곳에서 확인하세요."
+    }
+  },
+  {
+    "name": {
+      "en": "Notes",
+      "zh": "短记",
+      "ja": "ノート",
+      "ko": "노트"
+    },
+    "slug": "notes",
+    "fullPath": "/blog/notes",
+    "description": {
+      "en": "How much desk do you really need? Which camera will you actually take on a walk? These short reads start with everyday questions, from choosing a wearable to setting up a game night. Step inside a small workspace or see what shares a shelf in an Orbitec room.",
+      "zh": "书桌到底要多大才够用？出门散步时，哪台相机才是你愿意随手带上的？这些短文从日常问题出发，聊聊怎么选穿戴设备、如何安排游戏之夜，也带你看看小房间里的工作区和摆着 Orbitec 设备的书架。",
+      "ja": "机はどれくらいの広さが必要でしょう。散歩に持ち出したくなるカメラはどれでしょう。日々の疑問から始まる短い読み物です。身につける機器の選び方やゲームを楽しむ夜の準備、小さな仕事場や Orbitec のある棚を紹介します。",
+      "ko": "책상은 얼마나 넓어야 할까요? 산책길에 선뜻 챙기게 되는 카메라는 어떤 걸까요? 일상의 질문에서 시작하는 짧은 글을 모았습니다. 웨어러블을 고르는 법과 게임 모임 준비부터 작은 작업실과 Orbitec 기기가 놓인 선반까지 둘러보세요."
+    },
+    "image": "zivo-blog-journal.jpg",
+    "sortOrder": 180,
+    "isActive": true,
+    "seoTitle": {
+      "en": "Field notes on choosing and using tech | Zivo Devices",
+      "zh": "数码生活笔记与设备搭配 | Zivo Devices",
+      "ja": "機器選びと暮らしのコラム | Zivo Devices",
+      "ko": "일상 속 기기 선택과 활용 노트 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "Five short reads on fitting a desk into a small room, choosing a travel camera, wearing tech and making time for games at home.",
+      "zh": "五篇短文聊聊小书桌怎么摆、散步带什么相机、穿戴设备如何分工，以及下班后的客厅和家居角落。",
+      "ja": "小さな机の配置や散歩に持っていくカメラ、身につける機器、家での遊び方を5本のコラムで紹介します。",
+      "ko": "작은 책상 배치와 산책용 카메라 선택, 웨어러블 활용법과 퇴근 후 거실에서 보내는 시간을 다섯 편에 담았습니다."
+    }
+  }
+]

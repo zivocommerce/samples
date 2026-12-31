@@ -1,0 +1,16 @@
+{
+  "title": "Terms and Conditions",
+  "slug": "terms-and-conditions",
+  "language": "en",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>Terms and Conditions</h1><p>These sample conditions sit beside the Terms of Service. They describe how a demo order would be read if checkout is enabled: prices in USD, sample shipping, and listings that remain display products.</p><h2>Prices and availability</h2><p>Sale prices, such as the sample markdown on Arc Watch, are catalog display values. Stock numbers are sample inventory for the product page.</p><p>Read <a href=\"/post/terms-of-service\">Terms of Service</a> for browsing rules and <a href=\"/post/return-policy\">Return Policy</a> for the sample return window.</p><figure><img src=\"zivo-carousel-laptop.jpg\" alt=\"Terms and Conditions\"></figure>",
+  "excerpt": "Sample order conditions for the Zivo Devices demo catalog.",
+  "categorySlug": "official",
+  "coverImage": "zivo-carousel-laptop.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "Order terms for prices, stock and discounts | Zivo Devices",
+  "seoDescription": "Understand what USD prices, promotional discounts and stock figures mean during demo checkout and how they relate to the return policy."
+}

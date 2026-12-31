@@ -1,0 +1,88 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / tags",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "slug": {
+        "type": "string",
+        "pattern": "\\S",
+        "description": "Stable key. Keep it unique within this collection."
+      },
+      "name": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "required": [
+          "en"
+        ],
+        "properties": {
+          "en": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "description": "Localized names keyed by language. Include English for the sample checker."
+      },
+      "description": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "description": "Localized description."
+      },
+      "sortOrder": {
+        "type": "integer",
+        "description": "Display order.",
+        "default": 0
+      },
+      "isActive": {
+        "type": "boolean",
+        "description": "Enable the record on creation.",
+        "default": true
+      },
+      "seoTitle": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "description": "Localized search titles."
+      },
+      "seoDescription": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "description": "Localized search summaries."
+      },
+      "color": {
+        "type": "string",
+        "description": "Display color, for example #384650."
+      }
+    },
+    "additionalProperties": false,
+    "required": [
+      "name",
+      "slug"
+    ]
+  },
+  "minItems": 1
+}

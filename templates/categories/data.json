@@ -1,0 +1,13 @@
+[
+  {
+    "name": {
+      "en": "Desk accessories"
+    },
+    "slug": "sample-desk",
+    "description": {
+      "en": "A sample collection for your store."
+    },
+    "sortOrder": 10,
+    "isActive": true
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "name": {
+      "en": "Save $3 on $15"
+    },
+    "promotionType": "ORDER_THRESHOLD",
+    "discountType": "FIXED_AMOUNT",
+    "discountValue": 3,
+    "minOrderAmount": 15,
+    "productSlugs": [
+      "desk-mouse"
+    ],
+    "startOffsetDays": 0,
+    "endOffsetDays": 30,
+    "isActive": false
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "title": "プライバシーポリシー",
+  "slug": "privacy-policy",
+  "language": "ja",
+  "content": "<p><em>最終更新：2026年12月</em></p><h1>プライバシーポリシー</h1><p>この見本ポリシーは、Zivo Devices デモストアがデータの扱いをどう書けるかを示します。カタログは展示用です。デモ決済が有効な場合も、注文の流れを見せるために必要な情報だけを使います。</p><h2>デモ注文が集めうるもの</h2><ul><li>見本注文の氏名、メール、配送先</li><li>店を動かすための端末とブラウザ情報</li><li>お問い合わせページからのメッセージ</li></ul><h2>使い方</h2><p>見本データはアカウント、カート、注文ページの表示に使い、販売しません。このデモのプライバシーについては <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a> へ。</p><figure><img src=\"zivo-block-audio.jpg\" alt=\"プライバシーポリシー\"></figure>",
+  "excerpt": "Zivo Devices デモストアの見本プライバシー案内。",
+  "categorySlug": "official",
+  "coverImage": "zivo-block-audio.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "プライバシーポリシーとデモ注文の情報 | Zivo Devices",
+  "seoDescription": "注文時の名前や配送先、ブラウザー情報、お問い合わせ内容をデモストアでどう扱うか説明します。"
+}

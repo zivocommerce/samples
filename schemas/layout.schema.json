@@ -1,0 +1,152 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / layout",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "slug": {
+        "type": "string",
+        "pattern": "\\S",
+        "description": "Stable key. Keep it unique within this collection."
+      },
+      "locale": {
+        "type": "string",
+        "pattern": "\\S",
+        "description": "Enabled content language. Use one row per language."
+      },
+      "position": {
+        "type": "string",
+        "enum": [
+          "BLOCK",
+          "PAGE_HERO",
+          "CTA"
+        ],
+        "description": "Feature block, page header or footer band."
+      },
+      "image": {
+        "type": "string",
+        "pattern": "\\S",
+        "description": "Filename in the pack’s img/ folder."
+      },
+      "url": {
+        "type": "string",
+        "description": "Destination URL or internal path."
+      },
+      "sortOrder": {
+        "type": "integer",
+        "description": "Display order.",
+        "default": 0
+      },
+      "isActive": {
+        "type": "boolean",
+        "description": "Enable the record on creation.",
+        "default": true
+      },
+      "startDate": {
+        "type": "string",
+        "format": "date-time",
+        "description": "Start of visibility."
+      },
+      "endDate": {
+        "type": "string",
+        "format": "date-time",
+        "description": "End of visibility."
+      },
+      "eyebrow": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "description": "Small heading."
+      },
+      "title": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "description": "Main heading."
+      },
+      "subtitle": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "description": "Supporting copy."
+      },
+      "buttonText": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "minProperties": 0,
+        "propertyNames": {
+          "pattern": "\\S"
+        },
+        "description": "Action label."
+      },
+      "backgroundColor": {
+        "type": "string",
+        "pattern": "^#(?:[A-Fa-f0-9]{3}|[A-Fa-f0-9]{6})$",
+        "description": "Hex color on PAGE_HERO and CTA only."
+      }
+    },
+    "additionalProperties": false,
+    "required": [
+      "slug",
+      "locale",
+      "position"
+    ],
+    "anyOf": [
+      {
+        "required": [
+          "image"
+        ]
+      },
+      {
+        "required": [
+          "backgroundColor"
+        ]
+      }
+    ],
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "position": {
+              "enum": [
+                "BLOCK"
+              ]
+            }
+          },
+          "required": [
+            "position"
+          ]
+        },
+        "then": {
+          "required": [
+            "image"
+          ],
+          "not": {
+            "required": [
+              "backgroundColor"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "minItems": 1
+}

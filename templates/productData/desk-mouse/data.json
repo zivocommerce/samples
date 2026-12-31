@@ -1,0 +1,36 @@
+{
+  "name": {
+    "en": "Wireless desk mouse"
+  },
+  "slug": "desk-mouse",
+  "description": {
+    "en": "Wireless desk mouse"
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "SAMPLE-MOUSE",
+      "price": {
+        "USD": "18"
+      },
+      "stock": 20,
+      "attributes": {},
+      "images": [
+        "pixen-glide-mouse-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<p>Wireless desk mouse</p>"
+  },
+  "isPublished": false,
+  "fulfillmentType": "PHYSICAL",
+  "currency": "USD",
+  "sortOrder": 10,
+  "categorySlug": "sample-desk",
+  "brandSlug": "sample-studio",
+  "weight": 0.25,
+  "tagSlugs": [
+    "sample-office"
+  ]
+}

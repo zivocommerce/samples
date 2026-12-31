@@ -1,0 +1,82 @@
+[
+  {
+    "name": {
+      "en": "Personal devices",
+      "zh": "个人设备",
+      "ja": "パーソナルデバイス",
+      "ko": "개인 기기"
+    },
+    "description": {
+      "en": "Watches, rings, phones, and headphones.",
+      "zh": "手表、戒指、手机和耳机。",
+      "ja": "時計、リング、電話、ヘッドホン。",
+      "ko": "시계, 반지, 휴대폰, 헤드폰."
+    },
+    "sortOrder": 100,
+    "isActive": true
+  },
+  {
+    "name": {
+      "en": "Creator gear",
+      "zh": "创作者装备",
+      "ja": "クリエイター機材",
+      "ko": "크리에이터 장비"
+    },
+    "description": {
+      "en": "Microphones, cameras, and input devices.",
+      "zh": "麦克风、相机和输入设备。",
+      "ja": "マイク、カメラ、入力機器。",
+      "ko": "마이크, 카메라, 입력 기기."
+    },
+    "sortOrder": 90,
+    "isActive": true
+  },
+  {
+    "name": {
+      "en": "Desk and compute",
+      "zh": "桌面与计算",
+      "ja": "デスクとコンピュート",
+      "ko": "데스크와 컴퓨트"
+    },
+    "description": {
+      "en": "Computers, displays, and storage.",
+      "zh": "电脑、显示器和存储。",
+      "ja": "コンピューター、ディスプレイ、ストレージ。",
+      "ko": "컴퓨터, 디스플레이, 저장장치."
+    },
+    "sortOrder": 80,
+    "isActive": true
+  },
+  {
+    "name": {
+      "en": "Capture and play",
+      "zh": "拍摄与娱乐",
+      "ja": "撮影とプレイ",
+      "ko": "촬영과 플레이"
+    },
+    "description": {
+      "en": "Drones, action cameras, headsets, and handhelds.",
+      "zh": "无人机、运动相机、头显和掌机。",
+      "ja": "ドローン、アクションカメラ、ヘッドセット、携帯ゲーム機。",
+      "ko": "드론, 액션 카메라, 헤드셋, 휴대용 게임기."
+    },
+    "sortOrder": 70,
+    "isActive": true
+  },
+  {
+    "name": {
+      "en": "Smart home",
+      "zh": "智能家居",
+      "ja": "スマートホーム",
+      "ko": "스마트 홈"
+    },
+    "description": {
+      "en": "Speakers, lamps, and home robots.",
+      "zh": "音箱、灯具和家用机器人。",
+      "ja": "スピーカー、ランプ、家庭用ロボット。",
+      "ko": "스피커, 조명, 가정용 로봇."
+    },
+    "sortOrder": 60,
+    "isActive": true
+  }
+]

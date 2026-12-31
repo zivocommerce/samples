@@ -1,0 +1,14 @@
+{
+  "site": {
+    "name": "",
+    "url": "",
+    "tagline": "",
+    "names": {},
+    "cacheVersion": "3"
+  },
+  "assets": {
+    "logo": "zivo-devices-logo.png",
+    "logoWhite": "zivo-devices-logo-white.png",
+    "favicon": "zivo-devices-favicon.png"
+  }
+}

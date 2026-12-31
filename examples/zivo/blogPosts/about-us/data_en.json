@@ -1,0 +1,16 @@
+{
+  "title": "About Us",
+  "slug": "about-us",
+  "language": "en",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>About Zivo Devices</h1><p>Zivo Devices is a sample electronics storefront built to show a complete catalog. Six fictional brands fill the shelves: Vecaro for personal devices, Pixen for the creator desk, Xyron for computers, Aeronix for outdoor and play capture, Nexvolt for handhelds and projection, and Orbitec for the home shelf.</p><h2>What this catalog is</h2><p>The thirty-one listings are display products. Photographs, prices, and specifications exist so product pages, filters, and brand pages can be reviewed with real layout weight. Nothing in this store is a live retail offer.</p><h2>How the shop is arranged</h2><ul><li>Personal devices: watch, ring, phone</li><li>Audio: headphones, earbuds, speakers, a desk microphone</li><li>Computing: laptop, tablet, display, mini PC, storage, charger</li><li>Imaging: webcam, stills camera, action camera, visor camera</li><li>Play: headset, drone, controller, handhelds, projector</li><li>Home: lamp, speaker, companion robots</li></ul><p>Read the <a href=\"/blog\">journal</a> for short notes on the same devices, or write from the <a href=\"/post/contact-us\">contact page</a>.</p><figure><img src=\"zivo-carousel-laptop.jpg\" alt=\"About Us\"></figure>",
+  "excerpt": "A sample electronics catalog with six fictional brands and thirty-one display devices.",
+  "categorySlug": "official",
+  "coverImage": "zivo-carousel-laptop.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "About our six fictional electronics brands | Zivo Devices",
+  "seoDescription": "Learn how 31 devices, their photos, prices and specifications illustrate the demo catalog. The products are for display only."
+}

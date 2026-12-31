@@ -1,0 +1,101 @@
+{
+  "name": {
+    "en": "Field Speaker Portable Bluetooth Speaker for Outdoor Listening",
+    "zh": "随行音箱 便携蓝牙音箱 适合户外边走边听",
+    "ja": "フィールドスピーカー 屋外でも使えるポータブルBluetoothスピーカー",
+    "ko": "필드 스피커 야외에서도 들을 수 있는 휴대용 블루투스 스피커"
+  },
+  "slug": "aeronix-field-speaker",
+  "description": {
+    "en": "Field Speaker is a portable outdoor speaker with a rugged dark body and a carry-friendly shape. It is the Aeronix audio piece for a trail, a picnic, or a balcony.",
+    "zh": "随行音箱是便携户外音箱，机身深色结实，方便携带。它是 Aeronix 的音频设备，适合步道、野餐或阳台。",
+    "ja": "フィールドスピーカーは頑丈な暗い筐体の携帯屋外スピーカーです。トレイル、ピクニック、バルコニー向けの Aeronix オーディオです。",
+    "ko": "필드 스피커는 견고한 어두운 바디의 휴대용 야외 스피커입니다. 트레일, 피크닉, 발코니를 위한 Aeronix 오디오입니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "AX-FIELD",
+      "price": {
+        "USD": "119"
+      },
+      "salePrice": {
+        "USD": "99"
+      },
+      "stock": 58,
+      "attributes": {},
+      "images": [
+        "aeronix-field-speaker-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Field Speaker Portable Bluetooth Speaker for Outdoor Listening</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Portable speaker for outside</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-field-speaker-01.jpg\" alt=\"Field Speaker Portable Bluetooth Speaker for Outdoor Listening · 1\"></figure><figure><img src=\"aeronix-field-speaker-02.jpg\" alt=\"Field Speaker Portable Bluetooth Speaker for Outdoor Listening · 2\"></figure><figure><img src=\"aeronix-field-speaker-03.jpg\" alt=\"Field Speaker Portable Bluetooth Speaker for Outdoor Listening · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The body is thicker than Nook Speaker and reads as outdoor gear. Controls sit on the top edge so they stay reachable on a table or a rock.</p></section><section><h3>Everyday use</h3><p>Pack it with Trail Camera when the day leaves the house.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark outdoor housing</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Speaker, USB-C cable, strap</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">随行音箱 便携蓝牙音箱 适合户外边走边听</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">户外便携音箱</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-field-speaker-01.jpg\" alt=\"随行音箱 便携蓝牙音箱 适合户外边走边听 · 1\"></figure><figure><img src=\"aeronix-field-speaker-02.jpg\" alt=\"随行音箱 便携蓝牙音箱 适合户外边走边听 · 2\"></figure><figure><img src=\"aeronix-field-speaker-03.jpg\" alt=\"随行音箱 便携蓝牙音箱 适合户外边走边听 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>机身比角落音箱更厚，看起来像户外装备。按键在顶边，放在桌上或石头上都好按。</p></section><section><h3>使用场景</h3><p>出门的一天可与运动相机一起带上。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色户外机身</td></tr><tr><th scope=\"row\">连接</th><td>蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>音箱、USB-C 线、挂绳</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">フィールドスピーカー 屋外でも使えるポータブルBluetoothスピーカー</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">屋外向けポータブルスピーカー</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-field-speaker-01.jpg\" alt=\"フィールドスピーカー 屋外でも使えるポータブルBluetoothスピーカー · 1\"></figure><figure><img src=\"aeronix-field-speaker-02.jpg\" alt=\"フィールドスピーカー 屋外でも使えるポータブルBluetoothスピーカー · 2\"></figure><figure><img src=\"aeronix-field-speaker-03.jpg\" alt=\"フィールドスピーカー 屋外でも使えるポータブルBluetoothスピーカー · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>ヌックスピーカーより厚く、屋外機材に見えます。操作は上縁にあり、テーブルでも岩の上でも届きます。</p></section><section><h3>使用シーン</h3><p>家を出る日はトレイルカメラと一緒に持てます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い屋外筐体</td></tr><tr><th scope=\"row\">接続</th><td>Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>スピーカー、USB-C ケーブル、ストラップ</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">필드 스피커 야외에서도 들을 수 있는 휴대용 블루투스 스피커</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">야외용 휴대 스피커</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-field-speaker-01.jpg\" alt=\"필드 스피커 야외에서도 들을 수 있는 휴대용 블루투스 스피커 · 1\"></figure><figure><img src=\"aeronix-field-speaker-02.jpg\" alt=\"필드 스피커 야외에서도 들을 수 있는 휴대용 블루투스 스피커 · 2\"></figure><figure><img src=\"aeronix-field-speaker-03.jpg\" alt=\"필드 스피커 야외에서도 들을 수 있는 휴대용 블루투스 스피커 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>눅 스피커보다 두껍고 야외 장비처럼 보입니다. 조작부는 윗면에 있어 테이블이나 바위 위에서도 닿습니다.</p></section><section><h3>사용 장면</h3><p>집을 나서는 날에는 트레일 카메라와 함께 챙길 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 야외 하우징</td></tr><tr><th scope=\"row\">연결</th><td>블루투스</td></tr><tr><th scope=\"row\">구성</th><td>스피커, USB-C 케이블, 스트랩</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "aeronix",
+  "categorySlug": "audio",
+  "tagSlugs": [
+    "wireless",
+    "travel",
+    "outdoor"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 160,
+  "specifications": {
+    "en": {
+      "Brand": "Aeronix",
+      "Product": "Field Speaker Portable Bluetooth Speaker for Outdoor Listening",
+      "Finish": "Dark outdoor housing",
+      "Key feature": "Portable speaker for outside",
+      "Connectivity": "Bluetooth",
+      "In the box": "Speaker, USB-C cable, strap"
+    },
+    "zh": {
+      "品牌": "Aeronix",
+      "品名": "随行音箱 便携蓝牙音箱 适合户外边走边听",
+      "外观": "深色户外机身",
+      "主要特点": "户外便携音箱",
+      "连接": "蓝牙",
+      "包装": "音箱、USB-C 线、挂绳"
+    },
+    "ja": {
+      "ブランド": "Aeronix",
+      "品名": "フィールドスピーカー 屋外でも使えるポータブルBluetoothスピーカー",
+      "仕上げ": "暗い屋外筐体",
+      "主な特徴": "屋外向けポータブルスピーカー",
+      "接続": "Bluetooth",
+      "同梱": "スピーカー、USB-C ケーブル、ストラップ"
+    },
+    "ko": {
+      "브랜드": "Aeronix",
+      "품명": "필드 스피커 야외에서도 들을 수 있는 휴대용 블루투스 스피커",
+      "마감": "짙은 야외 하우징",
+      "주요 특징": "야외용 휴대 스피커",
+      "연결": "블루투스",
+      "구성": "스피커, USB-C 케이블, 스트랩"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.74,
+  "dimensions": {
+    "length": "78",
+    "width": "200",
+    "height": "80"
+  },
+  "seoTitle": {
+    "en": "Aeronix Field · Outdoor Bluetooth speaker | Zivo Devices",
+    "zh": "Aeronix 随行音箱 · 户外便携蓝牙音箱 | Zivo Devices",
+    "ja": "Aeronix フィールドスピーカー 屋外用Bluetoothスピーカー | Zivo Devices",
+    "ko": "Aeronix 필드 스피커 야외용 블루투스 스피커 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Carry your playlist from the balcony to a picnic bench. The compact dark enclosure leaves room in a day bag for the rest of your gear.",
+    "zh": "从阳台到野餐桌，把常听的歌单一起带走。深色紧凑机身方便放进日用背包，给水壶和午餐留出位置。",
+    "ja": "ベランダで聴いていた曲をピクニック先でも。小ぶりな本体は水筒やお弁当と一緒にバッグに入れて運べます。",
+    "ko": "베란다에서 듣던 음악을 피크닉에서도 이어 보세요. 작은 본체라 물병이나 도시락과 함께 가방에 넣기 좋습니다."
+  }
+}

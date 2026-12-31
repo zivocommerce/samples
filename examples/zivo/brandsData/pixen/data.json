@@ -1,0 +1,34 @@
+{
+  "name": {
+    "en": "Pixen",
+    "zh": "Pixen",
+    "ja": "Pixen",
+    "ko": "Pixen"
+  },
+  "slug": "pixen",
+  "logo": "pixen-logo.png",
+  "description": {
+    "en": "A Pixen desk can be a writing space in the morning and a recording corner by afternoon. Choose the Module or Rail Keyboard to sit beside the Glide Mouse. When it’s time to show your work, frame the conversation with the Clip Webcam and bring the Stem Microphone closer. The Field Camera goes with you when the story takes you outside.",
+    "zh": "一张放着 Pixen 设备的桌子，上午用来写稿，下午就能录节目。先在 Module 和 Rail 两款键盘中挑一款，配上 Glide 鼠标。到了分享作品的时候，调好 Clip 摄像头的角度，把 Stem 麦克风挪近一些。如果故事发生在户外，就带上 Field 相机出门。",
+    "ja": "午前中は原稿を書き、午後は収録をする。Pixen の机には Module か Rail のキーボードと Glide マウスを並べます。作品を紹介するときは Clip ウェブカメラの角度を決め、Stem マイクを手前に。外での撮影には Field カメラを持ち出せます。",
+    "ko": "Pixen을 놓은 책상은 오전에는 글을 쓰는 곳이 되고 오후에는 녹음실이 됩니다. Module과 Rail 중 하나를 골라 Glide 마우스 옆에 두세요. 작업을 소개할 때는 Clip 웹캠의 각도를 맞추고 Stem 마이크를 가까이 당깁니다. 야외 촬영에는 Field 카메라를 챙겨 보세요."
+  },
+  "website": "",
+  "categoryNames": [
+    "Creator gear"
+  ],
+  "sortOrder": 90,
+  "isActive": true,
+  "seoTitle": {
+    "en": "Pixen · Keyboards and recording gear | Zivo Devices",
+    "zh": "Pixen 机械键盘与桌面录音设备 | Zivo Devices",
+    "ja": "Pixen キーボードと収録機器 | Zivo Devices",
+    "ko": "Pixen 키보드와 녹음 장비 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Deciding between Module and Rail? Compare keyboard layouts and pair your choice with a Glide mouse, Stem mic or Clip webcam.",
+    "zh": "模块键盘省空间，轨道键盘带旋钮。比较两种输入布局，再搭配滑行鼠标、立式麦克风和夹式摄像头。",
+    "ja": "モジュールとレールの配列を見比べて、マウスや卓上マイク、ウェブカメラも同じ机に合わせて選べます。",
+    "ko": "모듈과 레일 키보드의 배열을 비교하고 글라이드 마우스, 스템 마이크, 클립 웹캠을 함께 골라 보세요."
+  }
+}

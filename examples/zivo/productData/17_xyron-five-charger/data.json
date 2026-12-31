@@ -1,0 +1,98 @@
+{
+  "name": {
+    "en": "Five-Port Charger Desktop USB Charger with Five Device Outlets",
+    "zh": "五口充电器 桌面 USB 充电器 五个设备接口",
+    "ja": "5ポート充電器 機器を5台つなげるデスクトップUSB充電器",
+    "ko": "5포트 충전기 기기 다섯 대를 연결하는 데스크톱 USB 충전기"
+  },
+  "slug": "xyron-five-charger",
+  "description": {
+    "en": "Five-Port Charger is a compact wall charger with several ports on one dark brick. It is the Xyron power piece for a desk that already holds a laptop, a phone, and audio.",
+    "zh": "五口充电器是紧凑墙充，深色机身上有多个接口。适合已经放了笔记本、手机和音频的桌面。",
+    "ja": "5ポート充電器は暗いブリックに複数端子がある小型充電器です。ノート、電話、オーディオがある机向けです。",
+    "ko": "5포트 충전기는 어두운 브릭에 여러 단자가 있는 소형 충전기입니다. 노트북, 휴대폰, 오디오가 있는 책상을 위한 제품입니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "XY-CHG",
+      "price": {
+        "USD": "49"
+      },
+      "salePrice": {},
+      "stock": 28,
+      "attributes": {},
+      "images": [
+        "xyron-five-charger-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Five-Port Charger Desktop USB Charger with Five Device Outlets</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Five sample charging ports</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-five-charger-01.jpg\" alt=\"Five-Port Charger Desktop USB Charger with Five Device Outlets · 1\"></figure><figure><img src=\"xyron-five-charger-02.jpg\" alt=\"Five-Port Charger Desktop USB Charger with Five Device Outlets · 2\"></figure><figure><img src=\"xyron-five-charger-03.jpg\" alt=\"Five-Port Charger Desktop USB Charger with Five Device Outlets · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The brick stays small enough for a travel pouch. Ports face one side so cables fall in the same direction.</p></section><section><h3>Everyday use</h3><p>Use it as the shared charger for Vecaro and Xyron devices on the sample desk.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark compact brick</td></tr><tr><th scope=\"row\">Connectivity</th><td>USB-C and USB-A sample ports</td></tr><tr><th scope=\"row\">In the box</th><td>Charger only</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">五口充电器 桌面 USB 充电器 五个设备接口</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">五个样品充电口</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-five-charger-01.jpg\" alt=\"五口充电器 桌面 USB 充电器 五个设备接口 · 1\"></figure><figure><img src=\"xyron-five-charger-02.jpg\" alt=\"五口充电器 桌面 USB 充电器 五个设备接口 · 2\"></figure><figure><img src=\"xyron-five-charger-03.jpg\" alt=\"五口充电器 桌面 USB 充电器 五个设备接口 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>机身够小，能放进旅行袋。接口在同一侧，线缆朝一个方向垂下。</p></section><section><h3>使用场景</h3><p>可作为样品桌上 Vecaro 与 Xyron 设备的共用充电器。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色紧凑砖形机身</td></tr><tr><th scope=\"row\">连接</th><td>USB-C 与 USB-A 样品接口</td></tr><tr><th scope=\"row\">包装</th><td>仅充电器</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">5ポート充電器 機器を5台つなげるデスクトップUSB充電器</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">見本の充電端子が五つ</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-five-charger-01.jpg\" alt=\"5ポート充電器 機器を5台つなげるデスクトップUSB充電器 · 1\"></figure><figure><img src=\"xyron-five-charger-02.jpg\" alt=\"5ポート充電器 機器を5台つなげるデスクトップUSB充電器 · 2\"></figure><figure><img src=\"xyron-five-charger-03.jpg\" alt=\"5ポート充電器 機器を5台つなげるデスクトップUSB充電器 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>ブリックは小さく、移動ポーチに入ります。端子は片面で、ケーブルが同じ方向に落ちます。</p></section><section><h3>使用シーン</h3><p>見本机の Vecaro と Xyron 機器の共用充電器として使えます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗い小型ブリック</td></tr><tr><th scope=\"row\">接続</th><td>USB-C と USB-A の見本端子</td></tr><tr><th scope=\"row\">同梱</th><td>充電器のみ</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">5포트 충전기 기기 다섯 대를 연결하는 데스크톱 USB 충전기</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">샘플 충전 단자 다섯 개</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-five-charger-01.jpg\" alt=\"5포트 충전기 기기 다섯 대를 연결하는 데스크톱 USB 충전기 · 1\"></figure><figure><img src=\"xyron-five-charger-02.jpg\" alt=\"5포트 충전기 기기 다섯 대를 연결하는 데스크톱 USB 충전기 · 2\"></figure><figure><img src=\"xyron-five-charger-03.jpg\" alt=\"5포트 충전기 기기 다섯 대를 연결하는 데스크톱 USB 충전기 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>브릭이 작아 여행 파우치에 들어갑니다. 단자가 한쪽에 있어 케이블이 같은 방향으로 떨어집니다.</p></section><section><h3>사용 장면</h3><p>샘플 책상의 Vecaro와 Xyron 기기 공용 충전기로 쓸 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 소형 브릭</td></tr><tr><th scope=\"row\">연결</th><td>USB-C와 USB-A 샘플 단자</td></tr><tr><th scope=\"row\">구성</th><td>충전기만</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "xyron",
+  "categorySlug": "computing",
+  "tagSlugs": [
+    "desk",
+    "travel"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 110,
+  "specifications": {
+    "en": {
+      "Brand": "Xyron",
+      "Product": "Five-Port Charger Desktop USB Charger with Five Device Outlets",
+      "Finish": "Dark compact brick",
+      "Key feature": "Five sample charging ports",
+      "Connectivity": "USB-C and USB-A sample ports",
+      "In the box": "Charger only"
+    },
+    "zh": {
+      "品牌": "Xyron",
+      "品名": "五口充电器 桌面 USB 充电器 五个设备接口",
+      "外观": "深色紧凑砖形机身",
+      "主要特点": "五个样品充电口",
+      "连接": "USB-C 与 USB-A 样品接口",
+      "包装": "仅充电器"
+    },
+    "ja": {
+      "ブランド": "Xyron",
+      "品名": "5ポート充電器 機器を5台つなげるデスクトップUSB充電器",
+      "仕上げ": "暗い小型ブリック",
+      "主な特徴": "見本の充電端子が五つ",
+      "接続": "USB-C と USB-A の見本端子",
+      "同梱": "充電器のみ"
+    },
+    "ko": {
+      "브랜드": "Xyron",
+      "품명": "5포트 충전기 기기 다섯 대를 연결하는 데스크톱 USB 충전기",
+      "마감": "짙은 소형 브릭",
+      "주요 특징": "샘플 충전 단자 다섯 개",
+      "연결": "USB-C와 USB-A 샘플 단자",
+      "구성": "충전기만"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.24,
+  "dimensions": {
+    "length": "68",
+    "width": "68",
+    "height": "32"
+  },
+  "seoTitle": {
+    "en": "Xyron Five-Port · USB charger for shared desks | Zivo Devices",
+    "zh": "Xyron 五口充电器 · 多设备 USB 充电 | Zivo Devices",
+    "ja": "Xyron 5ポートUSB充電器 複数機器用 | Zivo Devices",
+    "ko": "Xyron 5포트 USB 충전기 여러 기기 동시 연결 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Gather your phone, tablet and earbud cables at one outlet. Five USB ports keep a shared charging spot ready for several devices.",
+    "zh": "把手机、平板和耳机的充电线集中在一个插座旁。五个 USB 接口装进紧凑机身，共用书桌也能有固定的充电角。",
+    "ja": "スマホやタブレット、イヤホンのケーブルをコンセント1か所に集約。共有デスクに置きやすい5ポート設計です。",
+    "ko": "휴대폰과 태블릿, 이어폰 충전선을 콘센트 한 곳에 모아 보세요. 작은 본체에 USB 포트 다섯 개를 담았습니다."
+  }
+}

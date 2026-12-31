@@ -1,0 +1,34 @@
+{
+  "name": {
+    "en": "Nexvolt",
+    "zh": "Nexvolt",
+    "ja": "Nexvolt",
+    "ko": "Nexvolt"
+  },
+  "slug": "nexvolt",
+  "logo": "nexvolt-logo.png",
+  "description": {
+    "en": "Nexvolt makes room for play in the ten minutes before a train arrives and the long stretch of a free evening. Compare the Pocket and Mint handhelds for the ride home. For a night in, pick up the Pad Controller or turn a blank wall into a movie screen with the Beam Projector. All you need to settle next is who gets the sofa.",
+    "zh": "等车的十分钟，或是难得空下来的整个晚上，都能在 Nexvolt 找到合适的玩法。想在回家路上玩几局，可以比较 Pocket 和 Mint 两款掌机。留在家里时，拿起 Pad 手柄继续游戏，或用 Beam 投影仪把白墙变成电影银幕。接下来就看谁先占到沙发了。",
+    "ja": "電車を待つ10分間にも、予定のない長い夜にも、Nexvolt の出番があります。帰り道のお供には Pocket と Mint の携帯ゲーム機を比べてみてください。家では Pad コントローラーで遊んだり、Beam プロジェクターで白い壁を映画のスクリーンにしたり。あとはソファの特等席を決めるだけです。",
+    "ko": "기차를 기다리는 10분부터 모처럼 비워 둔 저녁까지 Nexvolt와 함께 즐겨 보세요. 귀갓길에 즐길 휴대용 게임기로 Pocket과 Mint를 비교해 보세요. 집에서는 Pad 컨트롤러로 게임을 이어 가거나 Beam 프로젝터로 빈 벽을 영화관 스크린으로 바꿀 수 있습니다. 이제 소파 명당을 누가 차지할지만 정하면 됩니다."
+  },
+  "website": "",
+  "categoryNames": [
+    "Capture and play"
+  ],
+  "sortOrder": 60,
+  "isActive": true,
+  "seoTitle": {
+    "en": "Nexvolt · Handheld gaming and projection | Zivo Devices",
+    "zh": "Nexvolt 掌机与客厅游戏设备 | Zivo Devices",
+    "ja": "Nexvolt 携帯ゲーム機と映像機器 | Zivo Devices",
+    "ko": "Nexvolt 휴대용 게임기와 프로젝터 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "See how Pocket and Mint differ in layout and finish, then explore the Pad controller and Beam projector for shared games.",
+    "zh": "对照 Pocket 与 Mint 的按键布局和外观配色，再看看 Pad 无线手柄与 Beam 投影仪如何搭配客厅游戏。",
+    "ja": "ポケットとミントのボタン配置や色を比較。みんなで遊ぶ日のコントローラーやプロジェクターも紹介します。",
+    "ko": "포켓과 민트의 버튼 배치와 색상을 비교하고 함께 게임을 즐길 때 쓸 패드와 빔 프로젝터도 만나 보세요."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "name": {
+    "en": "Slate Phone Graphite Handset with Edge-to-Edge Quiet Display",
+    "zh": "岩板手机 石墨色直板手机 全面安静风格屏幕",
+    "ja": "スレートフォン 全面の静かな画面を持つグラファイト端末",
+    "ko": "슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰"
+  },
+  "slug": "vecaro-slate-phone",
+  "description": {
+    "en": "Slate Phone is a dark dual-camera phone with a flat glass face and a matte back. It is the everyday device in the Vecaro set, next to the watch, ring, and audio.",
+    "zh": "岩板手机是深色双摄手机，正面平板玻璃，背面哑光。它是 Vecaro 套装里的日常设备，可与手表、戒指和音频搭配。",
+    "ja": "スレートフォンは暗いデュアルカメラの電話で、平面ガラスとマットな背面です。Vecaro セットの日常機で、時計、リング、オーディオと並べられます。",
+    "ko": "슬레이트 폰은 어두운 듀얼 카메라 휴대폰으로, 평면 유리와 무광 후면입니다. Vecaro 세트의 일상 기기이며 워치, 링, 오디오와 함께 둘 수 있습니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "VC-PHONE",
+      "price": {
+        "USD": "699"
+      },
+      "salePrice": {},
+      "stock": 37,
+      "attributes": {},
+      "images": [
+        "vecaro-slate-phone-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Slate Phone Graphite Handset with Edge-to-Edge Quiet Display</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Dual rear cameras, flat display</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"Slate Phone Graphite Handset with Edge-to-Edge Quiet Display · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"Slate Phone Graphite Handset with Edge-to-Edge Quiet Display · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"Slate Phone Graphite Handset with Edge-to-Edge Quiet Display · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The camera island sits in the upper corner as a dark oval. The front camera is a small punch-hole, so the display stays almost uninterrupted.</p></section><section><h3>Everyday use</h3><p>The gallery shows the front, the back, and a paired view of two phones. Use it as the hub for the rest of the personal-device shelf.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Matte graphite glass and metal</td></tr><tr><th scope=\"row\">Connectivity</th><td>5G sample radio, Wi-Fi, Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Phone, cable, sample SIM tray tool</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">岩板手机 石墨色直板手机 全面安静风格屏幕</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">后置双摄，平面屏幕</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"岩板手机 石墨色直板手机 全面安静风格屏幕 · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"岩板手机 石墨色直板手机 全面安静风格屏幕 · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"岩板手机 石墨色直板手机 全面安静风格屏幕 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>相机模组是上角的深色椭圆。前置是小挖孔，屏幕几乎完整。</p></section><section><h3>使用场景</h3><p>图库展示正面、背面和双机并排。可作为个人设备架上的中心设备。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>哑光石墨玻璃与金属</td></tr><tr><th scope=\"row\">连接</th><td>样品 5G、Wi-Fi、蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>手机、线缆、样品取卡针</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">スレートフォン 全面の静かな画面を持つグラファイト端末</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">背面デュアルカメラ、平面ディスプレイ</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"スレートフォン 全面の静かな画面を持つグラファイト端末 · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"スレートフォン 全面の静かな画面を持つグラファイト端末 · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"スレートフォン 全面の静かな画面を持つグラファイト端末 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>カメラは上隅の暗い楕円です。前面は小さなパンチホールで、画面はほぼ途切れません。</p></section><section><h3>使用シーン</h3><p>ギャラリーは正面、背面、2台並びを見せます。パーソナル機器棚の中心として使えます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>マットなグラファイトガラスと金属</td></tr><tr><th scope=\"row\">接続</th><td>サンプル 5G、Wi-Fi、Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>電話、ケーブル、サンプル SIM ピン</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">후면 듀얼 카메라, 평면 디스플레이</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-slate-phone-01.jpg\" alt=\"슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰 · 1\"></figure><figure><img src=\"vecaro-slate-phone-02.jpg\" alt=\"슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰 · 2\"></figure><figure><img src=\"vecaro-slate-phone-03.jpg\" alt=\"슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>카메라는 위쪽 모서리의 어두운 타원입니다. 전면은 작은 펀치홀이라 화면이 거의 끊기지 않습니다.</p></section><section><h3>사용 장면</h3><p>갤러리는 앞면, 뒷면, 두 대 나란히 둔 모습을 보여 줍니다. 개인 기기 선반의 중심으로 쓸 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>무광 그래파이트 유리와 메탈</td></tr><tr><th scope=\"row\">연결</th><td>샘플 5G, Wi-Fi, 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>휴대폰, 케이블, 샘플 유심 핀</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "vecaro",
+  "categorySlug": "personal",
+  "tagSlugs": [
+    "wireless",
+    "travel",
+    "new"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 340,
+  "specifications": {
+    "en": {
+      "Brand": "Vecaro",
+      "Product": "Slate Phone Graphite Handset with Edge-to-Edge Quiet Display",
+      "Finish": "Matte graphite glass and metal",
+      "Key feature": "Dual rear cameras, flat display",
+      "Connectivity": "5G sample radio, Wi-Fi, Bluetooth",
+      "In the box": "Phone, cable, sample SIM tray tool"
+    },
+    "zh": {
+      "品牌": "Vecaro",
+      "品名": "岩板手机 石墨色直板手机 全面安静风格屏幕",
+      "外观": "哑光石墨玻璃与金属",
+      "主要特点": "后置双摄，平面屏幕",
+      "连接": "样品 5G、Wi-Fi、蓝牙",
+      "包装": "手机、线缆、样品取卡针"
+    },
+    "ja": {
+      "ブランド": "Vecaro",
+      "品名": "スレートフォン 全面の静かな画面を持つグラファイト端末",
+      "仕上げ": "マットなグラファイトガラスと金属",
+      "主な特徴": "背面デュアルカメラ、平面ディスプレイ",
+      "接続": "サンプル 5G、Wi-Fi、Bluetooth",
+      "同梱": "電話、ケーブル、サンプル SIM ピン"
+    },
+    "ko": {
+      "브랜드": "Vecaro",
+      "품명": "슬레이트 폰 가장자리까지 이어지는 그래파이트 스마트폰",
+      "마감": "무광 그래파이트 유리와 메탈",
+      "주요 특징": "후면 듀얼 카메라, 평면 디스플레이",
+      "연결": "샘플 5G, Wi-Fi, 블루투스",
+      "구성": "휴대폰, 케이블, 샘플 유심 핀"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.189,
+  "dimensions": {
+    "length": "162",
+    "width": "76",
+    "height": "8"
+  },
+  "seoTitle": {
+    "en": "Vecaro Slate Phone · Graphite dual-camera phone | Zivo Devices",
+    "zh": "Vecaro 岩板手机 · 石墨色双摄手机 | Zivo Devices",
+    "ja": "Vecaro スレートフォン 背面デュアルカメラ搭載 | Zivo Devices",
+    "ko": "Vecaro 슬레이트 폰 듀얼 카메라 스마트폰 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Flat glass meets a matte graphite back on the Slate Phone. See the twin rear cameras and how the phone pairs visually with the Arc Watch.",
+    "zh": "正面是平整玻璃，翻到背面则是哑光石墨色与并排的双摄镜头。搭配同色系的弧面手表，看看两件随身设备的细节呼应。",
+    "ja": "フラットなガラス面とマットな背面の質感を写真で比較。背面には2つのカメラを備え、同系色の腕時計にもなじみます。",
+    "ko": "평평한 유리 앞면과 무광 그래파이트 뒷면의 질감을 살펴보세요. 후면에는 카메라 두 개를 배치했습니다."
+  }
+}

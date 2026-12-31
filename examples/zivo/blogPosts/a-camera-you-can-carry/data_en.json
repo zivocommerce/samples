@@ -1,0 +1,18 @@
+{
+  "title": "A Camera You Can Carry",
+  "slug": "a-camera-you-can-carry",
+  "language": "en",
+  "content": "<p>Zivo Devices is a demo catalog. This journal note compares three sample cameras you can carry.</p><p><a href=\"/product/pixen-field-camera\">Field Camera</a> is the stills body: a short lens, a rear screen, and a shape that sits on a table after the walk. <a href=\"/product/aeronix-trail-camera\">Trail Camera</a> is smaller and reads as outdoor gear for clips on a trail or a bike.</p><h2>When the view should leave the ground</h2><p><a href=\"/product/aeronix-fold-drone\">Fold Drone</a> folds into a travel object and adds a gimbal view from above. For a first-person clip, <a href=\"/product/aeronix-visor-camera\">Visor Camera</a> keeps the lens at eye line.</p><figure><img src=\"zivo-journal-camera.jpg\" alt=\"A Camera You Can Carry\"></figure><p>The catalog keeps these as separate listings so a shopper can see how imaging and play categories split the same day outside.</p>",
+  "excerpt": "Field Camera, Trail Camera, and Fold Drone cover stills, outdoor clips, and a view from above.",
+  "categorySlug": "notes",
+  "coverImage": "zivo-journal-camera.jpg",
+  "tags": [
+    "imaging",
+    "pixen",
+    "aeronix"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-11-18T08:00:00.000Z",
+  "seoTitle": "Which camera should you take on a walk? | Zivo Devices",
+  "seoDescription": "Choose a viewpoint before packing. Field takes stills, Trail captures movement and Fold shows the whole route from above."
+}

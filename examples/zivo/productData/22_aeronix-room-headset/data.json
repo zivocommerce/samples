@@ -1,0 +1,98 @@
+{
+  "name": {
+    "en": "Room Headset Lightweight Headset for Indoor Play and Viewing",
+    "zh": "室内头显 轻量头显 适合室内游玩与观看",
+    "ja": "ルームヘッドセット 室内でのプレイと視聴向け軽量ヘッドセット",
+    "ko": "룸 헤드셋 실내 플레이와 시청용 가벼운 헤드셋"
+  },
+  "slug": "aeronix-room-headset",
+  "description": {
+    "en": "Room Headset is a dark VR-style headset with a wide visor and a rear strap. It is the Aeronix play device for a living-room session.",
+    "zh": "室内头显是深色 VR 风格头显，宽面罩，后脑有绑带。它是 Aeronix 给客厅时段准备的娱乐设备。",
+    "ja": "ルームヘッドセットは広いバイザーと後部ストラップの暗い VR 風ヘッドセットです。居間でのプレイ向けの Aeronix 機器です。",
+    "ko": "룸 헤드셋은 넓은 바이저와 뒤쪽 스트랩의 어두운 VR형 헤드셋입니다. 거실 플레이를 위한 Aeronix 기기입니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "AX-VR",
+      "price": {
+        "USD": "399"
+      },
+      "salePrice": {},
+      "stock": 20,
+      "attributes": {},
+      "images": [
+        "aeronix-room-headset-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Room Headset Lightweight Headset for Indoor Play and Viewing</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Room headset for sample play</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-room-headset-01.jpg\" alt=\"Room Headset Lightweight Headset for Indoor Play and Viewing · 1\"></figure><figure><img src=\"aeronix-room-headset-02.jpg\" alt=\"Room Headset Lightweight Headset for Indoor Play and Viewing · 2\"></figure><figure><img src=\"aeronix-room-headset-03.jpg\" alt=\"Room Headset Lightweight Headset for Indoor Play and Viewing · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The visor is a single dark curve. The strap keeps the weight off the face for a short sample session.</p></section><section><h3>Everyday use</h3><p>Pair it with Pad Controller or Beam Projector when the play shelf is set for the evening.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark visor and fabric strap</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi and USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Headset, cable, spacer</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">室内头显 轻量头显 适合室内游玩与观看</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">样品娱乐用室内头显</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-room-headset-01.jpg\" alt=\"室内头显 轻量头显 适合室内游玩与观看 · 1\"></figure><figure><img src=\"aeronix-room-headset-02.jpg\" alt=\"室内头显 轻量头显 适合室内游玩与观看 · 2\"></figure><figure><img src=\"aeronix-room-headset-03.jpg\" alt=\"室内头显 轻量头显 适合室内游玩与观看 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>面罩是一整块深色曲面。绑带把重量从面部移开，适合短时样品体验。</p></section><section><h3>使用场景</h3><p>晚上娱乐架就位时，可与掌上手柄或光束投影仪搭配。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色面罩与织物绑带</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi 与 USB-C</td></tr><tr><th scope=\"row\">包装</th><td>头显、线缆、隔垫</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">ルームヘッドセット 室内でのプレイと視聴向け軽量ヘッドセット</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">見本プレイ用ルームヘッドセット</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-room-headset-01.jpg\" alt=\"ルームヘッドセット 室内でのプレイと視聴向け軽量ヘッドセット · 1\"></figure><figure><img src=\"aeronix-room-headset-02.jpg\" alt=\"ルームヘッドセット 室内でのプレイと視聴向け軽量ヘッドセット · 2\"></figure><figure><img src=\"aeronix-room-headset-03.jpg\" alt=\"ルームヘッドセット 室内でのプレイと視聴向け軽量ヘッドセット · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>バイザーは一つの暗い曲面です。ストラップが顔から重量を逃がし、短い見本セッション向けです。</p></section><section><h3>使用シーン</h3><p>夜のプレイ棚ではパッドコントローラーやビームプロジェクターと組み合わせます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いバイザーとファブリックストラップ</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi と USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>ヘッドセット、ケーブル、スペーサー</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">룸 헤드셋 실내 플레이와 시청용 가벼운 헤드셋</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">샘플 플레이용 룸 헤드셋</span></p><div class=\"zivo-gallery\"><figure><img src=\"aeronix-room-headset-01.jpg\" alt=\"룸 헤드셋 실내 플레이와 시청용 가벼운 헤드셋 · 1\"></figure><figure><img src=\"aeronix-room-headset-02.jpg\" alt=\"룸 헤드셋 실내 플레이와 시청용 가벼운 헤드셋 · 2\"></figure><figure><img src=\"aeronix-room-headset-03.jpg\" alt=\"룸 헤드셋 실내 플레이와 시청용 가벼운 헤드셋 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>바이저는 하나의 어두운 곡면입니다. 스트랩이 얼굴에서 무게를 덜어 짧은 샘플 세션에 맞습니다.</p></section><section><h3>사용 장면</h3><p>저녁 플레이 선반에서는 패드 컨트롤러나 빔 프로젝터와 함께 둘 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 바이저와 패브릭 스트랩</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi와 USB-C</td></tr><tr><th scope=\"row\">구성</th><td>헤드셋, 케이블, 스페이서</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "aeronix",
+  "categorySlug": "play",
+  "tagSlugs": [
+    "wireless",
+    "gaming"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 200,
+  "specifications": {
+    "en": {
+      "Brand": "Aeronix",
+      "Product": "Room Headset Lightweight Headset for Indoor Play and Viewing",
+      "Finish": "Dark visor and fabric strap",
+      "Key feature": "Room headset for sample play",
+      "Connectivity": "Wi-Fi and USB-C",
+      "In the box": "Headset, cable, spacer"
+    },
+    "zh": {
+      "品牌": "Aeronix",
+      "品名": "室内头显 轻量头显 适合室内游玩与观看",
+      "外观": "深色面罩与织物绑带",
+      "主要特点": "样品娱乐用室内头显",
+      "连接": "Wi-Fi 与 USB-C",
+      "包装": "头显、线缆、隔垫"
+    },
+    "ja": {
+      "ブランド": "Aeronix",
+      "品名": "ルームヘッドセット 室内でのプレイと視聴向け軽量ヘッドセット",
+      "仕上げ": "暗いバイザーとファブリックストラップ",
+      "主な特徴": "見本プレイ用ルームヘッドセット",
+      "接続": "Wi-Fi と USB-C",
+      "同梱": "ヘッドセット、ケーブル、スペーサー"
+    },
+    "ko": {
+      "브랜드": "Aeronix",
+      "품명": "룸 헤드셋 실내 플레이와 시청용 가벼운 헤드셋",
+      "마감": "짙은 바이저와 패브릭 스트랩",
+      "주요 특징": "샘플 플레이용 룸 헤드셋",
+      "연결": "Wi-Fi와 USB-C",
+      "구성": "헤드셋, 케이블, 스페이서"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.56,
+  "dimensions": {
+    "length": "120",
+    "width": "190",
+    "height": "110"
+  },
+  "seoTitle": {
+    "en": "Aeronix Room · Headset for indoor gaming | Zivo Devices",
+    "zh": "Aeronix 室内头显 · 客厅游戏与观影 | Zivo Devices",
+    "ja": "Aeronix ルームヘッドセット 室内ゲームと映像鑑賞 | Zivo Devices",
+    "ko": "Aeronix 룸 헤드셋 실내 게임과 영상 감상 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "A wide visor and rear strap hold the lightweight headset in place for a solo game or an evening viewing session in the living room.",
+    "zh": "宽面罩配合后侧绑带，固定轻量头显。想在客厅独自玩一局游戏，或坐下看段影片，可以先看看它的佩戴结构。",
+    "ja": "幅広のバイザーと後頭部のストラップで軽い本体を固定。リビングで一人で遊ぶ夜や映像鑑賞に向く設計です。",
+    "ko": "넓은 바이저와 뒷밴드가 가벼운 본체를 고정합니다. 거실에서 혼자 게임을 하거나 영상을 볼 때의 착용 구조를 살펴보세요."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "name": {
+    "en": "Arc Watch Graphite Smartwatch with Curved Always-On Display",
+    "zh": "弧面手表 石墨色智能手表 曲面常亮风格表盘",
+    "ja": "アークウォッチ 曲面ディスプレイ搭載グラファイトスマートウォッチ",
+    "ko": "아크 워치 곡면 디스플레이 그래파이트 스마트워치"
+  },
+  "slug": "vecaro-arc-watch",
+  "description": {
+    "en": "Arc Watch is a graphite smartwatch with a curved face, a dark silicone band, and a quiet analog-style display. It is meant to sit on the wrist from morning notifications to an evening walk.",
+    "zh": "弧面手表是石墨色智能手表，曲面表盘、深色硅胶表带，配安静的指针式界面。适合从早间通知戴到傍晚散步。",
+    "ja": "アークウォッチは曲面ディスプレイとダークなシリコンバンドのグラファイトスマートウォッチです。朝の通知から夕方の散歩まで腕に置けます。",
+    "ko": "아크 워치는 곡면 디스플레이와 짙은 실리콘 밴드를 갖춘 그래파이트 스마트워치입니다. 아침 알림부터 저녁 산책까지 손목에 둘 수 있습니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "VC-WATCH",
+      "price": {
+        "USD": "249"
+      },
+      "salePrice": {
+        "USD": "219"
+      },
+      "stock": 26,
+      "attributes": {},
+      "images": [
+        "vecaro-arc-watch-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Arc Watch Graphite Smartwatch with Curved Always-On Display</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Curved always-on style face</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-arc-watch-01.jpg\" alt=\"Arc Watch Graphite Smartwatch with Curved Always-On Display · 1\"></figure><figure><img src=\"vecaro-arc-watch-02.jpg\" alt=\"Arc Watch Graphite Smartwatch with Curved Always-On Display · 2\"></figure><figure><img src=\"vecaro-arc-watch-03.jpg\" alt=\"Arc Watch Graphite Smartwatch with Curved Always-On Display · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The case is rounded at the corners so the glass reads as one dark plane. A knurled crown and a side button keep the controls easy to find without looking.</p></section><section><h3>Everyday use</h3><p>Use it as a daily wearable next to Loop Ring and Slate Phone. The sample gallery shows the face, the band, and the side profile on a plain studio ground.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Graphite case, dark silicone band</td></tr><tr><th scope=\"row\">Connectivity</th><td>Bluetooth to the sample phone</td></tr><tr><th scope=\"row\">In the box</th><td>Watch, band, magnetic charger</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">弧面手表 石墨色智能手表 曲面常亮风格表盘</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">曲面常亮风格表盘</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-arc-watch-01.jpg\" alt=\"弧面手表 石墨色智能手表 曲面常亮风格表盘 · 1\"></figure><figure><img src=\"vecaro-arc-watch-02.jpg\" alt=\"弧面手表 石墨色智能手表 曲面常亮风格表盘 · 2\"></figure><figure><img src=\"vecaro-arc-watch-03.jpg\" alt=\"弧面手表 石墨色智能手表 曲面常亮风格表盘 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>表壳圆角处理，玻璃看起来像一整块深色平面。滚花表冠和侧键不用看也能摸到。</p></section><section><h3>使用场景</h3><p>可与环形戒指、岩板手机一起作为日常穿戴。样品图库展示表盘、表带和侧面。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>石墨色表壳，深色硅胶表带</td></tr><tr><th scope=\"row\">连接</th><td>通过蓝牙连接样品手机</td></tr><tr><th scope=\"row\">包装</th><td>手表、表带、磁吸充电器</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">アークウォッチ 曲面ディスプレイ搭載グラファイトスマートウォッチ</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">曲面の常時表示風フェイス</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-arc-watch-01.jpg\" alt=\"アークウォッチ 曲面ディスプレイ搭載グラファイトスマートウォッチ · 1\"></figure><figure><img src=\"vecaro-arc-watch-02.jpg\" alt=\"アークウォッチ 曲面ディスプレイ搭載グラファイトスマートウォッチ · 2\"></figure><figure><img src=\"vecaro-arc-watch-03.jpg\" alt=\"アークウォッチ 曲面ディスプレイ搭載グラファイトスマートウォッチ · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>ケースは角が丸く、ガラスが一つの暗い面に見えます。ローレットのリューズとサイドボタンは見なくても触れます。</p></section><section><h3>使用シーン</h3><p>ループリングやスレートフォンと並べて日常のウェアラブルとして使えます。ギャラリーは文字盤、バンド、側面を見せます。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>グラファイトケース、ダークシリコンバンド</td></tr><tr><th scope=\"row\">接続</th><td>サンプル電話へ Bluetooth 接続</td></tr><tr><th scope=\"row\">同梱</th><td>時計、バンド、磁気充電器</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">아크 워치 곡면 디스플레이 그래파이트 스마트워치</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">곡면 상시표시형 화면</span></p><div class=\"zivo-gallery\"><figure><img src=\"vecaro-arc-watch-01.jpg\" alt=\"아크 워치 곡면 디스플레이 그래파이트 스마트워치 · 1\"></figure><figure><img src=\"vecaro-arc-watch-02.jpg\" alt=\"아크 워치 곡면 디스플레이 그래파이트 스마트워치 · 2\"></figure><figure><img src=\"vecaro-arc-watch-03.jpg\" alt=\"아크 워치 곡면 디스플레이 그래파이트 스마트워치 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>케이스는 모서리가 둥글어 유리가 하나의 어두운 면처럼 보입니다. 널링 크라운과 측면 버튼은 보지 않아도 찾을 수 있습니다.</p></section><section><h3>사용 장면</h3><p>루프 링, 슬레이트 폰과 함께 일상 웨어러블로 둘 수 있습니다. 갤러리는 문자판, 밴드, 옆모습을 보여 줍니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>그래파이트 케이스, 짙은 실리콘 밴드</td></tr><tr><th scope=\"row\">연결</th><td>샘플 휴대폰과 블루투스 연결</td></tr><tr><th scope=\"row\">구성</th><td>워치, 밴드, 마그네틱 충전기</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "vecaro",
+  "categorySlug": "personal",
+  "tagSlugs": [
+    "wireless",
+    "new"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 400,
+  "specifications": {
+    "en": {
+      "Brand": "Vecaro",
+      "Product": "Arc Watch Graphite Smartwatch with Curved Always-On Display",
+      "Finish": "Graphite case, dark silicone band",
+      "Key feature": "Curved always-on style face",
+      "Connectivity": "Bluetooth to the sample phone",
+      "In the box": "Watch, band, magnetic charger"
+    },
+    "zh": {
+      "品牌": "Vecaro",
+      "品名": "弧面手表 石墨色智能手表 曲面常亮风格表盘",
+      "外观": "石墨色表壳，深色硅胶表带",
+      "主要特点": "曲面常亮风格表盘",
+      "连接": "通过蓝牙连接样品手机",
+      "包装": "手表、表带、磁吸充电器"
+    },
+    "ja": {
+      "ブランド": "Vecaro",
+      "品名": "アークウォッチ 曲面ディスプレイ搭載グラファイトスマートウォッチ",
+      "仕上げ": "グラファイトケース、ダークシリコンバンド",
+      "主な特徴": "曲面の常時表示風フェイス",
+      "接続": "サンプル電話へ Bluetooth 接続",
+      "同梱": "時計、バンド、磁気充電器"
+    },
+    "ko": {
+      "브랜드": "Vecaro",
+      "품명": "아크 워치 곡면 디스플레이 그래파이트 스마트워치",
+      "마감": "그래파이트 케이스, 짙은 실리콘 밴드",
+      "주요 특징": "곡면 상시표시형 화면",
+      "연결": "샘플 휴대폰과 블루투스 연결",
+      "구성": "워치, 밴드, 마그네틱 충전기"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.048,
+  "dimensions": {
+    "length": "44",
+    "width": "38",
+    "height": "11"
+  },
+  "seoTitle": {
+    "en": "Vecaro Arc Watch · Curved smartwatch | Zivo Devices",
+    "zh": "Vecaro 弧面手表 · 石墨色智能腕表 | Zivo Devices",
+    "ja": "Vecaro アークウォッチ 曲面スマートウォッチ | Zivo Devices",
+    "ko": "Vecaro 아크 워치 곡면 스마트워치 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "An analog-style dial follows the curve of the graphite case. A soft silicone strap keeps the watch close at hand for messages and evening walks.",
+    "zh": "曲面表盘配上指针式界面，抬腕就能看清时间。深色硅胶表带贴合手腕，从早高峰看通知到傍晚散步都能戴着。",
+    "ja": "グラファイトの曲面にアナログ風の文字盤が映えます。朝の通知チェックから夕方の散歩まで、手首になじむシリコンバンドを採用。",
+    "ko": "곡면에 아날로그 시계 화면을 담았습니다. 아침 알림을 확인할 때부터 저녁 산책까지 짙은 실리콘 밴드가 손목을 감쌉니다."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "隐私政策",
+  "slug": "privacy-policy",
+  "language": "zh",
+  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>隐私政策</h1><p>这份样品政策展示 Zivo Devices 演示店如何描述数据处理。目录用于展示。如果打开演示结账，只会使用展示订单流程所需的信息。</p><h2>演示订单可能收集什么</h2><ul><li>样品订单用的姓名、邮箱和收货地址</li><li>维持店铺运行所需的设备和浏览器信息</li><li>联系页发来的留言</li></ul><h2>如何使用</h2><p>样品数据用于展示账户、购物车和订单页，不会出售。关于本演示的隐私问题，请写信到 <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a>。</p><figure><img src=\"zivo-block-audio.jpg\" alt=\"隐私政策\"></figure>",
+  "excerpt": "Zivo Devices 演示店的样品隐私说明。",
+  "categorySlug": "official",
+  "coverImage": "zivo-block-audio.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "隐私政策与演示订单信息使用 | Zivo Devices",
+  "seoDescription": "了解模拟结账时可能填写的姓名、邮箱和收货地址，以及浏览器信息与联系留言在演示流程中的用途。"
+}

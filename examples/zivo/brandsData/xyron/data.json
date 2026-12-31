@@ -1,0 +1,34 @@
+{
+  "name": {
+    "en": "Xyron",
+    "zh": "Xyron",
+    "ja": "Xyron",
+    "ko": "Xyron"
+  },
+  "slug": "xyron",
+  "logo": "xyron-logo.png",
+  "description": {
+    "en": "Xyron builds around the way a workspace changes from one day to the next. Leave the Cube Mini at a shared desk, take the Folio Laptop to a meeting or sketch out an idea on the Slate Tablet. The Carry Display adds room for a second window, while the Bar SSD and Five-Port Charger fit into the gaps in a travel bag.",
+    "zh": "Xyron 关注的是每天都在变化的工作空间。共用桌上放一台 Cube Mini，开会带上 Folio 笔记本，灵感来了就在 Slate 平板上画下草图。需要同时对照两份资料时，Carry 显示屏能多放一个窗口。收拾行李时，包里的空隙还容得下 Bar 固态硬盘和五口充电器。",
+    "ja": "日によって変わる仕事場に合わせて選べるのが Xyron です。共有の机には Cube Mini を置き、会議には Folio を持参。アイデアは Slate タブレットに描き留めます。資料を並べたい日は Carry ディスプレイを広げ、出張には Bar SSD と5ポート充電器をバッグの隙間に。",
+    "ko": "Xyron은 날마다 달라지는 작업 공간에 주목합니다. 공용 책상에는 Cube Mini를 두고 회의에는 Folio 노트북을 가져가세요. 떠오른 생각은 Slate 태블릿에 그려 봅니다. Carry 모니터에는 참고 자료를 띄워 두고 출장 가방 빈틈에는 Bar SSD와 5포트 충전기를 넣을 수 있습니다."
+  },
+  "website": "",
+  "categoryNames": [
+    "Desk and compute"
+  ],
+  "sortOrder": 80,
+  "isActive": true,
+  "seoTitle": {
+    "en": "Xyron · Portable computing and mini PCs | Zivo Devices",
+    "zh": "Xyron 移动办公与迷你电脑 | Zivo Devices",
+    "ja": "Xyron モバイル機器とミニPC | Zivo Devices",
+    "ko": "Xyron 모바일 작업 기기와 미니 PC | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Choose a Folio laptop for travel or a Cube Mini for a fixed desk. Add a second screen, a portable SSD or a five-port charger.",
+    "zh": "出差带 Folio 笔记本，固定工位选 Cube Mini。按工作空间搭配随行显示器、条形固态硬盘与五口充电器。",
+    "ja": "出張には薄型ノート、常設の机にはミニPC。働く場所に合わせて外部画面やSSD、充電器を選べます。",
+    "ko": "출장용 폴리오 노트북과 고정 작업용 큐브 미니를 비교하고 보조 화면이나 외장 SSD, 충전기를 더해 보세요."
+  }
+}

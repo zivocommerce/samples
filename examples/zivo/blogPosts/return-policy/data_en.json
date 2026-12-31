@@ -1,0 +1,16 @@
+{
+  "title": "Return Policy",
+  "slug": "return-policy",
+  "language": "en",
+  "content": "<p><em>Last updated: December 2026</em></p><h1>Return Policy</h1><p>This sample policy shows a 14-day return window for unused demo listings. Because the catalog is not a live shop, a real return is not fulfilled. The page exists so the footer and account flow have a complete policy.</p><h2>Sample conditions</h2><ul><li>Unused devices in the original sample packaging</li><li>Contact within 14 days of the sample delivery date</li><li>Opened audio tips or damaged drones would be reviewed as quality notes, not as a live claim</li></ul><p>Write from <a href=\"/post/contact-us\">Contact Us</a> if you are testing the return path.</p><figure><img src=\"zivo-carousel-drone.jpg\" alt=\"Return Policy\"></figure>",
+  "excerpt": "Sample 14-day return notes for the demo catalog.",
+  "categorySlug": "official",
+  "coverImage": "zivo-carousel-drone.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "Demo returns and the 14-day window | Zivo Devices",
+  "seoDescription": "Read the example conditions for unused devices in original packaging, when the 14 days begin and how a return inquiry would start."
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / seo-pages",
+  "type": "object",
+  "properties": {
+    "pages": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/definitions/languages"
+      },
+      "minProperties": 1,
+      "propertyNames": {
+        "enum": [
+          "home",
+          "products",
+          "categories",
+          "brands",
+          "tags",
+          "blog",
+          "search",
+          "cart",
+          "checkout",
+          "orders",
+          "profile",
+          "wishlist",
+          "login",
+          "notfound"
+        ]
+      },
+      "description": "Map from page key to language entries."
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "pages"
+  ],
+  "definitions": {
+    "languages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Page title. The demo uses {siteName}."
+          },
+          "description": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Meta description."
+          }
+        },
+        "additionalProperties": false,
+        "minProperties": 1
+      },
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "enum": [
+          "en",
+          "zh",
+          "ja",
+          "ko"
+        ]
+      }
+    }
+  }
+}

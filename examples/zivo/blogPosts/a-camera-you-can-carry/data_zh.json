@@ -1,0 +1,18 @@
+{
+  "title": "一台可以带走的相机",
+  "slug": "a-camera-you-can-carry",
+  "language": "zh",
+  "content": "<p>Zivo Devices 是演示目录。这篇日志比较三台可以带走的样品相机。</p><p><a href=\"/product/pixen-field-camera\">随行相机</a>负责静态照片：短镜头、背面屏幕，散步后也能放在桌上。<a href=\"/product/aeronix-trail-camera\">运动相机</a>更小，看起来像户外装备，适合步道或骑行短片。</p><h2>当画面需要离开地面</h2><p><a href=\"/product/aeronix-fold-drone\">折叠无人机</a>能收成出行物件，并提供云台俯视。需要第一视角时，<a href=\"/product/aeronix-visor-camera\">头戴相机</a>把镜头保持在视线高度。</p><figure><img src=\"zivo-journal-camera.jpg\" alt=\"一台可以带走的相机\"></figure><p>目录把它们分成不同商品，方便看到影像和娱乐分类如何拆开同一天的户外活动。</p>",
+  "excerpt": "随行相机、运动相机和折叠无人机分别负责静态照片、户外短片和俯视画面。",
+  "categorySlug": "notes",
+  "coverImage": "zivo-journal-camera.jpg",
+  "tags": [
+    "imaging",
+    "pixen",
+    "aeronix"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-11-18T08:00:00.000Z",
+  "seoTitle": "散步带哪台相机？照片、短片与航拍怎么选 | Zivo Devices",
+  "seoDescription": "先想好回家后想留下什么画面。随行相机拍静态照片，运动相机记录沿途动作，折叠无人机则从空中交代整条路线。"
+}

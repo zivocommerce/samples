@@ -1,0 +1,212 @@
+[
+  {
+    "name": {
+      "en": "Wireless",
+      "zh": "无线",
+      "ja": "ワイヤレス",
+      "ko": "무선"
+    },
+    "slug": "wireless",
+    "description": {
+      "en": "Start with the cable you most want to clear away. A wireless mouse gives you more room to move across a desk, earbuds let you leave your phone in a pocket, and a controller lets you settle into the far end of the sofa.",
+      "zh": "先想想最想收起哪根线。无线鼠标让桌面上的移动更自由，戴上耳机就能把手机留在口袋里，换上无线手柄，坐到沙发另一头也能继续玩。",
+      "ja": "まずはどのケーブルを片づけたいか考えてみましょう。ワイヤレスマウスなら机を広く使え、イヤホンならスマートフォンはポケットの中。コントローラーならソファの端でも遊べます。",
+      "ko": "어떤 선부터 치우고 싶으세요? 무선 마우스는 책상 위에서 자유롭게 움직이고 이어버드를 쓰면 휴대폰은 주머니에 넣어 둘 수 있습니다. 무선 컨트롤러로 소파 끝에서도 편하게 게임을 즐겨 보세요."
+    },
+    "color": "#4b5563",
+    "sortOrder": 100,
+    "isActive": true,
+    "seoTitle": {
+      "en": "Wireless audio, wearables and controls | Zivo Devices",
+      "zh": "无线耳机、音箱与桌面外设 | Zivo Devices",
+      "ja": "ワイヤレス機器特集 | Zivo Devices",
+      "ko": "무선 오디오와 입력 기기 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "Clear a cable from the desk with a wireless mouse or take your music across the room with Bluetooth speakers and earbuds.",
+      "zh": "给桌面减一根线，或让音乐跟着人走。一起浏览无线键鼠、蓝牙音箱、随身耳塞和游戏手柄。",
+      "ja": "机の配線を減らせるマウスやキーボード、部屋を移動しながら聴けるイヤホンやスピーカーを集めました。",
+      "ko": "책상 위 케이블을 줄일 무선 키보드와 마우스, 방을 옮겨 다니며 쓸 이어폰과 스피커를 모았습니다."
+    }
+  },
+  {
+    "name": {
+      "en": "Travel",
+      "zh": "出行",
+      "ja": "トラベル",
+      "ko": "여행"
+    },
+    "slug": "travel",
+    "description": {
+      "en": "Pack for the time between stops as well as the destination. Keep earbuds and a handheld within reach on the train, leave room for a camera in your day bag and tuck a compact drive beside your laptop for the trip home.",
+      "zh": "打包时，也给路上的时光留点位置。坐车时把耳机和掌机放在随手能拿到的地方，白天出门给相机留个空位，返程前把小巧的硬盘收进笔记本电脑旁边。",
+      "ja": "目的地だけでなく移動中の時間も考えて荷造りを。車内ではイヤホンと携帯ゲーム機を手元に。街歩きのバッグにはカメラを、帰りの荷物にはノートパソコンの横に小型のドライブを収めましょう。",
+      "ko": "목적지에서 보낼 시간만큼 이동하는 시간도 생각해 보세요. 기차에서는 이어버드와 휴대용 게임기를 손 가까이 두고 외출 가방에는 카메라 자리를 남겨 두세요. 돌아올 때는 노트북 옆에 작은 저장 장치를 챙겨 보세요."
+    },
+    "color": "#6b7280",
+    "sortOrder": 90,
+    "isActive": true,
+    "seoTitle": {
+      "en": "Travel tech for work and downtime | Zivo Devices",
+      "zh": "旅行数码装备清单 | Zivo Devices",
+      "ja": "旅に持っていくデジタル機器 | Zivo Devices",
+      "ko": "여행용 디지털 기기 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "Pack a camera for the walk, a handheld for the ride and an SSD for backing up photos at the end of the day.",
+      "zh": "按行程打包随身设备。路上用掌机打发时间，到站后带上相机，晚上用移动固态硬盘备份当天的照片。",
+      "ja": "移動中の携帯ゲーム機、街歩きのカメラ、夜の写真整理に役立つSSDを旅の流れに沿って選べます。",
+      "ko": "이동 중 즐길 게임기와 산책용 카메라, 하루 동안 찍은 사진을 백업할 SSD를 여행 일정에 맞춰 챙겨 보세요."
+    }
+  },
+  {
+    "name": {
+      "en": "Desk",
+      "zh": "桌面",
+      "ja": "デスク",
+      "ko": "데스크"
+    },
+    "slug": "desk",
+    "description": {
+      "en": "Build your desk from the keyboard out. Leave enough space for the mouse to move, set a screen where you can glance at notes and bring a microphone and webcam into reach for the first call of the day.",
+      "zh": "从键盘的位置开始布置书桌。给鼠标留够移动空间，把放着参考资料的屏幕摆在一抬眼就能看见的地方，再调好麦克风和摄像头，准备接通今天的第一场视频会议。",
+      "ja": "キーボードの位置から机を整えてみましょう。マウスを動かす余白を取り、メモに目をやりやすい場所に画面を置きます。マイクとウェブカメラを調整したら、朝の会議の準備が整います。",
+      "ko": "키보드 위치부터 정해 보세요. 마우스를 움직일 공간을 남기고 메모를 바로 볼 수 있는 곳에 화면을 놓습니다. 마이크와 웹캠의 위치를 맞추면 오늘 첫 화상 회의 준비가 끝납니다."
+    },
+    "color": "#374151",
+    "sortOrder": 80,
+    "isActive": true,
+    "seoTitle": {
+      "en": "Desk setups for typing and video calls | Zivo Devices",
+      "zh": "办公桌搭配与视频会议设备 | Zivo Devices",
+      "ja": "仕事机の周辺機器と通話用品 | Zivo Devices",
+      "ko": "업무용 책상과 화상 회의 장비 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "Start with a keyboard and mouse, then fit a second screen, microphone and webcam into the space you have left.",
+      "zh": "键鼠放好后还剩多少空间？按桌面大小搭配便携屏、夹式摄像头和短支架麦克风，兼顾输入与视频会议。",
+      "ja": "キーボードとマウスの位置を決めたら、残りのスペースに合わせて外部画面やマイク、カメラを選べます。",
+      "ko": "키보드와 마우스를 놓고 남는 자리에 맞춰 보조 화면과 웹캠, 탁상용 마이크를 골라 보세요."
+    }
+  },
+  {
+    "name": {
+      "en": "Outdoor",
+      "zh": "户外",
+      "ja": "アウトドア",
+      "ko": "아웃도어"
+    },
+    "slug": "outdoor",
+    "description": {
+      "en": "Follow a path with a camera in hand, record the view as you walk or look down on the landscape from a drone. When it’s time to unpack lunch, a portable speaker can bring your favorite playlist to the picnic table.",
+      "zh": "沿着小路边走边拍，戴上相机记录眼前的风景，或用无人机从高处俯瞰整条路线。等到停下来打开午餐盒时，还可以拿出便携音箱，在野餐桌旁听听喜欢的歌。",
+      "ja": "手にカメラを持って小道を進んだり、装着したカメラで目の前の景色を記録したり。ドローンなら上空からも眺められます。お昼にはポータブルスピーカーでお気に入りの曲を楽しめます。",
+      "ko": "카메라를 들고 산책길을 따라가거나 착용형 카메라로 눈앞의 풍경을 기록해 보세요. 드론으로는 위에서 본 길을 담을 수 있습니다. 도시락을 펼칠 때는 휴대용 스피커로 좋아하는 음악을 들어 보세요."
+    },
+    "color": "#3f6212",
+    "sortOrder": 70,
+    "isActive": true,
+    "seoTitle": {
+      "en": "Outdoor photography and sound | Zivo Devices",
+      "zh": "户外拍摄与野餐音响 | Zivo Devices",
+      "ja": "屋外撮影とピクニックの機器 | Zivo Devices",
+      "ko": "야외 촬영과 피크닉 장비 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "Take a camera along the trail, film from above with a drone and bring a portable speaker for the picnic stop.",
+      "zh": "徒步带便携相机，骑行用头戴镜头，航拍选折叠无人机。休息时还能在野餐桌上摆一台蓝牙音箱。",
+      "ja": "散策用のカメラや空撮用ドローンと一緒に、休憩時間に使える携帯スピーカーも探せます。",
+      "ko": "산책용 카메라와 항공 촬영용 드론을 비교하고 피크닉에서 음악을 들을 휴대용 스피커도 찾아보세요."
+    }
+  },
+  {
+    "name": {
+      "en": "Creator",
+      "zh": "创作",
+      "ja": "クリエイター",
+      "ko": "크리에이터"
+    },
+    "slug": "creator",
+    "description": {
+      "en": "A recording starts well before you press the button. Choose a camera for the scene, position a microphone near your voice and keep headphones close so you can listen back to the first take before you pack up.",
+      "zh": "按下录制键之前，先为要拍的场景挑一台相机，把麦克风移到合适的收音位置。手边再放一副耳机，拍完第一条就能回听，趁设备还没收起来，看看哪里需要再录一次。",
+      "ja": "録画ボタンを押す前に、場面に合うカメラを選び、声を拾いやすい位置にマイクを置きましょう。ヘッドホンを手元に用意しておけば、機材を片づける前に最初のテイクを確認できます。",
+      "ko": "녹화 버튼을 누르기 전 장면에 맞는 카메라를 고르고 목소리가 잘 담기는 위치에 마이크를 놓으세요. 헤드폰을 가까이 두면 장비를 정리하기 전에 첫 녹음부터 들어 볼 수 있습니다."
+    },
+    "color": "#1f2937",
+    "sortOrder": 60,
+    "isActive": true,
+    "seoTitle": {
+      "en": "Creator gear for recording and playback | Zivo Devices",
+      "zh": "创作录音、拍摄与回听设备 | Zivo Devices",
+      "ja": "撮影・録音・音声チェック用機器 | Zivo Devices",
+      "ko": "촬영과 녹음, 모니터링 장비 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "Frame a shot with a camera, capture your voice with a USB mic and listen back through over-ear headphones.",
+      "zh": "从镜头取景到人声收录，再到耳机回听，按创作步骤挑选相机、摄像头、USB 麦克风和包耳式耳机。",
+      "ja": "カメラで構図を決め、USBマイクで声を録り、ヘッドホンで確認するまでの制作機器をまとめました。",
+      "ko": "카메라로 구도를 잡고 USB 마이크로 목소리를 녹음한 뒤 헤드폰으로 다시 듣는 과정을 준비해 보세요."
+    }
+  },
+  {
+    "name": {
+      "en": "Gaming",
+      "zh": "游戏",
+      "ja": "ゲーム",
+      "ko": "게임"
+    },
+    "slug": "gaming",
+    "description": {
+      "en": "Pick a screen to suit the evening. Play a few rounds on a handheld, pull up a chair with a controller and headset, or clear a wall for the projector so everyone in the room can follow the game.",
+      "zh": "今晚想用多大的屏幕玩？拿起掌机随时来几局，或搬把椅子坐好，戴上耳机、握住手柄。朋友都在时，给投影仪留出一面白墙，让围观的人也能看清每一步操作。",
+      "ja": "今夜はどの画面で遊びますか。携帯ゲーム機で数回遊ぶのも、椅子に座ってコントローラーとヘッドセットでじっくり挑むのもおすすめです。仲間が集まる日は壁に投影すれば、みんなで試合を追えます。",
+      "ko": "오늘 저녁은 어떤 화면으로 즐기고 싶으세요? 휴대용 게임기로 가볍게 몇 판을 하거나 의자에 앉아 헤드셋을 쓰고 컨트롤러를 잡아 보세요. 여럿이 모이면 벽에 화면을 띄워 다 함께 경기를 지켜볼 수 있습니다."
+    },
+    "color": "#4338ca",
+    "sortOrder": 50,
+    "isActive": true,
+    "seoTitle": {
+      "en": "Gaming gear from handhelds to big screens | Zivo Devices",
+      "zh": "掌上游戏与客厅大屏装备 | Zivo Devices",
+      "ja": "携帯ゲームから大画面まで | Zivo Devices",
+      "ko": "휴대용부터 대화면까지 게임 장비 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "Play a few rounds on a handheld, try a headset for solo play or share the action on a wall with a compact projector.",
+      "zh": "从独自游玩的掌机、头显到多人围观的投影大屏，按屏幕大小和游玩人数挑选游戏设备。",
+      "ja": "一人で遊ぶ携帯ゲーム機やヘッドセット、みんなで観戦するためのプロジェクターを紹介します。",
+      "ko": "혼자 즐길 휴대용 게임기와 헤드셋부터 여럿이 함께 지켜볼 프로젝터까지 화면 크기에 맞게 골라 보세요."
+    }
+  },
+  {
+    "name": {
+      "en": "New",
+      "zh": "新品",
+      "ja": "新着",
+      "ko": "신상품"
+    },
+    "slug": "new",
+    "description": {
+      "en": "See what’s just joined the collection, from the Arc Watch and Module Keyboard to the Mint Handheld. Alongside the familiar shapes of a watch or a laptop, you’ll find a few unexpected faces in Orbitec’s family of small home robots.",
+      "zh": "从 Arc 手表、Module 键盘到 Mint 掌机，这里收录了最近加入的设备。除了熟悉的手表和笔记本电脑，还能在 Orbitec 的家用机器人系列里见到几张有趣的新面孔。",
+      "ja": "Arc ウォッチから Module キーボード、Mint の携帯ゲーム機まで、新しく加わった機器をまとめました。見慣れた腕時計やノートパソコンに加え、Orbitec の小さな家庭用ロボットにも新しい顔ぶれが揃っています。",
+      "ko": "Arc 시계부터 Module 키보드와 Mint 휴대용 게임기까지 새로 들어온 기기를 모았습니다. 익숙한 시계와 노트북 사이에서 Orbitec의 작은 가정용 로봇 식구들도 만나 보세요."
+    },
+    "color": "#0f766e",
+    "sortOrder": 40,
+    "isActive": true,
+    "seoTitle": {
+      "en": "New arrivals in tech and home robotics | Zivo Devices",
+      "zh": "数码新品与家用机器人上新 | Zivo Devices",
+      "ja": "新着デバイスと家庭用ロボット | Zivo Devices",
+      "ko": "신제품과 홈 로봇 소식 | Zivo Devices"
+    },
+    "seoDescription": {
+      "en": "See the latest additions side by side, including the Arc Watch, Mint handheld, Fold drone and Orbitec robot collection.",
+      "zh": "集中查看新加入目录的 Arc 手表、Mint 掌机和 Fold 无人机，还有 Orbitec 的桌面机器人与两款机器犬。",
+      "ja": "新しく加わった腕時計や携帯ゲーム機、折りたたみドローンとOrbitecのロボットシリーズを一覧で確認できます。",
+      "ko": "새로 등록된 아크 워치, 민트 게임기, 폴드 드론과 Orbitec의 탁상용 로봇 및 로봇 강아지를 한눈에 살펴보세요."
+    }
+  }
+]

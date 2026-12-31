@@ -1,0 +1,34 @@
+{
+  "name": {
+    "en": "Orbitec",
+    "zh": "Orbitec",
+    "ja": "Orbitec",
+    "ko": "Orbitec"
+  },
+  "slug": "orbitec",
+  "logo": "orbitec-logo.png",
+  "description": {
+    "en": "Orbitec starts with a bookshelf, a bedside table and the small spaces in between. Put the Nook Speaker beside a stack of records and the Glow Lamp next to your evening read. Then meet the three little robots in the collection. Buddy, Day Pup and Night Pup each bring a different silhouette to the room, even when they’re sitting still.",
+    "zh": "Orbitec 的设计从书架、床头柜和两者之间的小角落开始。把 Nook 音箱放在一摞唱片旁，让 Glow 灯陪你读完睡前的几页书。再来认识系列里的三个小机器人。Buddy、Day Pup 和 Night Pup 各有自己的轮廓，即使安静地待在架子上，也很容易一眼认出。",
+    "ja": "Orbitec が考えるのは、本棚やベッドサイド、その間にある小さな空間です。レコードの隣には Nook スピーカーを、読みかけの本のそばには Glow ランプを。小さなロボットの Buddy、Day Pup、Night Pup は、じっと座っているときもそれぞれ違うシルエットで部屋に個性を添えます。",
+    "ko": "Orbitec은 책장과 침대 옆 협탁, 그 사이의 작은 공간에서 출발합니다. 쌓아 둔 음반 옆에 Nook 스피커를 놓고 잠들기 전 읽는 책 곁에는 Glow 조명을 두세요. 작은 로봇 세 친구도 만나 보세요. Buddy와 Day Pup, Night Pup은 가만히 앉아 있어도 저마다 다른 윤곽으로 방에 개성을 더합니다."
+  },
+  "website": "",
+  "categoryNames": [
+    "Smart home"
+  ],
+  "sortOrder": 50,
+  "isActive": true,
+  "seoTitle": {
+    "en": "Orbitec · Lighting, sound and home robots | Zivo Devices",
+    "zh": "Orbitec 灯光、音箱与家用机器人 | Zivo Devices",
+    "ja": "Orbitec 照明・音響・家庭用ロボット | Zivo Devices",
+    "ko": "Orbitec 조명과 스피커, 홈 로봇 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Explore the Glow lamp and Nook speaker for a bedside setup, then meet Buddy and the Day Pup and Night Pup robot dogs.",
+    "zh": "用 Glow 灯和 Nook 音箱布置床头角落，再认识桌上的 Buddy 和一明一暗两只 Pup 机器犬。",
+    "ja": "枕元に合わせるランプとスピーカーから、机の上のバディや2匹のロボット犬まで紹介します。",
+    "ko": "침대 옆에 둘 글로우 램프와 눅 스피커부터 책상 위 버디와 로봇 강아지 두 마리까지 만나 보세요."
+  }
+}

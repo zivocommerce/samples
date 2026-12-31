@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / official-pack",
+  "type": "object",
+  "properties": {
+    "pack": {
+      "type": "string",
+      "enum": [
+        "site-settings",
+        "seo-pages",
+        "brandCategories",
+        "categories",
+        "tags",
+        "brandsData",
+        "menus",
+        "productData",
+        "shipping-templates",
+        "blogCategories",
+        "blogPosts",
+        "carousel",
+        "layout",
+        "promotions"
+      ],
+      "description": "Selected import step and folder name."
+    },
+    "theme": {
+      "type": "string",
+      "pattern": "\\S",
+      "description": "Match officialImportTheme."
+    },
+    "schemaVersion": {
+      "const": 1
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "pack",
+    "theme"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / menus",
+  "type": "object",
+  "properties": {
+    "itemsByLanguage": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "$ref": "#/definitions/node"
+        },
+        "minItems": 1
+      },
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "\\S"
+      },
+      "description": "Installed language to ordered menu tree."
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "itemsByLanguage"
+  ],
+  "definitions": {
+    "node": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Unique within one language tree."
+        },
+        "label": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Visible menu text."
+        },
+        "imageKey": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Image key or brandsData/<slug>/img/filename reference."
+        },
+        "link": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "home",
+                "products",
+                "categories",
+                "brands",
+                "tags",
+                "blog",
+                "category",
+                "brand",
+                "tag",
+                "product",
+                "blogCategory",
+                "post",
+                "page",
+                "promotion",
+                "url",
+                "external"
+              ],
+              "description": "Destination kind. Legacy page links become post links."
+            },
+            "slug": {
+              "type": "string",
+              "pattern": "^[^/?#\\s]+$",
+              "description": "Target slug for a record link."
+            },
+            "promotionId": {
+              "type": "string",
+              "pattern": "^[^/?#\\s]+$",
+              "description": "Promotion route identifier."
+            },
+            "path": {
+              "type": "string",
+              "pattern": "^(?!//|[Hh][Tt][Tt][Pp][Ss]?:)\\S+",
+              "description": "Internal site path."
+            },
+            "url": {
+              "type": "string",
+              "pattern": "^https?://[^/\\s]+",
+              "description": "Absolute HTTP or HTTPS destination."
+            }
+          },
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "category",
+                      "brand",
+                      "tag",
+                      "product",
+                      "blogCategory",
+                      "post",
+                      "page"
+                    ]
+                  }
+                },
+                "required": [
+                  "type"
+                ]
+              },
+              "then": {
+                "required": [
+                  "slug"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "promotion"
+                    ]
+                  }
+                },
+                "required": [
+                  "type"
+                ]
+              },
+              "then": {
+                "required": [
+                  "promotionId"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "url"
+                    ]
+                  }
+                },
+                "required": [
+                  "type"
+                ]
+              },
+              "then": {
+                "required": [
+                  "path"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "external"
+                    ]
+                  }
+                },
+                "required": [
+                  "type"
+                ]
+              },
+              "then": {
+                "required": [
+                  "url"
+                ]
+              }
+            }
+          ],
+          "required": [
+            "type"
+          ],
+          "description": "Choose the fields for the destination type."
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/node"
+          },
+          "minItems": 0,
+          "description": "Nested menu nodes. Use [] on leaves."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "link",
+        "children"
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ZivoCommerce / blogPosts",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/post"
+    },
+    {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/post"
+      },
+      "minItems": 1
+    }
+  ],
+  "definitions": {
+    "post": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Article title."
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Stable key. Keep it unique within this collection."
+        },
+        "language": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Enabled content language, such as en."
+        },
+        "content": {
+          "type": "string",
+          "description": "Article HTML. The editor policy applies: no inline styles or custom id attributes."
+        },
+        "excerpt": {
+          "type": "string",
+          "description": "Short summary."
+        },
+        "categorySlug": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Existing blog category slug."
+        },
+        "coverImage": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Image filename in the article’s img/ folder."
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 0,
+          "description": "Article tag strings.",
+          "default": []
+        },
+        "isPublished": {
+          "type": "boolean",
+          "description": "Explicitly set false for drafts.",
+          "default": true
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Defaults to import time for published posts and null for drafts."
+        },
+        "seoTitle": {
+          "type": "string",
+          "description": "Search title."
+        },
+        "seoDescription": {
+          "type": "string",
+          "description": "Search summary."
+        },
+        "authorId": {
+          "type": "string",
+          "description": "Legacy metadata. Ignored by the import form."
+        },
+        "viewCount": {
+          "type": "integer",
+          "description": "Legacy counter. Ignored by the import form."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "language",
+        "categorySlug",
+        "title",
+        "content"
+      ]
+    }
+  }
+}

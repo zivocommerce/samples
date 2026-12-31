@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "zivo-block-1",
+    "image": "zivo-block-audio.jpg",
+    "url": "/category/audio",
+    "position": "BLOCK",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "en",
+    "title": {
+      "en": "Listen closer"
+    },
+    "subtitle": {
+      "en": "Headphones, speakers, and a desk microphone."
+    },
+    "buttonText": {
+      "en": "Browse"
+    }
+  },
+  {
+    "slug": "zivo-block-1",
+    "image": "zivo-block-audio.jpg",
+    "url": "/category/audio",
+    "position": "BLOCK",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "zh",
+    "title": {
+      "zh": "听得更近"
+    },
+    "subtitle": {
+      "zh": "耳机、音箱和桌面麦克风。"
+    },
+    "buttonText": {
+      "zh": "浏览"
+    }
+  },
+  {
+    "slug": "zivo-block-1",
+    "image": "zivo-block-audio.jpg",
+    "url": "/category/audio",
+    "position": "BLOCK",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "ja",
+    "title": {
+      "ja": "もっと近く聴く"
+    },
+    "subtitle": {
+      "ja": "ヘッドホン、スピーカー、デスクマイク。"
+    },
+    "buttonText": {
+      "ja": "見る"
+    }
+  },
+  {
+    "slug": "zivo-block-1",
+    "image": "zivo-block-audio.jpg",
+    "url": "/category/audio",
+    "position": "BLOCK",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "ko",
+    "title": {
+      "ko": "더 가까이 듣기"
+    },
+    "subtitle": {
+      "ko": "헤드폰, 스피커, 데스크 마이크."
+    },
+    "buttonText": {
+      "ko": "둘러보기"
+    }
+  },
+  {
+    "slug": "zivo-block-2",
+    "image": "zivo-block-imaging.jpg",
+    "url": "/category/imaging",
+    "position": "BLOCK",
+    "sortOrder": 1,
+    "isActive": true,
+    "locale": "en",
+    "title": {
+      "en": "Keep the frame"
+    },
+    "subtitle": {
+      "en": "Cameras for rooms, desks, and travel."
+    },
+    "buttonText": {
+      "en": "Browse"
+    }
+  },
+  {
+    "slug": "zivo-block-2",
+    "image": "zivo-block-imaging.jpg",
+    "url": "/category/imaging",
+    "position": "BLOCK",
+    "sortOrder": 1,
+    "isActive": true,
+    "locale": "zh",
+    "title": {
+      "zh": "留下画面"
+    },
+    "subtitle": {
+      "zh": "房间、桌面和出行用的相机。"
+    },
+    "buttonText": {
+      "zh": "浏览"
+    }
+  },
+  {
+    "slug": "zivo-block-2",
+    "image": "zivo-block-imaging.jpg",
+    "url": "/category/imaging",
+    "position": "BLOCK",
+    "sortOrder": 1,
+    "isActive": true,
+    "locale": "ja",
+    "title": {
+      "ja": "画面を残す"
+    },
+    "subtitle": {
+      "ja": "部屋、机、移動のためのカメラ。"
+    },
+    "buttonText": {
+      "ja": "見る"
+    }
+  },
+  {
+    "slug": "zivo-block-2",
+    "image": "zivo-block-imaging.jpg",
+    "url": "/category/imaging",
+    "position": "BLOCK",
+    "sortOrder": 1,
+    "isActive": true,
+    "locale": "ko",
+    "title": {
+      "ko": "장면을 남기다"
+    },
+    "subtitle": {
+      "ko": "방, 책상, 이동을 위한 카메라."
+    },
+    "buttonText": {
+      "ko": "둘러보기"
+    }
+  },
+  {
+    "slug": "zivo-block-3",
+    "image": "zivo-block-desk.jpg",
+    "url": "/category/computing",
+    "position": "BLOCK",
+    "sortOrder": 2,
+    "isActive": true,
+    "locale": "en",
+    "title": {
+      "en": "Clear the desk"
+    },
+    "subtitle": {
+      "en": "Keyboards and computers for a small workspace."
+    },
+    "buttonText": {
+      "en": "Browse"
+    }
+  },
+  {
+    "slug": "zivo-block-3",
+    "image": "zivo-block-desk.jpg",
+    "url": "/category/computing",
+    "position": "BLOCK",
+    "sortOrder": 2,
+    "isActive": true,
+    "locale": "zh",
+    "title": {
+      "zh": "把桌面清空"
+    },
+    "subtitle": {
+      "zh": "小工作区用的键盘和电脑。"
+    },
+    "buttonText": {
+      "zh": "浏览"
+    }
+  },
+  {
+    "slug": "zivo-block-3",
+    "image": "zivo-block-desk.jpg",
+    "url": "/category/computing",
+    "position": "BLOCK",
+    "sortOrder": 2,
+    "isActive": true,
+    "locale": "ja",
+    "title": {
+      "ja": "机を空ける"
+    },
+    "subtitle": {
+      "ja": "小さな作業場所のためのキーボードとコンピューター。"
+    },
+    "buttonText": {
+      "ja": "見る"
+    }
+  },
+  {
+    "slug": "zivo-block-3",
+    "image": "zivo-block-desk.jpg",
+    "url": "/category/computing",
+    "position": "BLOCK",
+    "sortOrder": 2,
+    "isActive": true,
+    "locale": "ko",
+    "title": {
+      "ko": "책상을 비우다"
+    },
+    "subtitle": {
+      "ko": "작은 작업 공간을 위한 키보드와 컴퓨터."
+    },
+    "buttonText": {
+      "ko": "둘러보기"
+    }
+  },
+  {
+    "slug": "zivo-page-hero",
+    "url": "",
+    "position": "PAGE_HERO",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "en",
+    "subtitle": {
+      "en": "Sample devices for a complete storefront."
+    },
+    "backgroundColor": "#e8eaed"
+  },
+  {
+    "slug": "zivo-page-hero",
+    "url": "",
+    "position": "PAGE_HERO",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "zh",
+    "subtitle": {
+      "zh": "完整店面用的样品设备。"
+    },
+    "backgroundColor": "#e8eaed"
+  },
+  {
+    "slug": "zivo-page-hero",
+    "url": "",
+    "position": "PAGE_HERO",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "ja",
+    "subtitle": {
+      "ja": "店全体のためのサンプル機器。"
+    },
+    "backgroundColor": "#e8eaed"
+  },
+  {
+    "slug": "zivo-page-hero",
+    "url": "",
+    "position": "PAGE_HERO",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "ko",
+    "subtitle": {
+      "ko": "가게 전체를 위한 샘플 기기."
+    },
+    "backgroundColor": "#e8eaed"
+  },
+  {
+    "slug": "zivo-cta",
+    "url": "/products",
+    "position": "CTA",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "en",
+    "title": {
+      "en": "Browse the device catalog"
+    },
+    "subtitle": {
+      "en": "Sample products for template display. Nothing is for sale."
+    },
+    "buttonText": {
+      "en": "See products"
+    },
+    "backgroundColor": "#e8eaed"
+  },
+  {
+    "slug": "zivo-cta",
+    "url": "/products",
+    "position": "CTA",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "zh",
+    "title": {
+      "zh": "浏览设备目录"
+    },
+    "subtitle": {
+      "zh": "模板展示用样品。商品不出售。"
+    },
+    "buttonText": {
+      "zh": "查看商品"
+    },
+    "backgroundColor": "#e8eaed"
+  },
+  {
+    "slug": "zivo-cta",
+    "url": "/products",
+    "position": "CTA",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "ja",
+    "title": {
+      "ja": "デバイスカタログを見る"
+    },
+    "subtitle": {
+      "ja": "テンプレート展示用サンプル。販売しません。"
+    },
+    "buttonText": {
+      "ja": "商品を見る"
+    },
+    "backgroundColor": "#e8eaed"
+  },
+  {
+    "slug": "zivo-cta",
+    "url": "/products",
+    "position": "CTA",
+    "sortOrder": 0,
+    "isActive": true,
+    "locale": "ko",
+    "title": {
+      "ko": "기기 카탈로그 보기"
+    },
+    "subtitle": {
+      "ko": "템플릿 전시용 샘플. 판매하지 않습니다."
+    },
+    "buttonText": {
+      "ko": "상품 보기"
+    },
+    "backgroundColor": "#e8eaed"
+  }
+]

@@ -1,0 +1,1000 @@
+{
+  "itemsByLanguage": {
+    "en": [
+      {
+        "id": "home",
+        "label": "Home",
+        "imageKey": null,
+        "link": {
+          "type": "home"
+        },
+        "children": []
+      },
+      {
+        "id": "products",
+        "label": "Products",
+        "imageKey": null,
+        "link": {
+          "type": "products"
+        },
+        "children": []
+      },
+      {
+        "id": "categories",
+        "label": "Categories",
+        "imageKey": null,
+        "link": {
+          "type": "categories"
+        },
+        "children": [
+          {
+            "id": "categories__personal",
+            "label": "Personal devices",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "personal"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__audio",
+            "label": "Audio",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "audio"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__computing",
+            "label": "Computing",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "computing"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__imaging",
+            "label": "Imaging",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "imaging"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__play",
+            "label": "Play",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "play"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__home",
+            "label": "Home devices",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "home"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "brands",
+        "label": "Brands",
+        "imageKey": null,
+        "link": {
+          "type": "brands"
+        },
+        "children": [
+          {
+            "id": "brands__vecaro",
+            "label": "Vecaro",
+            "imageKey": "brandsData/vecaro/img/vecaro-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "vecaro"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__pixen",
+            "label": "Pixen",
+            "imageKey": "brandsData/pixen/img/pixen-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "pixen"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__xyron",
+            "label": "Xyron",
+            "imageKey": "brandsData/xyron/img/xyron-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "xyron"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__aeronix",
+            "label": "Aeronix",
+            "imageKey": "brandsData/aeronix/img/aeronix-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "aeronix"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__nexvolt",
+            "label": "Nexvolt",
+            "imageKey": "brandsData/nexvolt/img/nexvolt-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "nexvolt"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__orbitec",
+            "label": "Orbitec",
+            "imageKey": "brandsData/orbitec/img/orbitec-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "orbitec"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "tags",
+        "label": "Tags",
+        "imageKey": null,
+        "link": {
+          "type": "tags"
+        },
+        "children": [
+          {
+            "id": "tags__wireless",
+            "label": "Wireless",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "wireless"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__travel",
+            "label": "Travel",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "travel"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__desk",
+            "label": "Desk",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "desk"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__outdoor",
+            "label": "Outdoor",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "outdoor"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__creator",
+            "label": "Creator",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "creator"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__gaming",
+            "label": "Gaming",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "gaming"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__new",
+            "label": "New",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "new"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "blog",
+        "label": "Journal",
+        "imageKey": null,
+        "link": {
+          "type": "blog"
+        },
+        "children": []
+      }
+    ],
+    "zh": [
+      {
+        "id": "home",
+        "label": "首页",
+        "imageKey": null,
+        "link": {
+          "type": "home"
+        },
+        "children": []
+      },
+      {
+        "id": "products",
+        "label": "商品",
+        "imageKey": null,
+        "link": {
+          "type": "products"
+        },
+        "children": []
+      },
+      {
+        "id": "categories",
+        "label": "分类",
+        "imageKey": null,
+        "link": {
+          "type": "categories"
+        },
+        "children": [
+          {
+            "id": "categories__personal",
+            "label": "个人设备",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "personal"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__audio",
+            "label": "音频",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "audio"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__computing",
+            "label": "电脑与桌面",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "computing"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__imaging",
+            "label": "影像",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "imaging"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__play",
+            "label": "娱乐",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "play"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__home",
+            "label": "家居设备",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "home"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "brands",
+        "label": "品牌",
+        "imageKey": null,
+        "link": {
+          "type": "brands"
+        },
+        "children": [
+          {
+            "id": "brands__vecaro",
+            "label": "Vecaro",
+            "imageKey": "brandsData/vecaro/img/vecaro-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "vecaro"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__pixen",
+            "label": "Pixen",
+            "imageKey": "brandsData/pixen/img/pixen-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "pixen"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__xyron",
+            "label": "Xyron",
+            "imageKey": "brandsData/xyron/img/xyron-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "xyron"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__aeronix",
+            "label": "Aeronix",
+            "imageKey": "brandsData/aeronix/img/aeronix-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "aeronix"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__nexvolt",
+            "label": "Nexvolt",
+            "imageKey": "brandsData/nexvolt/img/nexvolt-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "nexvolt"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__orbitec",
+            "label": "Orbitec",
+            "imageKey": "brandsData/orbitec/img/orbitec-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "orbitec"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "tags",
+        "label": "标签",
+        "imageKey": null,
+        "link": {
+          "type": "tags"
+        },
+        "children": [
+          {
+            "id": "tags__wireless",
+            "label": "无线",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "wireless"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__travel",
+            "label": "出行",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "travel"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__desk",
+            "label": "桌面",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "desk"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__outdoor",
+            "label": "户外",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "outdoor"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__creator",
+            "label": "创作",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "creator"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__gaming",
+            "label": "游戏",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "gaming"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__new",
+            "label": "新品",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "new"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "blog",
+        "label": "日志",
+        "imageKey": null,
+        "link": {
+          "type": "blog"
+        },
+        "children": []
+      }
+    ],
+    "ja": [
+      {
+        "id": "home",
+        "label": "ホーム",
+        "imageKey": null,
+        "link": {
+          "type": "home"
+        },
+        "children": []
+      },
+      {
+        "id": "products",
+        "label": "商品",
+        "imageKey": null,
+        "link": {
+          "type": "products"
+        },
+        "children": []
+      },
+      {
+        "id": "categories",
+        "label": "カテゴリー",
+        "imageKey": null,
+        "link": {
+          "type": "categories"
+        },
+        "children": [
+          {
+            "id": "categories__personal",
+            "label": "パーソナルデバイス",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "personal"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__audio",
+            "label": "オーディオ",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "audio"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__computing",
+            "label": "コンピューティング",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "computing"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__imaging",
+            "label": "イメージング",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "imaging"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__play",
+            "label": "プレイ",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "play"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__home",
+            "label": "ホームデバイス",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "home"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "brands",
+        "label": "ブランド",
+        "imageKey": null,
+        "link": {
+          "type": "brands"
+        },
+        "children": [
+          {
+            "id": "brands__vecaro",
+            "label": "Vecaro",
+            "imageKey": "brandsData/vecaro/img/vecaro-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "vecaro"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__pixen",
+            "label": "Pixen",
+            "imageKey": "brandsData/pixen/img/pixen-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "pixen"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__xyron",
+            "label": "Xyron",
+            "imageKey": "brandsData/xyron/img/xyron-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "xyron"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__aeronix",
+            "label": "Aeronix",
+            "imageKey": "brandsData/aeronix/img/aeronix-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "aeronix"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__nexvolt",
+            "label": "Nexvolt",
+            "imageKey": "brandsData/nexvolt/img/nexvolt-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "nexvolt"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__orbitec",
+            "label": "Orbitec",
+            "imageKey": "brandsData/orbitec/img/orbitec-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "orbitec"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "tags",
+        "label": "タグ",
+        "imageKey": null,
+        "link": {
+          "type": "tags"
+        },
+        "children": [
+          {
+            "id": "tags__wireless",
+            "label": "ワイヤレス",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "wireless"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__travel",
+            "label": "トラベル",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "travel"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__desk",
+            "label": "デスク",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "desk"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__outdoor",
+            "label": "アウトドア",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "outdoor"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__creator",
+            "label": "クリエイター",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "creator"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__gaming",
+            "label": "ゲーム",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "gaming"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__new",
+            "label": "新着",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "new"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "blog",
+        "label": "ジャーナル",
+        "imageKey": null,
+        "link": {
+          "type": "blog"
+        },
+        "children": []
+      }
+    ],
+    "ko": [
+      {
+        "id": "home",
+        "label": "홈",
+        "imageKey": null,
+        "link": {
+          "type": "home"
+        },
+        "children": []
+      },
+      {
+        "id": "products",
+        "label": "상품",
+        "imageKey": null,
+        "link": {
+          "type": "products"
+        },
+        "children": []
+      },
+      {
+        "id": "categories",
+        "label": "카테고리",
+        "imageKey": null,
+        "link": {
+          "type": "categories"
+        },
+        "children": [
+          {
+            "id": "categories__personal",
+            "label": "개인 기기",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "personal"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__audio",
+            "label": "오디오",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "audio"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__computing",
+            "label": "컴퓨팅",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "computing"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__imaging",
+            "label": "이미징",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "imaging"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__play",
+            "label": "플레이",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "play"
+            },
+            "children": []
+          },
+          {
+            "id": "categories__home",
+            "label": "홈 디바이스",
+            "imageKey": null,
+            "link": {
+              "type": "category",
+              "slug": "home"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "brands",
+        "label": "브랜드",
+        "imageKey": null,
+        "link": {
+          "type": "brands"
+        },
+        "children": [
+          {
+            "id": "brands__vecaro",
+            "label": "Vecaro",
+            "imageKey": "brandsData/vecaro/img/vecaro-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "vecaro"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__pixen",
+            "label": "Pixen",
+            "imageKey": "brandsData/pixen/img/pixen-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "pixen"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__xyron",
+            "label": "Xyron",
+            "imageKey": "brandsData/xyron/img/xyron-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "xyron"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__aeronix",
+            "label": "Aeronix",
+            "imageKey": "brandsData/aeronix/img/aeronix-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "aeronix"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__nexvolt",
+            "label": "Nexvolt",
+            "imageKey": "brandsData/nexvolt/img/nexvolt-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "nexvolt"
+            },
+            "children": []
+          },
+          {
+            "id": "brands__orbitec",
+            "label": "Orbitec",
+            "imageKey": "brandsData/orbitec/img/orbitec-logo.png",
+            "link": {
+              "type": "brand",
+              "slug": "orbitec"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "tags",
+        "label": "태그",
+        "imageKey": null,
+        "link": {
+          "type": "tags"
+        },
+        "children": [
+          {
+            "id": "tags__wireless",
+            "label": "무선",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "wireless"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__travel",
+            "label": "여행",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "travel"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__desk",
+            "label": "데스크",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "desk"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__outdoor",
+            "label": "아웃도어",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "outdoor"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__creator",
+            "label": "크리에이터",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "creator"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__gaming",
+            "label": "게임",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "gaming"
+            },
+            "children": []
+          },
+          {
+            "id": "tags__new",
+            "label": "신상품",
+            "imageKey": null,
+            "link": {
+              "type": "tag",
+              "slug": "new"
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "blog",
+        "label": "저널",
+        "imageKey": null,
+        "link": {
+          "type": "blog"
+        },
+        "children": []
+      }
+    ]
+  }
+}

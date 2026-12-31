@@ -1,0 +1,138 @@
+{
+  "name": {
+    "en": "Pocket Handheld Compact Gaming Handheld with a Bright Front Screen",
+    "zh": "口袋掌机 紧凑游戏掌机 正面亮屏便于随身游玩",
+    "ja": "ポケットハンドヘルド 明るい前面画面のコンパクト携帯ゲーム機",
+    "ko": "포켓 핸드헬드 밝은 전면 화면의 컴팩트 휴대용 게임기"
+  },
+  "slug": "nexvolt-pocket-handheld",
+  "description": {
+    "en": "Pocket Handheld is a cream handheld console with a wide screen and integrated controls. It is the lighter Nexvolt play device for a bag or a sofa.",
+    "zh": "口袋掌机是奶油色掌机，宽屏，按键集成在机身上。它是更轻的 Nexvolt 娱乐设备，适合放进包里或沙发上玩。",
+    "ja": "ポケットハンドヘルドは広い画面と一体操作のクリーム携帯ゲーム機です。バッグやソファ向けの軽い Nexvolt プレイ機器です。",
+    "ko": "포켓 핸드헬드는 넓은 화면과 일체형 조작부의 크림색 기기입니다. 가방이나 소파를 위한 더 가벼운 Nexvolt 플레이 기기입니다."
+  },
+  "hasVariants": true,
+  "variants": [
+    {
+      "sku": "NV-HAND-GRAPHITE",
+      "price": {
+        "USD": "279"
+      },
+      "salePrice": {},
+      "stock": 47,
+      "attributes": {
+        "en": {
+          "Finish": "Graphite"
+        },
+        "zh": {
+          "外观": "石墨灰"
+        },
+        "ja": {
+          "仕上げ": "グラファイト"
+        },
+        "ko": {
+          "마감": "그래파이트"
+        }
+      },
+      "images": [
+        "nexvolt-pocket-handheld-01.jpg",
+        "nexvolt-pocket-handheld-02.jpg"
+      ]
+    },
+    {
+      "sku": "NV-HAND-CREAM",
+      "price": {
+        "USD": "279"
+      },
+      "salePrice": {},
+      "stock": 47,
+      "attributes": {
+        "en": {
+          "Finish": "Cream"
+        },
+        "zh": {
+          "外观": "奶油白"
+        },
+        "ja": {
+          "仕上げ": "クリーム"
+        },
+        "ko": {
+          "마감": "크림"
+        }
+      },
+      "images": [
+        "nexvolt-pocket-handheld-03.jpg",
+        "nexvolt-pocket-handheld-04.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Pocket Handheld Compact Gaming Handheld with a Bright Front Screen</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Wide-screen pocket console</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pocket-handheld-01.jpg\" alt=\"Pocket Handheld Compact Gaming Handheld with a Bright Front Screen · 1\"></figure><figure><img src=\"nexvolt-pocket-handheld-02.jpg\" alt=\"Pocket Handheld Compact Gaming Handheld with a Bright Front Screen · 2\"></figure><figure><img src=\"nexvolt-pocket-handheld-03.jpg\" alt=\"Pocket Handheld Compact Gaming Handheld with a Bright Front Screen · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The cream shell is the bright piece in a mostly graphite catalog. The gallery shows several angles of the same handheld.</p></section><section><h3>Everyday use</h3><p>Use it when Mint Handheld feels too dark for the sample play story.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Cream handheld shell</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi and Bluetooth</td></tr><tr><th scope=\"row\">In the box</th><td>Handheld, cable</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">口袋掌机 紧凑游戏掌机 正面亮屏便于随身游玩</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">宽屏口袋掌机</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pocket-handheld-01.jpg\" alt=\"口袋掌机 紧凑游戏掌机 正面亮屏便于随身游玩 · 1\"></figure><figure><img src=\"nexvolt-pocket-handheld-02.jpg\" alt=\"口袋掌机 紧凑游戏掌机 正面亮屏便于随身游玩 · 2\"></figure><figure><img src=\"nexvolt-pocket-handheld-03.jpg\" alt=\"口袋掌机 紧凑游戏掌机 正面亮屏便于随身游玩 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>奶油色外壳是偏石墨目录里较亮的一件。图库用多个角度展示同一台掌机。</p></section><section><h3>使用场景</h3><p>样品娱乐故事里如果薄荷掌机显得太暗，可以用这一台。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>奶油色掌机外壳</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi 与蓝牙</td></tr><tr><th scope=\"row\">包装</th><td>掌机、线缆</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">ポケットハンドヘルド 明るい前面画面のコンパクト携帯ゲーム機</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">ワイド画面のポケット機</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pocket-handheld-01.jpg\" alt=\"ポケットハンドヘルド 明るい前面画面のコンパクト携帯ゲーム機 · 1\"></figure><figure><img src=\"nexvolt-pocket-handheld-02.jpg\" alt=\"ポケットハンドヘルド 明るい前面画面のコンパクト携帯ゲーム機 · 2\"></figure><figure><img src=\"nexvolt-pocket-handheld-03.jpg\" alt=\"ポケットハンドヘルド 明るい前面画面のコンパクト携帯ゲーム機 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>クリームのシェルはグラファイト中心のカタログで明るい一台です。ギャラリーは同じ携帯機を複数角度で見せます。</p></section><section><h3>使用シーン</h3><p>見本のプレイの話でミントハンドヘルドが暗すぎるときはこちらを使います。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>クリームの携帯機シェル</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi と Bluetooth</td></tr><tr><th scope=\"row\">同梱</th><td>携帯機、ケーブル</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">포켓 핸드헬드 밝은 전면 화면의 컴팩트 휴대용 게임기</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">와이드 화면 포켓 콘솔</span></p><div class=\"zivo-gallery\"><figure><img src=\"nexvolt-pocket-handheld-01.jpg\" alt=\"포켓 핸드헬드 밝은 전면 화면의 컴팩트 휴대용 게임기 · 1\"></figure><figure><img src=\"nexvolt-pocket-handheld-02.jpg\" alt=\"포켓 핸드헬드 밝은 전면 화면의 컴팩트 휴대용 게임기 · 2\"></figure><figure><img src=\"nexvolt-pocket-handheld-03.jpg\" alt=\"포켓 핸드헬드 밝은 전면 화면의 컴팩트 휴대용 게임기 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>크림 셸은 그래파이트 위주의 카탈로그에서 밝은 기기입니다. 갤러리는 같은 휴대용 게임기를 여러 각도로 보여 줍니다.</p></section><section><h3>사용 장면</h3><p>샘플 플레이 이야기에서 민트 기기가 너무 어두우면 이쪽을 쓸 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>크림 휴대용 게임기 셸</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi와 블루투스</td></tr><tr><th scope=\"row\">구성</th><td>휴대용 게임기, 케이블</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "nexvolt",
+  "categorySlug": "play",
+  "tagSlugs": [
+    "travel",
+    "gaming"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 370,
+  "specifications": {
+    "en": {
+      "Brand": "Nexvolt",
+      "Product": "Pocket Handheld Compact Gaming Handheld with a Bright Front Screen",
+      "Finish": "Cream handheld shell",
+      "Key feature": "Wide-screen pocket console",
+      "Connectivity": "Wi-Fi and Bluetooth",
+      "In the box": "Handheld, cable"
+    },
+    "zh": {
+      "品牌": "Nexvolt",
+      "品名": "口袋掌机 紧凑游戏掌机 正面亮屏便于随身游玩",
+      "外观": "奶油色掌机外壳",
+      "主要特点": "宽屏口袋掌机",
+      "连接": "Wi-Fi 与蓝牙",
+      "包装": "掌机、线缆"
+    },
+    "ja": {
+      "ブランド": "Nexvolt",
+      "品名": "ポケットハンドヘルド 明るい前面画面のコンパクト携帯ゲーム機",
+      "仕上げ": "クリームの携帯機シェル",
+      "主な特徴": "ワイド画面のポケット機",
+      "接続": "Wi-Fi と Bluetooth",
+      "同梱": "携帯機、ケーブル"
+    },
+    "ko": {
+      "브랜드": "Nexvolt",
+      "품명": "포켓 핸드헬드 밝은 전면 화면의 컴팩트 휴대용 게임기",
+      "마감": "크림 휴대용 게임기 셸",
+      "주요 특징": "와이드 화면 포켓 콘솔",
+      "연결": "Wi-Fi와 블루투스",
+      "구성": "휴대용 게임기, 케이블"
+    }
+  },
+  "currency": "USD",
+  "weight": 0.39,
+  "dimensions": {
+    "length": "102",
+    "width": "240",
+    "height": "18"
+  },
+  "seoTitle": {
+    "en": "Nexvolt Pocket · Compact handheld console | Zivo Devices",
+    "zh": "Nexvolt 口袋掌机 · 一体式便携游戏机 | Zivo Devices",
+    "ja": "Nexvolt ポケットハンドヘルド 操作ボタン一体型ゲーム機 | Zivo Devices",
+    "ko": "Nexvolt 포켓 핸드헬드 일체형 휴대용 게임기 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Fit a quick game into a train ride. The wide screen and built-in controls travel as one, with no separate controller to pack.",
+    "zh": "宽屏与操作按键集成在同一台掌机上，出门不用另带手柄。坐上列车，就能利用到站前的空当玩一局。",
+    "ja": "ワイド画面とボタンを一体化し、別のコントローラーを持たずに出発。電車での短い移動時間にも遊べます。",
+    "ko": "넓은 화면과 조작 버튼을 한 몸에 담았습니다. 별도 컨트롤러 없이 기차에서 잠깐씩 게임을 즐겨 보세요."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "pickupEnabled": true,
+  "pickupPoints": [
+    {
+      "name": "Zivo Devices Demo Counter",
+      "code": "ZIVO-DEMO",
+      "phone": "+1 213 555 0100",
+      "country": "US",
+      "province": "CA",
+      "city": "Los Angeles",
+      "addressLine1": "100 Demo Street",
+      "postalCode": "90021",
+      "businessHours": "Mon–Sat 10:00–18:00",
+      "instructions": "Sample pickup point for the Zivo Devices catalog demo.",
+      "isActive": true,
+      "sortOrder": 0
+    }
+  ],
+  "templates": [
+    {
+      "name": "Device flat rate $12",
+      "description": "Sample shipping for the Zivo Devices electronics catalog.",
+      "type": "fixed",
+      "isActive": true,
+      "config": {
+        "default": {
+          "options": [
+            {
+              "name": "Standard",
+              "basePrice": 12,
+              "perItemPrice": 0,
+              "freeShippingQty": null,
+              "freeShippingAmount": 200,
+              "estimatedDays": 7
+            },
+            {
+              "name": "Express",
+              "basePrice": 28,
+              "perItemPrice": 0,
+              "freeShippingQty": null,
+              "freeShippingAmount": null,
+              "estimatedDays": 3
+            }
+          ]
+        }
+      },
+      "skus": [
+        "VC-WATCH",
+        "VC-RING",
+        "VC-PHONE",
+        "VC-HALO",
+        "VC-BUDS-GRAPHITE",
+        "VC-BUDS-CREAM",
+        "OT-NOOK",
+        "AX-FIELD",
+        "PX-MIC",
+        "PX-MOD",
+        "PX-RAIL",
+        "PX-MOUSE",
+        "XY-FOLIO",
+        "XY-TAB",
+        "XY-DISP",
+        "XY-CUBE",
+        "XY-SSD",
+        "XY-CHG",
+        "PX-WEBCAM",
+        "PX-CAMERA",
+        "AX-TRAIL",
+        "AX-VISOR",
+        "AX-VR",
+        "AX-DRONE",
+        "NV-PAD",
+        "NV-HAND-CREAM",
+        "NV-HAND-GRAPHITE",
+        "NV-MINT",
+        "NV-PROJ",
+        "OT-LAMP",
+        "OT-BUDDY",
+        "OT-NIGHT",
+        "OT-DAY"
+      ]
+    }
+  ]
+}

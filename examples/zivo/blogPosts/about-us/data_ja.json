@@ -1,0 +1,16 @@
+{
+  "title": "私たちについて",
+  "slug": "about-us",
+  "language": "ja",
+  "content": "<p><em>最終更新：2026年12月</em></p><h1>Zivo Devices について</h1><p>Zivo Devices は完全なカタログを見せるための電子サンプル店です。六つの架空ブランドが棚を埋めます。Vecaro はパーソナル、Pixen はクリエイターの机、Xyron はコンピューター、Aeronix は屋外と撮影、Nexvolt は携帯機と投影、Orbitec はホーム棚です。</p><h2>このカタログについて</h2><p>三十一の掲載は展示用です。写真、価格、仕様は商品ページ、絞り込み、ブランドページに実際の分量を持たせるためにあります。この店に実際の販売はありません。</p><h2>店の並び</h2><ul><li>パーソナル：時計、リング、電話</li><li>オーディオ：ヘッドホン、イヤホン、スピーカー、デスクマイク</li><li>コンピューティング：ノート、タブレット、ディスプレイ、ミニ PC、保存、充電器</li><li>イメージング：ウェブカメラ、静止画カメラ、アクションカメラ、バイザーカメラ</li><li>プレイ：ヘッドセット、ドローン、コントローラー、携帯機、プロジェクター</li><li>ホーム：ランプ、スピーカー、コンパニオンロボット</li></ul><p>同じ機器の短いメモは <a href=\"/blog\">ジャーナル</a>、連絡は <a href=\"/post/contact-us\">お問い合わせ</a> へ。</p><figure><img src=\"zivo-carousel-laptop.jpg\" alt=\"私たちについて\"></figure>",
+  "excerpt": "六つの架空ブランドと三十一の展示機器がある電子サンプルカタログ。",
+  "categorySlug": "official",
+  "coverImage": "zivo-carousel-laptop.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "デモストアと架空の6ブランドについて | Zivo Devices",
+  "seoDescription": "31点の機器の写真や価格、仕様を使い、製品一覧や絞り込みを紹介するストアです。実際の販売は行いません。"
+}

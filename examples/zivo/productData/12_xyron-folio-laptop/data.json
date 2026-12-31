@@ -1,0 +1,98 @@
+{
+  "name": {
+    "en": "Folio Laptop Slim Everyday Notebook for Desk Work and Travel",
+    "zh": "对开笔记本 轻薄日常笔记本 适合桌面办公与出行",
+    "ja": "フォリオノート デスク作業と持ち運びに向く薄型ノートPC",
+    "ko": "폴리오 노트북 책상 작업과 이동에 맞는 슬림 노트북"
+  },
+  "slug": "xyron-folio-laptop",
+  "description": {
+    "en": "Folio Laptop is a thin dark notebook with a full keyboard, a wide trackpad, and side speaker grilles. It is the main computer in the Xyron desk set.",
+    "zh": "对开笔记本是轻薄深色笔记本，全尺寸键盘、宽触控板，两侧有扬声器网。它是 Xyron 桌面套装里的主电脑。",
+    "ja": "フォリオノートは薄い暗いノートで、フルキーボード、広いトラックパッド、側面スピーカーがあります。Xyron デスクセットの主機です。",
+    "ko": "폴리오 노트북은 얇은 어두운 노트북으로, 풀 키보드, 넓은 트랙패드, 측면 스피커 그릴이 있습니다. Xyron 데스크 세트의 메인 컴퓨터입니다."
+  },
+  "hasVariants": false,
+  "variants": [
+    {
+      "sku": "XY-FOLIO",
+      "price": {
+        "USD": "1099"
+      },
+      "salePrice": {},
+      "stock": 22,
+      "attributes": {},
+      "images": [
+        "xyron-folio-laptop-01.jpg"
+      ]
+    }
+  ],
+  "detailContent": {
+    "en": "<div><h2 class=\"zivo-text-center\">Folio Laptop Slim Everyday Notebook for Desk Work and Travel</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">Thin notebook with a wide trackpad</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-folio-laptop-01.jpg\" alt=\"Folio Laptop Slim Everyday Notebook for Desk Work and Travel · 1\"></figure><figure><img src=\"xyron-folio-laptop-02.jpg\" alt=\"Folio Laptop Slim Everyday Notebook for Desk Work and Travel · 2\"></figure><figure><img src=\"xyron-folio-laptop-03.jpg\" alt=\"Folio Laptop Slim Everyday Notebook for Desk Work and Travel · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>Design</h3><p>The lid opens to a dark wave wallpaper so the product page has a finished screen, not an empty panel.</p></section><section><h3>Everyday use</h3><p>Add Carry Display and Bar SSD when the sample desk needs a second screen and extra storage.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">Specification</th><th scope=\"col\">Details</th></tr></thead><tbody><tr><th scope=\"row\">Finish</th><td>Dark aluminum chassis</td></tr><tr><th scope=\"row\">Connectivity</th><td>Wi-Fi, Bluetooth, USB-C</td></tr><tr><th scope=\"row\">In the box</th><td>Laptop, USB-C charger</td></tr></tbody></table><p class=\"zivo-note\">This is sample catalog copy for the Zivo Devices demo store. The listing is for storefront display, not a live retail offer.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/products\">Browse all products</a></p></div>",
+    "zh": "<div><h2 class=\"zivo-text-center\">对开笔记本 轻薄日常笔记本 适合桌面办公与出行</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">轻薄笔记本，宽触控板</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-folio-laptop-01.jpg\" alt=\"对开笔记本 轻薄日常笔记本 适合桌面办公与出行 · 1\"></figure><figure><img src=\"xyron-folio-laptop-02.jpg\" alt=\"对开笔记本 轻薄日常笔记本 适合桌面办公与出行 · 2\"></figure><figure><img src=\"xyron-folio-laptop-03.jpg\" alt=\"对开笔记本 轻薄日常笔记本 适合桌面办公与出行 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>设计细节</h3><p>开盖后是深色波浪壁纸，商品页上的屏幕是完整的，不是空白面板。</p></section><section><h3>使用场景</h3><p>样品桌需要第二块屏和额外存储时，可加上随行显示器和条形固态硬盘。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">规格</th><th scope=\"col\">详情</th></tr></thead><tbody><tr><th scope=\"row\">外观</th><td>深色铝制机身</td></tr><tr><th scope=\"row\">连接</th><td>Wi-Fi、蓝牙、USB-C</td></tr><tr><th scope=\"row\">包装</th><td>笔记本、USB-C 充电器</td></tr></tbody></table><p class=\"zivo-note\">这是 Zivo Devices 演示店的样品目录文案。页面用于展示店面，不是真实零售报价。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/zh/products\">浏览全部商品</a></p></div>",
+    "ja": "<div><h2 class=\"zivo-text-center\">フォリオノート デスク作業と持ち運びに向く薄型ノートPC</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">薄いノート、広いトラックパッド</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-folio-laptop-01.jpg\" alt=\"フォリオノート デスク作業と持ち運びに向く薄型ノートPC · 1\"></figure><figure><img src=\"xyron-folio-laptop-02.jpg\" alt=\"フォリオノート デスク作業と持ち運びに向く薄型ノートPC · 2\"></figure><figure><img src=\"xyron-folio-laptop-03.jpg\" alt=\"フォリオノート デスク作業と持ち運びに向く薄型ノートPC · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>デザイン</h3><p>蓋を開くと暗い波の壁紙があり、商品ページの画面は空白ではありません。</p></section><section><h3>使用シーン</h3><p>サンプル机に二画面と追加保存が必要なときはキャリーディスプレイとバーSSD を足します。</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">仕様</th><th scope=\"col\">詳細</th></tr></thead><tbody><tr><th scope=\"row\">仕上げ</th><td>暗いアルミ筐体</td></tr><tr><th scope=\"row\">接続</th><td>Wi-Fi、Bluetooth、USB-C</td></tr><tr><th scope=\"row\">同梱</th><td>ノート、USB-C 充電器</td></tr></tbody></table><p class=\"zivo-note\">これは Zivo Devices デモストアのサンプルカタログ文です。店頭表示用であり、実際の販売ではありません。</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ja/products\">商品一覧を見る</a></p></div>",
+    "ko": "<div><h2 class=\"zivo-text-center\">폴리오 노트북 책상 작업과 이동에 맞는 슬림 노트북</h2><p class=\"zivo-text-center\"><span class=\"zivo-highlight\">얇은 노트북, 넓은 트랙패드</span></p><div class=\"zivo-gallery\"><figure><img src=\"xyron-folio-laptop-01.jpg\" alt=\"폴리오 노트북 책상 작업과 이동에 맞는 슬림 노트북 · 1\"></figure><figure><img src=\"xyron-folio-laptop-02.jpg\" alt=\"폴리오 노트북 책상 작업과 이동에 맞는 슬림 노트북 · 2\"></figure><figure><img src=\"xyron-folio-laptop-03.jpg\" alt=\"폴리오 노트북 책상 작업과 이동에 맞는 슬림 노트북 · 3\"></figure></div><div class=\"zivo-columns\"><section><h3>디자인</h3><p>덮개를 열면 어두운 물결 배경화면이 있어 상품 페이지의 화면이 빈 패널이 아닙니다.</p></section><section><h3>사용 장면</h3><p>샘플 책상에 두 번째 화면과 추가 저장공간이 필요하면 캐리 디스플레이와 바 SSD를 더할 수 있습니다.</p></section></div><table class=\"zivo-table\"><thead><tr><th scope=\"col\">사양</th><th scope=\"col\">상세 정보</th></tr></thead><tbody><tr><th scope=\"row\">마감</th><td>짙은 알루미늄 섀시</td></tr><tr><th scope=\"row\">연결</th><td>Wi-Fi, 블루투스, USB-C</td></tr><tr><th scope=\"row\">구성</th><td>노트북, USB-C 충전기</td></tr></tbody></table><p class=\"zivo-note\">Zivo Devices 데모 스토어의 샘플 카탈로그 문구입니다. 매장 전시용이며 실제 판매가 아닙니다.</p><p class=\"zivo-text-center\"><a class=\"zivo-button\" href=\"/ko/products\">전체 상품 보기</a></p></div>"
+  },
+  "brandSlug": "xyron",
+  "categorySlug": "computing",
+  "tagSlugs": [
+    "travel",
+    "new"
+  ],
+  "isPublished": true,
+  "fulfillmentType": "PHYSICAL",
+  "sortOrder": 330,
+  "specifications": {
+    "en": {
+      "Brand": "Xyron",
+      "Product": "Folio Laptop Slim Everyday Notebook for Desk Work and Travel",
+      "Finish": "Dark aluminum chassis",
+      "Key feature": "Thin notebook with a wide trackpad",
+      "Connectivity": "Wi-Fi, Bluetooth, USB-C",
+      "In the box": "Laptop, USB-C charger"
+    },
+    "zh": {
+      "品牌": "Xyron",
+      "品名": "对开笔记本 轻薄日常笔记本 适合桌面办公与出行",
+      "外观": "深色铝制机身",
+      "主要特点": "轻薄笔记本，宽触控板",
+      "连接": "Wi-Fi、蓝牙、USB-C",
+      "包装": "笔记本、USB-C 充电器"
+    },
+    "ja": {
+      "ブランド": "Xyron",
+      "品名": "フォリオノート デスク作業と持ち運びに向く薄型ノートPC",
+      "仕上げ": "暗いアルミ筐体",
+      "主な特徴": "薄いノート、広いトラックパッド",
+      "接続": "Wi-Fi、Bluetooth、USB-C",
+      "同梱": "ノート、USB-C 充電器"
+    },
+    "ko": {
+      "브랜드": "Xyron",
+      "품명": "폴리오 노트북 책상 작업과 이동에 맞는 슬림 노트북",
+      "마감": "짙은 알루미늄 섀시",
+      "주요 특징": "얇은 노트북, 넓은 트랙패드",
+      "연결": "Wi-Fi, 블루투스, USB-C",
+      "구성": "노트북, USB-C 충전기"
+    }
+  },
+  "currency": "USD",
+  "weight": 1.38,
+  "dimensions": {
+    "length": "221",
+    "width": "312",
+    "height": "16"
+  },
+  "seoTitle": {
+    "en": "Xyron Folio · Slim laptop with full-size keyboard | Zivo Devices",
+    "zh": "Xyron 对开笔记本 · 全尺寸键盘轻薄电脑 | Zivo Devices",
+    "ja": "Xyron フォリオノート フルサイズキーボード搭載PC | Zivo Devices",
+    "ko": "Xyron 폴리오 노트북 풀사이즈 키보드 탑재 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Type on a full-size keyboard and navigate with a wide trackpad. The slim Folio moves from a shared desk to a meeting room in one hand.",
+    "zh": "薄机身内保留全尺寸键盘和宽触控板，两侧排列扬声器网孔。从工位转到会议室，合上屏幕就能带走。",
+    "ja": "薄型ボディに広いタッチパッドとフルサイズキーボードを搭載。デスクから会議室への移動にも便利です。",
+    "ko": "얇은 본체에 넓은 터치패드와 풀사이즈 키보드를 담았습니다. 자리에서 회의실로 이동할 때 그대로 들고 가세요."
+  }
+}

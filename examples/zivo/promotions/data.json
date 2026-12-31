@@ -1,0 +1,19 @@
+[
+  {
+    "name": {
+      "en": "Spend $300, save $30",
+      "zh": "满 $300 减 $30",
+      "ja": "$300以上で$30オフ",
+      "ko": "$300 이상 $30 할인"
+    },
+    "promotionType": "ORDER_THRESHOLD",
+    "discountType": "FIXED_AMOUNT",
+    "discountValue": 30,
+    "minOrderAmount": 300,
+    "productSlugs": [],
+    "startOffsetDays": -1,
+    "endOffsetDays": 180,
+    "priority": 10,
+    "isActive": true
+  }
+]

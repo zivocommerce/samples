@@ -1,0 +1,16 @@
+{
+  "title": "联系我们",
+  "slug": "contact-us",
+  "language": "zh",
+  "content": "<p><em>最近更新：2026 年 12 月</em></p><h1>联系我们</h1><p>关于 Zivo Devices 演示目录的问题，请写信到 <a href=\"mailto:hello@zivo-devices.example\">hello@zivo-devices.example</a>。这是店面用的样品邮箱。</p><h2>请写明</h2><ul><li>你正在看的页面或商品，例如弧面手表或折叠无人机</li><li>浏览时使用的语言</li><li>如果排版或图片不对，附上截图</li></ul><p>政策页：<a href=\"/post/shipping-policy\">配送</a>、<a href=\"/post/return-policy\">退货</a>、<a href=\"/post/privacy-policy\">隐私</a>。</p><figure><img src=\"zivo-carousel-watch.jpg\" alt=\"联系我们\"></figure>",
+  "excerpt": "Zivo Devices 演示店的样品联系方式。",
+  "categorySlug": "official",
+  "coverImage": "zivo-carousel-watch.jpg",
+  "tags": [
+    "official"
+  ],
+  "isPublished": true,
+  "publishedAt": "2026-12-01T08:00:00.000Z",
+  "seoTitle": "联系指南与商品页面反馈 | Zivo Devices",
+  "seoDescription": "遇到商品图片缺失或排版问题时，看看留言里应写明哪些商品、页面和浏览语言，以及何时需要附上截图。页面邮箱仅作示例。"
+}

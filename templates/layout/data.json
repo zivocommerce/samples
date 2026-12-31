@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "sample-header",
+    "position": "PAGE_HERO",
+    "locale": "en",
+    "backgroundColor": "#e8eaed",
+    "subtitle": {
+      "en": "Desk essentials"
+    },
+    "isActive": false
+  }
+]

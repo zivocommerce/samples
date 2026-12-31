@@ -1,0 +1,34 @@
+{
+  "name": {
+    "en": "Aeronix",
+    "zh": "Aeronix",
+    "ja": "Aeronix",
+    "ko": "Aeronix"
+  },
+  "slug": "aeronix",
+  "logo": "aeronix-logo.png",
+  "description": {
+    "en": "Aeronix looks at a day outdoors from several angles. Set the Trail Camera along a path, wear the Visor Camera to record the walk from your point of view, or unfold the Fold Drone for a view from above. The Field Speaker comes out at a picnic stop. Back home, the Room Headset is ready for a game with friends.",
+    "zh": "Aeronix 提供了几种记录户外一天的视角。把 Trail 相机放在小径旁，戴上 Visor 相机记录自己眼中的步道，或展开 Fold 无人机，从空中看看来时的路。野餐休息时，拿出 Field 音箱放点音乐。回到家，还可以戴上 Room 耳机和朋友玩一局游戏。",
+    "ja": "Aeronix なら、外で過ごす一日をさまざまな角度から記録できます。小道の脇に Trail カメラを置き、Visor カメラで目の前の風景を、Fold ドローンで上空からの眺めを撮影。休憩には Field スピーカーで音楽を。帰宅後は Room ヘッドセットで友人とゲームを楽しめます。",
+    "ko": "Aeronix로 야외에서 보낸 하루를 여러 시점에서 담아 보세요. 길가에 Trail 카메라를 놓고 Visor 카메라로 눈앞의 풍경을, Fold 드론으로 하늘에서 본 길을 기록합니다. 쉬는 동안에는 Field 스피커로 음악을 듣고 집에 돌아오면 Room 헤드셋을 쓰고 친구들과 게임을 즐겨 보세요."
+  },
+  "website": "",
+  "categoryNames": [
+    "Capture and play"
+  ],
+  "sortOrder": 70,
+  "isActive": true,
+  "seoTitle": {
+    "en": "Aeronix · Action cameras and drones | Zivo Devices",
+    "zh": "Aeronix 户外相机与航拍无人机 | Zivo Devices",
+    "ja": "Aeronix アクションカメラと空撮ドローン | Zivo Devices",
+    "ko": "Aeronix 액션캠과 촬영용 드론 | Zivo Devices"
+  },
+  "seoDescription": {
+    "en": "Follow a trail at ground level with Trail, film hands-free with Visor or unfold the Fold drone for an aerial shot.",
+    "zh": "从运动相机到头戴镜头，再到空中的折叠无人机，沿同一条徒步路线尝试三种不同的拍摄视角。",
+    "ja": "トレイルで道沿いの風景を、バイザーで自分の視点を、フォールドで上空からの眺めを記録できます。",
+    "ko": "트레일로 길가 풍경을 찍고 바이저로 시선을 따라가거나 폴드 드론으로 하늘에서 경로를 담아 보세요."
+  }
+}
