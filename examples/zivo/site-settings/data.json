@@ -1,9 +1,14 @@
 {
   "site": {
-    "name": "",
-    "url": "",
-    "tagline": "",
-    "names": {},
+    "name": "Zivo Devices",
+    "url": "https://demo.zivocommerce.com",
+    "tagline": "ZivoCommerce Demo Store",
+    "names": {
+      "en": "Zivo Devices",
+      "zh": "Zivo Devices",
+      "ja": "Zivo Devices",
+      "ko": "Zivo Devices"
+    },
     "cacheVersion": "3"
   },
   "assets": {
