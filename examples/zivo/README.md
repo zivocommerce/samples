@@ -19,6 +19,6 @@ Zivo Devices is the fictional retailer. Search titles and descriptions identify 
 
 ## Before sharing your store
 
-The settings pack includes demonstration logos and a favicon. Store names, domain and tagline are blank so the pack carries no live site identity. After import, a blank name becomes the app default until you set it in Admin. Configure your own sender, links and domain. Replace sample pickup details and policy pages. Keep checkout in test mode while exploring.
+The settings pack includes demonstration logos and a favicon. It sets the name to **Zivo Devices** in all four languages, the tagline to **ZivoCommerce Demo Store** and the public URL to `https://demo.zivocommerce.com`. Edit [site.url](site-settings/data.json) before importing on another domain. Configure your own sender, links and domain. Replace sample pickup details and policy pages. Keep checkout in test mode while exploring.
 
 Product and article HTML follows the [HTML rules](../../docs/reference/html.md).

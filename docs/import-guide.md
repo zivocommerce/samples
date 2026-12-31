@@ -6,9 +6,11 @@ Keep this repository beside the app, or clone it into the app's `samples/` direc
 
 In **Admin → System → Import Official Data**, select one folder per step. Wait for each summary and resolve failures before importing dependent records. The links below show the contents of each folder. Select the corresponding directory on disk.
 
+**Before step 1**, change `site.url` in [data.json](../examples/zivo/site-settings/data.json) if your store runs anywhere other than `https://demo.zivocommerce.com`. Skip step 1 to keep your current branding and URL.
+
 | Step | Directory | Check after import |
 | --- | --- | --- |
-| 1 | [site-settings](../examples/zivo/site-settings/) | Logo and favicon. Blank name and URL become the app defaults |
+| 1 | [site-settings](../examples/zivo/site-settings/) | Zivo Devices name, tagline, public URL, logos and favicon |
 | 2 | [seo-pages](../examples/zivo/seo-pages/) | Localized titles and descriptions |
 | 3 | [brandCategories](../examples/zivo/brandCategories/) | English names used by brand records |
 | 4 | [categories](../examples/zivo/categories/) | Product categories and thumbnails |

@@ -24,6 +24,6 @@ Select the folder containing `official-pack.json` each time. The app expects the
 
 Product details and journal articles must follow the [HTML rules](docs/reference/html.md). Inline styles, custom `id` attributes and unapproved classes fail import.
 
-**Use a disposable store for the demo.** Its products and posts are published and its promotion is active. Imports can replace site settings, SEO, navigation and banners. Catalog rows stay unless **Update existing records** is on. Blank store names become the app default until you set your own in Admin. Review sample images, contacts, policies, prices and shipping arrangements before any public use.
+**Use a disposable store for the demo.** Its products and posts are published and its promotion is active. Imports can replace site settings, SEO, navigation and banners. Catalog rows stay unless **Update existing records** is on. The demo sets the public URL to `https://demo.zivocommerce.com`. If you host it elsewhere, edit `site.url` before importing site settings. Review sample images, contacts, policies, prices and shipping arrangements before any public use.
 
 This repository is licensed under the [Apache License 2.0](LICENSE).
