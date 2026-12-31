@@ -4,7 +4,7 @@ Admin step 8 · [Editable JSON](../../templates/productData/desk-mouse/data.json
 
 Place `<product>/data.json` under `productData/`. Include the root [manifest](../../templates/productData/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-Review each SKU and keep filenames case-sensitive. The importer generates image keys and activates new variants. For EXTERNAL set a usable HTTP(S) destination on every variant. For DIGITAL configure delivery separately. Import shipping later by SKU if the template does not yet exist. Unknown tags are filtered. A repeated slug fills missing languages without refreshing inventory or prices. The profile requires a priced variant even though the UI can pass an empty price map.
+Review each SKU and keep filenames case-sensitive. The importer generates image keys and activates new variants. For EXTERNAL set a usable HTTP(S) destination on every variant. For DIGITAL configure delivery separately. Import shipping later by SKU if the template does not yet exist. Unknown tags are filtered. A repeated slug fills missing languages without refreshing inventory or prices. Turn on **Update existing records** to rewrite matching products, keep original SKU IDs, and add pack SKUs that the shop does not yet have. Stock on existing SKUs changes only when **Overwrite existing stock with pack values** is also on. The profile requires a priced variant even though the UI can pass an empty price map.
 
 ## Fields
 
@@ -47,4 +47,4 @@ See the [HTML rules](html.md) for supported markup, allowed classes, and the ban
 
 ## Source check
 
-`src/app/[locale]/admin/system/components/ProductBatchImportSection.tsx` · `src/utils/officialImportHelpers.ts` · `src/config/fulfillment.ts` · `src/lib/admin/saveProductAdmin.ts` · `migrations/20261228170923_create_catalog.sql`
+`src/app/[locale]/admin/system/components/ProductBatchImportSection.tsx` · `src/lib/admin/updateExistingProductImport.ts` · `src/utils/officialImportHelpers.ts` · `src/config/fulfillment.ts` · `src/lib/admin/saveProductAdmin.ts` · `migrations/20261228170923_create_catalog.sql`

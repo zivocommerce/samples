@@ -4,7 +4,7 @@ Admin step 4 · [Editable JSON](../../templates/categories/data.json) · [Schema
 
 Place `data.json` under `categories/`. Include the root [manifest](../../templates/categories/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-Existing slugs keep their settings. Missing translations can be filled. Place parents before children. A product category and a brand category are separate records.
+Existing slugs keep their settings. Missing translations can be filled. Turn on **Update existing records** to rewrite matching categories, including images. Place parents before children. A product category and a brand category are separate records.
 
 ## Fields
 

@@ -4,7 +4,7 @@ Admin step 11 · [Editable JSON](../../templates/blogPosts/desk-guide/data_en.js
 
 Place `<slug>/data_<language>.json or <slug>/data.json` under `blogPosts/`. Include the root [manifest](../../templates/blogPosts/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-Use one object per language or an array. Split files take precedence over data.json. Keep the folder name equal to the slug for image resolution. Existing slug and language pairs are skipped. Disabled languages are skipped. Title and content are required by this authoring profile even though the form can supply empty strings.
+Use one object per language or an array. Split files take precedence over data.json. Keep the folder name equal to the slug for image resolution. Existing slug and language pairs are skipped unless **Update existing records** is on. Disabled languages are skipped. Title and content are required by this authoring profile even though the form can supply empty strings.
 
 ## Post
 
@@ -29,4 +29,4 @@ See the [HTML rules](html.md) for supported markup, allowed classes, and the ban
 
 ## Source check
 
-`src/app/[locale]/admin/system/components/BlogPostImportSection.tsx` · `src/lib/richText/policy.ts`
+`src/app/[locale]/admin/system/components/BlogPostImportSection.tsx` · `src/lib/admin/blogPostImportUpdate.ts` · `src/lib/richText/policy.ts`

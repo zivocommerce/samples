@@ -4,7 +4,7 @@ Admin step 3 · [Editable JSON](../../templates/brandCategories/data.json) · [S
 
 Place `data.json` under `brandCategories/`. Include the root [manifest](../../templates/brandCategories/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-The name in English (or the first translation at runtime) identifies a group. Import before brands. Reimport fills missing localized fields.
+The name in English (or the first translation at runtime) identifies a group. Import before brands. Reimport fills missing localized fields. Turn on **Update existing records** to rewrite matching groups.
 
 ## Fields
 

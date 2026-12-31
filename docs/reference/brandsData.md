@@ -4,7 +4,7 @@ Admin step 6 · [Editable JSON](../../templates/brandsData/sample-studio/data.js
 
 Place `<brand>/data.json` under `brandsData/`. Include the root [manifest](../../templates/brandsData/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-The folder name supplies a missing slug. Import brandCategories first. A repeat can fill translations and replace the logo. Check the logo even if no text changed.
+The folder name supplies a missing slug. Import brandCategories first. A repeat can fill translations and replace the logo. Turn on **Update existing records** to rewrite matching brand copy and settings. Check the logo even if no text changed.
 
 ## Fields
 

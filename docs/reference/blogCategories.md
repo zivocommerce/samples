@@ -4,7 +4,7 @@ Admin step 10 · [Editable JSON](../../templates/blogCategories/data.json) · [S
 
 Place `data.json` under `blogCategories/`. Include the root [manifest](../../templates/blogCategories/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-Existing slugs keep their settings. Missing translations can be filled. Refer to this slug from each post. The importer does not read parentSlug.
+Existing slugs keep their settings. Missing translations can be filled. Turn on **Update existing records** to rewrite matching blog categories, including images. Refer to this slug from each post. The importer does not read parentSlug.
 
 ## Fields
 

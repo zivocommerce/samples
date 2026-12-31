@@ -4,7 +4,7 @@ Admin step 5 · [Editable JSON](../../templates/tags/data.json) · [Schema](../.
 
 Place `data.json` under `tags/`. Include the root [manifest](../../templates/tags/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-Existing slugs keep their settings. Missing translations can be filled. Refer to tag slugs in productData.tagSlugs.
+Existing slugs keep their settings. Missing translations can be filled. Turn on **Update existing records** to rewrite matching tags. Refer to tag slugs in productData.tagSlugs.
 
 ## Fields
 

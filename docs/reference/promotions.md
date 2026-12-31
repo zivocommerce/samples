@@ -4,7 +4,7 @@ Admin step 14 · [Editable JSON](../../templates/promotions/data.json) · [Schem
 
 Place `data.json` under `promotions/`. Include the root [manifest](../../templates/promotions/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-ORDER_THRESHOLD requires discountValue and minOrderAmount. Set the top-level discountType to ITEM_RULES for item campaigns so the app dry run accepts them. ITEM_PERCENTAGE requires slug, nonempty productSlugs and variantRules. For example, use product:desk-mouse with {"discountType":"PERCENTAGE","discountValue":10}. Item offers match by slug, thresholds by localized name. Reimports fill missing names. Unknown targets are filtered. A targeted campaign with no matching products is skipped. An explicit date pair overrides offsets. End must follow start.
+ORDER_THRESHOLD requires discountValue and minOrderAmount. Set the top-level discountType to ITEM_RULES for item campaigns so the app dry run accepts them. ITEM_PERCENTAGE requires slug, nonempty productSlugs and variantRules. For example, use product:desk-mouse with {"discountType":"PERCENTAGE","discountValue":10}. Item offers match by slug, thresholds by localized name. Reimports fill missing names. Turn on **Update existing records** to rewrite matching campaigns. Unknown targets are filtered. A targeted campaign with no matching products is skipped. An explicit date pair overrides offsets. End must follow start.
 
 ## Fields
 

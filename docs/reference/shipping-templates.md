@@ -4,7 +4,7 @@ Admin step 9 · [Editable JSON](../../templates/shipping-templates/data.json) ·
 
 Place `data.json` under `shipping-templates/`. Include the root [manifest](../../templates/shipping-templates/official-pack.json). See [field conventions](README.md#reading-the-tables).
 
-Import after products. Matching template names reuse existing rates but can still assign SKUs. The schema requires a usable config for portability, even for a previously created template. Confirm rates and assignments after loading.
+Import after products. Matching template names reuse existing rates but can still assign SKUs. Turn on **Update existing records** to rewrite matching rates and pickup points. The schema requires a usable config for portability, even for a previously created template. Confirm rates and assignments after loading.
 
 ## Fields
 

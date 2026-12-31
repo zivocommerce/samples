@@ -29,7 +29,7 @@ Product `detailContent` and article `content` must follow the [HTML rules](refer
 
 ## Repeating an import
 
-Back up existing data before applying packs to a populated store. A repeat import may fill missing translations while preserving existing product and promotion text. Brand logos, matching banners, settings, SEO and menu content can be replaced. Read the confirmation for the selected step. Use the editor for targeted corrections.
+Back up existing data before applying packs to a populated store. By default, a repeat import fills missing translations while preserving existing product and promotion text. Turn on **Update existing records** to rewrite matching catalog rows from the pack. Product stock stays unless **Overwrite existing stock with pack values** is also on. Brand logos, matching banners, settings, SEO and menu content can be replaced. Read the confirmation for the selected step. Use the editor for targeted corrections.
 
 ## Validate a copy before importing
 
